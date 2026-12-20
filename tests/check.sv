@@ -4,11 +4,14 @@ module check;
     wire tx;
     wire [2:0] phase;
     reed8 dut(clk,reset,rx,tx,phase);
-    integer fd, n, cycles=0;
+    integer fd, n, cycles=0, expected;
     reg [2:0] p;
     reg t, retire, c, z;
     reg [7:0] a, pc;
     initial begin
+        fd=$fopen("build/length.txt","r");
+        if (!fd || $fscanf(fd,"%d",expected)!=1) $fatal(1,"missing length");
+        $fclose(fd);
         fd=$fopen("build/pins.txt","r");
         if (!fd) $fatal(1,"no vectors");
         while (!$feof(fd)) begin
@@ -27,7 +30,7 @@ module check;
             clk=0;
             cycles=cycles+1;
         end
-        if (cycles<300000) $fatal(1,"short test");
+        if (cycles<300000 || cycles!=expected) $fatal(1,"short test");
         $display("PASS %0d clock edges",cycles);
         $finish;
     end

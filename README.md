@@ -111,7 +111,7 @@ bounds and expected result when substituting your own program.
   explicit opcode words, taken and untaken branches and seeded random programs.
 * make gates repeats these checks on the generic Yosys netlist. Internal
   register names are used for diagnostics and may differ in other tool builds.
-  Both passed 327605 edges each, 10661 complete instructions per run.
+  Each replay covers 540027 edges and 17272 complete instructions.
   make demo separately checks the pins with a responsive host.
 * make exhaustive deposits operands and initial state directly into RTL
   at EXEC, then clocks all eight bits for each ADD, ADC with both carries,
@@ -123,3 +123,25 @@ bounds and expected result when substituting your own program.
   proxies only. ABC processes combinational partitions between registers.
   No library delays, wires or clock constraints were applied. Simulation
   delays are testbench scheduling choices. No area in mm² or MHz follows.
+
+## Program regression and CI
+
+Run `make all` locally or use the verification workflow on a push, pull
+request or manual dispatch. CI pins the checkout action and YoWASP
+synthesis package. The Ubuntu runner supplies Icarus and Python, so their
+patch versions may change. The job prints the actual versions.
+
+The byte model generates a pin transcript for both RTL and generic gates.
+In addition to the straight-line random tests, tests/programs.py builds
+64 bounded assembly loops (seeds 0 through 63). The host changes its port
+input on each LD FF. The model checks termination and one store to FF per
+input. Serial TX is checked bit by bit, including addresses and output
+values, for 503 pairs. Coverage requires both outcomes of JC, JZ and JNZ.
+The checker holds HALT for 16 clocks before a new reset. Reset sweeps
+interrupt a RAM sequence at 128 offsets and port transfers at 72 offsets.
+Each case restarts the external model with fresh memory. The suite does
+not test external data retention during a CPU reset.
+
+For a failure at zero-based cycle N, inspect line N+1 of build/pins.txt.
+Columns give reset, phase, RX, TX, retirement marker, A, PC, C and Z.
+The final four fields are checked after the edge only on marked rows.

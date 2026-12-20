@@ -1,0 +1,26 @@
+name: Verify Reed-8
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install open-source tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y iverilog make python3-venv
+          python3 -m venv "$RUNNER_TEMP/eda"
+          "$RUNNER_TEMP/eda/bin/pip" install yowasp-yosys==0.72.0.0.post1310
+          echo "$RUNNER_TEMP/eda/bin" >> "$GITHUB_PATH"
+      - name: Simulate, synthesize and replay
+        run: |
+          python3 --version
+          iverilog -V
+          yowasp-yosys -V
+          make all YOSYS=yowasp-yosys
+          git diff --exit-code

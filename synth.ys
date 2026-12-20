@@ -1,0 +1,6 @@
+read_verilog rtl/reed8.v
+synth -top reed8
+check -assert
+stat
+ltp -noff
+write_verilog -noattr build/gates.v

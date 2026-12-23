@@ -1,0 +1,23 @@
+{
+  "path": "/tmp/reed8-043c29a/open/librelane-ihp.toml",
+  "executable": "/tmp/reed8-043c29a/open/venv/bin/librelane",
+  "version": "3.0.19",
+  "pdk_root": "/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0",
+  "pdk_commit": "c4b8b4e5e7a05f375cca3815d51b3a37721fbf5c",
+  "search_path": [
+    "/tmp/reed8-043c29a/open/venv/bin",
+    "/tmp/reed8-043c29a/open/tools/bin",
+    "/usr/bin",
+    "/bin"
+  ],
+  "library_path": [
+    "/tmp/reed8-043c29a/open/runtime-libs/lib"
+  ],
+  "python_path": [
+    "/tmp/reed8-043c29a/open/venv/lib/python3.14/site-packages"
+  ],
+  "simulators": {
+    "iverilog": "/tmp/reed8-043c29a/open/tools/bin/iverilog",
+    "vvp": "/tmp/reed8-043c29a/open/tools/bin/vvp"
+  }
+}

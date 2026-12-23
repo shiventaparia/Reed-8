@@ -1,0 +1,4891 @@
+{
+  "creator": "Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)",
+  "modules": {
+    "reed8_chip": {
+      "attributes": {
+        "top": "00000000000000000000000000000001",
+        "src": "rtl/reed8_chip.v:4.1-22.10"
+      },
+      "ports": {
+        "clk": {
+          "direction": "input",
+          "bits": [ 2 ]
+        },
+        "reset": {
+          "direction": "input",
+          "bits": [ 3 ]
+        },
+        "rx": {
+          "direction": "input",
+          "bits": [ 4 ]
+        },
+        "diag_capture": {
+          "direction": "input",
+          "bits": [ 5 ]
+        },
+        "diag_shift": {
+          "direction": "input",
+          "bits": [ 6 ]
+        },
+        "diag_in": {
+          "direction": "input",
+          "bits": [ 7 ]
+        },
+        "tx": {
+          "direction": "output",
+          "bits": [ 8 ]
+        },
+        "phase": {
+          "direction": "output",
+          "bits": [ 9, 10, 11 ]
+        },
+        "diag_out": {
+          "direction": "output",
+          "bits": [ 12 ]
+        },
+        "halted": {
+          "direction": "output",
+          "bits": [ 13 ]
+        }
+      },
+      "cells": {
+        "$flatten\\cpu.$procdff$192": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+            "Q": [ 22, 23, 24, 25, 26, 27, 28, 29 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$193": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 30 ],
+            "Q": [ 31 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$194": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 32 ],
+            "Q": [ 33 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$195": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 34, 35, 36 ],
+            "Q": [ 9, 10, 11 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$196": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 37, 38, 39, 40, 41, 42, 43, 44 ],
+            "Q": [ 45, 46, 47, 48, 49, 50, 51, 52 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$197": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 53, 54, 55, 56, 57, 58, 59, 60 ],
+            "Q": [ 61, 62, 63, 64, 65, 66, 67, 68 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$198": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 69, 70, 71, 72 ],
+            "Q": [ 73, 74, 75, 76 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$199": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 77, 78, 79 ],
+            "Q": [ 80, 81, 82 ]
+          }
+        },
+        "$flatten\\cpu.$procdff$200": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 83 ],
+            "Q": [ 84 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$100": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.66|rtl/reed8.v:81.21-86.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 84 ],
+            "B": [ 85 ],
+            "S": [ 86 ],
+            "Y": [ 87 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$102": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 84 ],
+            "B": [ 87, 85 ],
+            "S": [ 88, 89 ],
+            "Y": [ 90 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$103_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 91, 92 ],
+            "Y": [ 88 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$103_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 91 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$103_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 92 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$104_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:49.25-49.25|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 89 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$106": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 90 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 83 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$113": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:54.20-54.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ 74, 75, 76, 4 ],
+            "S": [ 93 ],
+            "Y": [ 94, 95, 96, 97 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$114_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:54.20-54.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 93 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$116": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000100"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 94, 95, 96, 97 ],
+            "B": [ "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 69, 70, 71, 72 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$119": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000011",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61, 62, 63, 64, 65, 66, 67, 68 ],
+            "B": [ 62, 63, 64, 65, 66, 67, 68, "0", 62, 63, 64, 65, 66, 67, 68, "0", 62, 63, 64, 65, 66, 67, 68, 4 ],
+            "S": [ 98, 99, 100 ],
+            "Y": [ 101, 102, 103, 104, 105, 106, 107, 108 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$120_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 109, 110 ],
+            "Y": [ 98 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$120_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 109 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$120_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 110 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$121_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:69.20-69.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 99 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$122_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:61.20-61.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 100 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$124": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 101, 102, 103, 104, 105, 106, 107, 108 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 53, 54, 55, 56, 57, 58, 59, 60 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$127": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:80.25-80.29|rtl/reed8.v:80.21-80.54"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45, 46, 47, 48, 49, 50, 51, 52 ],
+            "B": [ 46, 47, 48, 49, 50, 51, 52, 61 ],
+            "S": [ 111 ],
+            "Y": [ 112, 113, 114, 115, 116, 117, 118, 119 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$129": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 45, 46, 47, 48, 49, 50, 51, 52 ],
+            "B": [ 112, 113, 114, 115, 116, 117, 118, 119, 46, 47, 48, 49, 50, 51, 52, 120 ],
+            "S": [ 121, 122 ],
+            "Y": [ 123, 124, 125, 126, 127, 128, 129, 130 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$130_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 131, 132 ],
+            "Y": [ 121 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$130_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 131 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$130_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 132 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$131_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:49.25-49.25|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 122 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$133": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 123, 124, 125, 126, 127, 128, 129, 130 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 37, 38, 39, 40, 41, 42, 43, 44 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$136": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:87.25-87.29|rtl/reed8.v:87.21-87.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 133 ],
+            "Y": [ 134, 135, 136 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$138": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000110",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151 ],
+            "S": [ 152, 153, 154, 155, 156, 157 ],
+            "Y": [ 158, 159, 160 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$139_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 161, 162 ],
+            "Y": [ 152 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$139_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 161 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$139_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 162 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$140": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:76.25-76.29|rtl/reed8.v:76.21-76.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 133 ],
+            "Y": [ 137, 138, 139 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$142_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:73.20-73.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 153 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$143": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:72.25-72.29|rtl/reed8.v:72.21-72.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ 163, 164, 165 ],
+            "S": [ 133 ],
+            "Y": [ 140, 141, 142 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$145_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:69.20-69.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 154 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$147": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:66.34-66.62|rtl/reed8.v:66.30-67.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "1", "0" ],
+            "B": [ "0", "0", "1" ],
+            "S": [ 166 ],
+            "Y": [ 167, 168, 169 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$150": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:65.29-65.37|rtl/reed8.v:65.25-67.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 167, 168, 169 ],
+            "B": [ "1", "1", "1" ],
+            "S": [ 170 ],
+            "Y": [ 171, 172, 173 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$152": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:64.25-64.29|rtl/reed8.v:64.21-68.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ 171, 172, 173 ],
+            "S": [ 133 ],
+            "Y": [ 143, 144, 145 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$154_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:61.20-61.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "1", "0" ],
+            "Y": [ 155 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$155": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:57.25-57.33|rtl/reed8.v:57.21-60.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "1", "0" ],
+            "S": [ 174 ],
+            "Y": [ 146, 147, 148 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$157_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:54.20-54.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 156 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$158": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:53.25-53.29|rtl/reed8.v:53.21-53.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "0" ],
+            "S": [ 133 ],
+            "Y": [ 149, 150, 151 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$160_CMP0": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:49.25-49.25|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 157 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$162": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 158, 159, 160 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 34, 35, 36 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$165": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.66|rtl/reed8.v:81.21-86.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "B": [ 175 ],
+            "S": [ 86 ],
+            "Y": [ 176 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$167": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "B": [ 176 ],
+            "S": [ 177 ],
+            "Y": [ 178 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$168_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 179, 180 ],
+            "Y": [ 177 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$168_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 179 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$168_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 180 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$170": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 178 ],
+            "B": [ "1" ],
+            "S": [ 3 ],
+            "Y": [ 32 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$173": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:85.29-85.47|rtl/reed8.v:85.25-85.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "B": [ 85 ],
+            "S": [ 181 ],
+            "Y": [ 182 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$175": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.66|rtl/reed8.v:81.21-86.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "B": [ 182 ],
+            "S": [ 86 ],
+            "Y": [ 183 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$177": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 31 ],
+            "B": [ 183 ],
+            "S": [ 184 ],
+            "Y": [ 185 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$178_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 186, 187 ],
+            "Y": [ 184 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$178_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 186 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$178_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 187 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$180": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 185 ],
+            "B": [ "0" ],
+            "S": [ 3 ],
+            "Y": [ 30 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$183": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.66|rtl/reed8.v:81.21-86.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22, 23, 24, 25, 26, 27, 28, 29 ],
+            "B": [ 23, 24, 25, 26, 27, 28, 29, 188 ],
+            "S": [ 86 ],
+            "Y": [ 189, 190, 191, 192, 193, 194, 195, 196 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$185": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22, 23, 24, 25, 26, 27, 28, 29 ],
+            "B": [ 189, 190, 191, 192, 193, 194, 195, 196, 23, 24, 25, 26, 27, 28, 29, 22 ],
+            "S": [ 197, 198 ],
+            "Y": [ 199, 200, 201, 202, 203, 204, 205, 206 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$186_ANY": {
+          "hide_name": 1,
+          "type": "$reduce_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000010",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 207, 208 ],
+            "Y": [ 197 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$186_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 207 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$186_CMP1": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:77.20-77.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 208 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$187_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:73.20-73.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 198 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$189": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000001000"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 199, 200, 201, 202, 203, 204, 205, 206 ],
+            "B": [ "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 14, 15, 16, 17, 18, 19, 20, 21 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$91": {
+          "hide_name": 1,
+          "type": "$pmux",
+          "parameters": {
+            "S_WIDTH": "00000000000000000000000000000010",
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:88.20-88.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209, 210, 211 ],
+            "B": [ "0", "0", "0", 212, 213, 214 ],
+            "S": [ 215, 216 ],
+            "Y": [ 217, 218, 219 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$92_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:88.20-88.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "1", "1" ],
+            "Y": [ 215 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$93": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:57.25-57.33|rtl/reed8.v:57.21-60.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 209, 210, 211 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 174 ],
+            "Y": [ 212, 213, 214 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$95_CMP0": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:54.20-54.20|rtl/reed8.v:49.13-90.20"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 216 ]
+          }
+        },
+        "$flatten\\cpu.$procmux$97": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8.v:37.13-37.18|rtl/reed8.v:37.9-91.12"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 217, 218, 219 ],
+            "B": [ "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 77, 78, 79 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:15$reduce_and$1": {
+          "hide_name": 1,
+          "type": "$reduce_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:15.17-15.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80, 81, 82 ],
+            "Y": [ 133 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$eq$2": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:16.17-16.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 220 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$eq$3": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:16.40-16.51"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "0", "1" ],
+            "Y": [ 221 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$ternary$6": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:16.40-17.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 222 ],
+            "B": [ 61 ],
+            "S": [ 221 ],
+            "Y": [ 223 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$ternary$7": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:16.17-17.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 223 ],
+            "B": [ 45 ],
+            "S": [ 220 ],
+            "Y": [ 8 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:17$eq$4": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:17.17-17.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "0", "1", "1" ],
+            "Y": [ 224 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:17$ternary$5": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:17.17-17.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "0" ],
+            "B": [ 22 ],
+            "S": [ 224 ],
+            "Y": [ 222 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:21$eq$8": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:21.14-21.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 225 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:21$ternary$9": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:21.14-21.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 22 ],
+            "B": [ 45 ],
+            "S": [ 225 ],
+            "Y": [ 226 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:22$eq$10": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:22.20-22.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "B": [ "1", "0", "1" ],
+            "Y": [ 227 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:22$ternary$11": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:22.20-22.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 61 ],
+            "B": [ 4 ],
+            "S": [ 227 ],
+            "Y": [ 228 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$eq$12": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:23.14-23.26"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 229 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$eq$13": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:23.47-23.54"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "1", "0", "0" ],
+            "Y": [ 230 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$ternary$15": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:23.14-23.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 231 ],
+            "B": [ "0" ],
+            "S": [ 229 ],
+            "Y": [ 232 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$xor$14": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:23.36-23.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 228 ],
+            "B": [ 230 ],
+            "Y": [ 231 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:24$ne$16": {
+          "hide_name": 1,
+          "type": "$reduce_bool",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:24.16-24.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80, 81, 82 ],
+            "Y": [ 233 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:24$ternary$23": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:24.16-25.59"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 234 ],
+            "B": [ 84 ],
+            "S": [ 233 ],
+            "Y": [ 235 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$eq$17": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:25.17-25.29"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 236 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$eq$18": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:25.33-25.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "1", "0", "0" ],
+            "Y": [ 237 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$eq$20": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:25.45-25.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 238 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$logic_and$21": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:25.45-25.57"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 238 ],
+            "B": [ 31 ],
+            "Y": [ 239 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$logic_or$19": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:25.17-25.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 236 ],
+            "B": [ 237 ],
+            "Y": [ 240 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$logic_or$22": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:25.17-25.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 240 ],
+            "B": [ 239 ],
+            "Y": [ 234 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:26$xor$24": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:26.16-26.21"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 232 ],
+            "Y": [ 241 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:26$xor$25": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:26.16-26.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 241 ],
+            "B": [ 235 ],
+            "Y": [ 120 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$and$26": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:27.18-27.23"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 232 ],
+            "Y": [ 242 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$and$28": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:27.28-27.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 243 ],
+            "B": [ 235 ],
+            "Y": [ 244 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$or$29": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:27.17-27.42"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 242 ],
+            "B": [ 244 ],
+            "Y": [ 85 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$xor$27": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:27.29-27.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 232 ],
+            "Y": [ 243 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$30": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "0", "0", "0" ],
+            "Y": [ 245 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$31": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.34-28.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "1", "0", "0" ],
+            "Y": [ 246 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$33": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.45-28.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "1", "0", "0" ],
+            "Y": [ 247 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$35": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.56-28.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "0", "1", "1" ],
+            "Y": [ 248 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$logic_or$32": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 245 ],
+            "B": [ 246 ],
+            "Y": [ 249 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$logic_or$34": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 249 ],
+            "B": [ 247 ],
+            "Y": [ 250 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$logic_or$36": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.64"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 250 ],
+            "B": [ 248 ],
+            "Y": [ 251 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:29$ternary$46": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:29.23-32.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 252 ],
+            "B": [ 120 ],
+            "S": [ 251 ],
+            "Y": [ 188 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:30$and$38": {
+          "hide_name": 1,
+          "type": "$and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:30.34-30.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 228 ],
+            "Y": [ 253 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:30$eq$37": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:30.23-30.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "0", "1", "0" ],
+            "Y": [ 254 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:30$ternary$45": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:30.23-32.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 255 ],
+            "B": [ 253 ],
+            "S": [ 254 ],
+            "Y": [ 252 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:31$eq$39": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:31.23-31.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "0", "1", "0" ],
+            "Y": [ 256 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:31$ternary$44": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:31.23-32.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 257 ],
+            "B": [ 258 ],
+            "S": [ 256 ],
+            "Y": [ 255 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:31$xor$40": {
+          "hide_name": 1,
+          "type": "$xor",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:31.34-31.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 228 ],
+            "Y": [ 258 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:32$eq$41": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:32.23-32.30"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "0", "1", "1" ],
+            "Y": [ 259 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:32$or$42": {
+          "hide_name": 1,
+          "type": "$or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:32.34-32.45"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 226 ],
+            "B": [ 228 ],
+            "Y": [ 260 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:32$ternary$43": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:32.23-32.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 228 ],
+            "B": [ 260 ],
+            "S": [ 259 ],
+            "Y": [ 257 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$eq$47": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-33.24"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "0", "0", "1" ],
+            "Y": [ 261 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$eq$48": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.29-33.35"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "0", "0", "1" ],
+            "Y": [ 262 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$eq$51": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.46-33.52"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "1", "0", "1" ],
+            "Y": [ 263 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_and$49": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.29-33.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 262 ],
+            "B": [ 33 ],
+            "Y": [ 264 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_and$52": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.46-33.57"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 263 ],
+            "B": [ 31 ],
+            "Y": [ 265 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_or$50": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-33.41"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 261 ],
+            "B": [ 264 ],
+            "Y": [ 266 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_or$53": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-33.58"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 266 ],
+            "B": [ 265 ],
+            "Y": [ 267 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_or$57": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-34.32"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 267 ],
+            "B": [ 268 ],
+            "Y": [ 111 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:34$eq$54": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:34.18-34.25"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "1", "1", "1" ],
+            "Y": [ 269 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:34$logic_and$56": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:34.18-34.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 269 ],
+            "B": [ 270 ],
+            "Y": [ 268 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:34$logic_not$55": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:34.29-34.31"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 33 ],
+            "Y": [ 270 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:48$add$59": {
+          "hide_name": 1,
+          "type": "$add",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000011"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:48.22-48.34"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80, 81, 82 ],
+            "B": [ "1", "0", "0" ],
+            "Y": [ 209, 210, 211 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:57$eq$60": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:57.25-57.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80, 81, 82 ],
+            "B": [ "1", "1", "0" ],
+            "Y": [ 174 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:65$eq$61": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:65.29-65.37"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "1", "0", "1" ],
+            "Y": [ 170 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$eq$62": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:66.34-66.40"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "1", "1", "0" ],
+            "Y": [ 271 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$eq$63": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:66.44-66.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "1", "1", "0" ],
+            "Y": [ 272 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$eq$65": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:66.54-66.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "0", "1", "1" ],
+            "Y": [ 273 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$logic_or$64": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:66.34-66.50"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 271 ],
+            "B": [ 272 ],
+            "Y": [ 274 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$logic_or$66": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:66.34-66.62"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 274 ],
+            "B": [ 273 ],
+            "Y": [ 166 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:72$eq$67": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:72.40-72.46"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "1", "1", "0" ],
+            "Y": [ 275 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:72$ternary$68": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000100000"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:72.40-72.61"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ "1", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "B": [ "0", "1", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "S": [ 275 ],
+            "Y": [ 163, 164, 165, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$eq$70": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.37-81.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "1", "1", "0" ],
+            "Y": [ 305 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$eq$72": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.47-81.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "0", "0", "1", "1" ],
+            "Y": [ 306 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$eq$74": {
+          "hide_name": 1,
+          "type": "$eq",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000100",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.59-81.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "0", "1", "1" ],
+            "Y": [ 307 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$le$69": {
+          "hide_name": 1,
+          "type": "$le",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000100",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000100000",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.33"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 73, 74, 75, 76 ],
+            "B": [ "1", "0", "1", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0", "0" ],
+            "Y": [ 308 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$logic_or$71": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.43"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 308 ],
+            "B": [ 305 ],
+            "Y": [ 309 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$logic_or$73": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.55"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 309 ],
+            "B": [ 306 ],
+            "Y": [ 310 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$logic_or$75": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 310 ],
+            "B": [ 307 ],
+            "Y": [ 86 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$eq$76": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:83.31-83.39"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 80, 81, 82 ],
+            "Y": [ 311 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$logic_and$79": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:83.30-83.60"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 312 ],
+            "B": [ 313 ],
+            "Y": [ 175 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$logic_not$78": {
+          "hide_name": 1,
+          "type": "$logic_not",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:83.49-83.60"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 188 ],
+            "Y": [ 313 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$logic_or$77": {
+          "hide_name": 1,
+          "type": "$logic_or",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:83.31-83.44"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 311 ],
+            "B": [ 33 ],
+            "Y": [ 312 ]
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:85$logic_and$80": {
+          "hide_name": 1,
+          "type": "$logic_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000001",
+            "B_SIGNED": "00000000000000000000000000000000",
+            "B_WIDTH": "00000000000000000000000000000001",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8.v:85.29-85.47"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 133 ],
+            "B": [ 251 ],
+            "Y": [ 181 ]
+          }
+        },
+        "$procdff$191": {
+          "hide_name": 1,
+          "type": "$dff",
+          "parameters": {
+            "CLK_POLARITY": "1",
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "src": "rtl/reed8_chip.v:15.5-19.8"
+          },
+          "port_directions": {
+            "CLK": "input",
+            "D": "input",
+            "Q": "output"
+          },
+          "connections": {
+            "CLK": [ 2 ],
+            "D": [ 314, 315, 316, 317, 318 ],
+            "Q": [ 12, 319, 320, 321, 322 ]
+          }
+        },
+        "$procmux$83": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "src": "rtl/reed8_chip.v:18.18-18.28|rtl/reed8_chip.v:18.14-18.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 12, 319, 320, 321, 322 ],
+            "B": [ 319, 320, 321, 322, 7 ],
+            "S": [ 6 ],
+            "Y": [ 323, 324, 325, 326, 327 ]
+          }
+        },
+        "$procmux$86": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8_chip.v:17.18-17.30|rtl/reed8_chip.v:17.14-18.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 323, 324, 325, 326, 327 ],
+            "B": [ 9, 10, 11, 8, 4 ],
+            "S": [ 5 ],
+            "Y": [ 328, 329, 330, 331, 332 ]
+          }
+        },
+        "$procmux$89": {
+          "hide_name": 1,
+          "type": "$mux",
+          "parameters": {
+            "WIDTH": "00000000000000000000000000000101"
+          },
+          "attributes": {
+            "full_case": "00000000000000000000000000000001",
+            "src": "rtl/reed8_chip.v:16.13-16.18|rtl/reed8_chip.v:16.9-18.66"
+          },
+          "port_directions": {
+            "A": "input",
+            "B": "input",
+            "S": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 328, 329, 330, 331, 332 ],
+            "B": [ "0", "0", "0", "0", "0" ],
+            "S": [ 3 ],
+            "Y": [ 314, 315, 316, 317, 318 ]
+          }
+        },
+        "$rtl/reed8_chip.v:21$reduce_and$82": {
+          "hide_name": 1,
+          "type": "$reduce_and",
+          "parameters": {
+            "A_SIGNED": "00000000000000000000000000000000",
+            "A_WIDTH": "00000000000000000000000000000011",
+            "Y_WIDTH": "00000000000000000000000000000001"
+          },
+          "attributes": {
+            "src": "rtl/reed8_chip.v:21.21-21.27"
+          },
+          "port_directions": {
+            "A": "input",
+            "Y": "output"
+          },
+          "connections": {
+            "A": [ 9, 10, 11 ],
+            "Y": [ 13 ]
+          }
+        },
+        "cpu": {
+          "hide_name": 0,
+          "type": "$scopeinfo",
+          "parameters": {
+            "TYPE": "module"
+          },
+          "attributes": {
+            "cell_module_not_derived": "00000000000000000000000000000001",
+            "cell_src": "rtl/reed8_chip.v:10.11-10.74",
+            "module": "reed8",
+            "module_src": "rtl/reed8.v:3.1-93.10"
+          },
+          "port_directions": {
+          },
+          "connections": {
+          }
+        }
+      },
+      "netnames": {
+        "$0\\snapshot[4:0]": {
+          "hide_name": 1,
+          "bits": [ 314, 315, 316, 317, 318 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:15.5-19.8"
+          }
+        },
+        "$flatten\\cpu.$0\\a[7:0]": {
+          "hide_name": 1,
+          "bits": [ 14, 15, 16, 17, 18, 19, 20, 21 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\arg[7:0]": {
+          "hide_name": 1,
+          "bits": [ 53, 54, 55, 56, 57, 58, 59, 60 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\bitno[2:0]": {
+          "hide_name": 1,
+          "bits": [ 77, 78, 79 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\c[0:0]": {
+          "hide_name": 1,
+          "bits": [ 30 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\op[3:0]": {
+          "hide_name": 1,
+          "bits": [ 69, 70, 71, 72 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\pc[7:0]": {
+          "hide_name": 1,
+          "bits": [ 37, 38, 39, 40, 41, 42, 43, 44 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\phase[2:0]": {
+          "hide_name": 1,
+          "bits": [ 34, 35, 36 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\ripple[0:0]": {
+          "hide_name": 1,
+          "bits": [ 83 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$0\\z[0:0]": {
+          "hide_name": 1,
+          "bits": [ 32 ],
+          "attributes": {
+            "src": "rtl/reed8.v:36.5-92.8"
+          }
+        },
+        "$flatten\\cpu.$procmux$100_Y": {
+          "hide_name": 1,
+          "bits": [ 87 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$101_CMP": {
+          "hide_name": 1,
+          "bits": [ 86 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$102_Y": {
+          "hide_name": 1,
+          "bits": [ 90 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$103_CMP": {
+          "hide_name": 1,
+          "bits": [ 91, 92 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$103_CTRL": {
+          "hide_name": 1,
+          "bits": [ 88 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$104_CMP": {
+          "hide_name": 1,
+          "bits": [ 89 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$113_Y": {
+          "hide_name": 1,
+          "bits": [ 94, 95, 96, 97 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$114_CMP": {
+          "hide_name": 1,
+          "bits": [ 93 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$119_Y": {
+          "hide_name": 1,
+          "bits": [ 101, 102, 103, 104, 105, 106, 107, 108 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$120_CMP": {
+          "hide_name": 1,
+          "bits": [ 109, 110 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$120_CTRL": {
+          "hide_name": 1,
+          "bits": [ 98 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$121_CMP": {
+          "hide_name": 1,
+          "bits": [ 99 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$122_CMP": {
+          "hide_name": 1,
+          "bits": [ 100 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$127_Y": {
+          "hide_name": 1,
+          "bits": [ 112, 113, 114, 115, 116, 117, 118, 119 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$129_Y": {
+          "hide_name": 1,
+          "bits": [ 123, 124, 125, 126, 127, 128, 129, 130 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$130_CMP": {
+          "hide_name": 1,
+          "bits": [ 131, 132 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$130_CTRL": {
+          "hide_name": 1,
+          "bits": [ 121 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$131_CMP": {
+          "hide_name": 1,
+          "bits": [ 122 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$136_Y": {
+          "hide_name": 1,
+          "bits": [ 134, 135, 136 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$138_Y": {
+          "hide_name": 1,
+          "bits": [ 158, 159, 160 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$139_CMP": {
+          "hide_name": 1,
+          "bits": [ 161, 162 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$139_CTRL": {
+          "hide_name": 1,
+          "bits": [ 152 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$140_Y": {
+          "hide_name": 1,
+          "bits": [ 137, 138, 139 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$142_CMP": {
+          "hide_name": 1,
+          "bits": [ 153 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$143_Y": {
+          "hide_name": 1,
+          "bits": [ 140, 141, 142 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$145_CMP": {
+          "hide_name": 1,
+          "bits": [ 154 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$147_Y": {
+          "hide_name": 1,
+          "bits": [ 167, 168, 169 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$148_CMP": {
+          "hide_name": 1,
+          "bits": [ 166 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$150_Y": {
+          "hide_name": 1,
+          "bits": [ 171, 172, 173 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$151_CMP": {
+          "hide_name": 1,
+          "bits": [ 170 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$152_Y": {
+          "hide_name": 1,
+          "bits": [ 143, 144, 145 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$154_CMP": {
+          "hide_name": 1,
+          "bits": [ 155 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$155_Y": {
+          "hide_name": 1,
+          "bits": [ 146, 147, 148 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$156_CMP": {
+          "hide_name": 1,
+          "bits": [ 174 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$157_CMP": {
+          "hide_name": 1,
+          "bits": [ 156 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$158_Y": {
+          "hide_name": 1,
+          "bits": [ 149, 150, 151 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$160_CMP": {
+          "hide_name": 1,
+          "bits": [ 157 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$165_Y": {
+          "hide_name": 1,
+          "bits": [ 176 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$167_Y": {
+          "hide_name": 1,
+          "bits": [ 178 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$168_CMP": {
+          "hide_name": 1,
+          "bits": [ 179, 180 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$168_CTRL": {
+          "hide_name": 1,
+          "bits": [ 177 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$173_Y": {
+          "hide_name": 1,
+          "bits": [ 182 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$174_CMP": {
+          "hide_name": 1,
+          "bits": [ 181 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$175_Y": {
+          "hide_name": 1,
+          "bits": [ 183 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$177_Y": {
+          "hide_name": 1,
+          "bits": [ 185 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$178_CMP": {
+          "hide_name": 1,
+          "bits": [ 186, 187 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$178_CTRL": {
+          "hide_name": 1,
+          "bits": [ 184 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$183_Y": {
+          "hide_name": 1,
+          "bits": [ 189, 190, 191, 192, 193, 194, 195, 196 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$185_Y": {
+          "hide_name": 1,
+          "bits": [ 199, 200, 201, 202, 203, 204, 205, 206 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$186_CMP": {
+          "hide_name": 1,
+          "bits": [ 207, 208 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$186_CTRL": {
+          "hide_name": 1,
+          "bits": [ 197 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$187_CMP": {
+          "hide_name": 1,
+          "bits": [ 198 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$91_Y": {
+          "hide_name": 1,
+          "bits": [ 217, 218, 219 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$92_CMP": {
+          "hide_name": 1,
+          "bits": [ 215 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$93_Y": {
+          "hide_name": 1,
+          "bits": [ 212, 213, 214 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$procmux$95_CMP": {
+          "hide_name": 1,
+          "bits": [ 216 ],
+          "attributes": {
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$eq$2_Y": {
+          "hide_name": 1,
+          "bits": [ 220 ],
+          "attributes": {
+            "src": "rtl/reed8.v:16.17-16.29"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$eq$3_Y": {
+          "hide_name": 1,
+          "bits": [ 221 ],
+          "attributes": {
+            "src": "rtl/reed8.v:16.40-16.51"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:16$ternary$6_Y": {
+          "hide_name": 1,
+          "bits": [ 223 ],
+          "attributes": {
+            "src": "rtl/reed8.v:16.40-17.43"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:17$eq$4_Y": {
+          "hide_name": 1,
+          "bits": [ 224 ],
+          "attributes": {
+            "src": "rtl/reed8.v:17.17-17.29"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:17$ternary$5_Y": {
+          "hide_name": 1,
+          "bits": [ 222 ],
+          "attributes": {
+            "src": "rtl/reed8.v:17.17-17.43"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:21$eq$8_Y": {
+          "hide_name": 1,
+          "bits": [ 225 ],
+          "attributes": {
+            "src": "rtl/reed8.v:21.14-21.26"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:22$eq$10_Y": {
+          "hide_name": 1,
+          "bits": [ 227 ],
+          "attributes": {
+            "src": "rtl/reed8.v:22.20-22.31"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$eq$12_Y": {
+          "hide_name": 1,
+          "bits": [ 229 ],
+          "attributes": {
+            "src": "rtl/reed8.v:23.14-23.26"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$eq$13_Y": {
+          "hide_name": 1,
+          "bits": [ 230 ],
+          "attributes": {
+            "src": "rtl/reed8.v:23.47-23.54"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:23$xor$14_Y": {
+          "hide_name": 1,
+          "bits": [ 231 ],
+          "attributes": {
+            "src": "rtl/reed8.v:23.36-23.55"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:24$ne$16_Y": {
+          "hide_name": 1,
+          "bits": [ 233 ],
+          "attributes": {
+            "src": "rtl/reed8.v:24.16-24.24"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$eq$17_Y": {
+          "hide_name": 1,
+          "bits": [ 236 ],
+          "attributes": {
+            "src": "rtl/reed8.v:25.17-25.29"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$eq$18_Y": {
+          "hide_name": 1,
+          "bits": [ 237 ],
+          "attributes": {
+            "src": "rtl/reed8.v:25.33-25.40"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$eq$20_Y": {
+          "hide_name": 1,
+          "bits": [ 238 ],
+          "attributes": {
+            "src": "rtl/reed8.v:25.45-25.52"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$logic_and$21_Y": {
+          "hide_name": 1,
+          "bits": [ 239 ],
+          "attributes": {
+            "src": "rtl/reed8.v:25.45-25.57"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$logic_or$19_Y": {
+          "hide_name": 1,
+          "bits": [ 240 ],
+          "attributes": {
+            "src": "rtl/reed8.v:25.17-25.40"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:25$logic_or$22_Y": {
+          "hide_name": 1,
+          "bits": [ 234 ],
+          "attributes": {
+            "src": "rtl/reed8.v:25.17-25.58"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:26$xor$24_Y": {
+          "hide_name": 1,
+          "bits": [ 241 ],
+          "attributes": {
+            "src": "rtl/reed8.v:26.16-26.21"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$and$26_Y": {
+          "hide_name": 1,
+          "bits": [ 242 ],
+          "attributes": {
+            "src": "rtl/reed8.v:27.18-27.23"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$and$28_Y": {
+          "hide_name": 1,
+          "bits": [ 244 ],
+          "attributes": {
+            "src": "rtl/reed8.v:27.28-27.41"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:27$xor$27_Y": {
+          "hide_name": 1,
+          "bits": [ 243 ],
+          "attributes": {
+            "src": "rtl/reed8.v:27.29-27.34"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$30_Y": {
+          "hide_name": 1,
+          "bits": [ 245 ],
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.30"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$31_Y": {
+          "hide_name": 1,
+          "bits": [ 246 ],
+          "attributes": {
+            "src": "rtl/reed8.v:28.34-28.41"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$33_Y": {
+          "hide_name": 1,
+          "bits": [ 247 ],
+          "attributes": {
+            "src": "rtl/reed8.v:28.45-28.52"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$eq$35_Y": {
+          "hide_name": 1,
+          "bits": [ 248 ],
+          "attributes": {
+            "src": "rtl/reed8.v:28.56-28.64"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$logic_or$32_Y": {
+          "hide_name": 1,
+          "bits": [ 249 ],
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.41"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:28$logic_or$34_Y": {
+          "hide_name": 1,
+          "bits": [ 250 ],
+          "attributes": {
+            "src": "rtl/reed8.v:28.23-28.52"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:30$and$38_Y": {
+          "hide_name": 1,
+          "bits": [ 253 ],
+          "attributes": {
+            "src": "rtl/reed8.v:30.34-30.45"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:30$eq$37_Y": {
+          "hide_name": 1,
+          "bits": [ 254 ],
+          "attributes": {
+            "src": "rtl/reed8.v:30.23-30.31"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:30$ternary$45_Y": {
+          "hide_name": 1,
+          "bits": [ 252 ],
+          "attributes": {
+            "src": "rtl/reed8.v:30.23-32.55"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:31$eq$39_Y": {
+          "hide_name": 1,
+          "bits": [ 256 ],
+          "attributes": {
+            "src": "rtl/reed8.v:31.23-31.31"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:31$ternary$44_Y": {
+          "hide_name": 1,
+          "bits": [ 255 ],
+          "attributes": {
+            "src": "rtl/reed8.v:31.23-32.55"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:31$xor$40_Y": {
+          "hide_name": 1,
+          "bits": [ 258 ],
+          "attributes": {
+            "src": "rtl/reed8.v:31.34-31.45"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:32$eq$41_Y": {
+          "hide_name": 1,
+          "bits": [ 259 ],
+          "attributes": {
+            "src": "rtl/reed8.v:32.23-32.30"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:32$or$42_Y": {
+          "hide_name": 1,
+          "bits": [ 260 ],
+          "attributes": {
+            "src": "rtl/reed8.v:32.34-32.45"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:32$ternary$43_Y": {
+          "hide_name": 1,
+          "bits": [ 257 ],
+          "attributes": {
+            "src": "rtl/reed8.v:32.23-32.55"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$eq$47_Y": {
+          "hide_name": 1,
+          "bits": [ 261 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-33.24"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$eq$48_Y": {
+          "hide_name": 1,
+          "bits": [ 262 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.29-33.35"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$eq$51_Y": {
+          "hide_name": 1,
+          "bits": [ 263 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.46-33.52"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_and$49_Y": {
+          "hide_name": 1,
+          "bits": [ 264 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.29-33.40"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_and$52_Y": {
+          "hide_name": 1,
+          "bits": [ 265 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.46-33.57"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_or$50_Y": {
+          "hide_name": 1,
+          "bits": [ 266 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-33.41"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:33$logic_or$53_Y": {
+          "hide_name": 1,
+          "bits": [ 267 ],
+          "attributes": {
+            "src": "rtl/reed8.v:33.17-33.58"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:34$eq$54_Y": {
+          "hide_name": 1,
+          "bits": [ 269 ],
+          "attributes": {
+            "src": "rtl/reed8.v:34.18-34.25"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:34$logic_and$56_Y": {
+          "hide_name": 1,
+          "bits": [ 268 ],
+          "attributes": {
+            "src": "rtl/reed8.v:34.18-34.31"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:34$logic_not$55_Y": {
+          "hide_name": 1,
+          "bits": [ 270 ],
+          "attributes": {
+            "src": "rtl/reed8.v:34.29-34.31"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:48$add$59_Y": {
+          "hide_name": 1,
+          "bits": [ 209, 210, 211 ],
+          "attributes": {
+            "src": "rtl/reed8.v:48.22-48.34"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$eq$62_Y": {
+          "hide_name": 1,
+          "bits": [ 271 ],
+          "attributes": {
+            "src": "rtl/reed8.v:66.34-66.40"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$eq$63_Y": {
+          "hide_name": 1,
+          "bits": [ 272 ],
+          "attributes": {
+            "src": "rtl/reed8.v:66.44-66.50"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$eq$65_Y": {
+          "hide_name": 1,
+          "bits": [ 273 ],
+          "attributes": {
+            "src": "rtl/reed8.v:66.54-66.62"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:66$logic_or$64_Y": {
+          "hide_name": 1,
+          "bits": [ 274 ],
+          "attributes": {
+            "src": "rtl/reed8.v:66.34-66.50"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:72$eq$67_Y": {
+          "hide_name": 1,
+          "bits": [ 275 ],
+          "attributes": {
+            "src": "rtl/reed8.v:72.40-72.46"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:72$ternary$68_Y": {
+          "hide_name": 1,
+          "bits": [ 163, 164, 165, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304 ],
+          "signed": 1,
+          "attributes": {
+            "src": "rtl/reed8.v:72.40-72.61"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$eq$70_Y": {
+          "hide_name": 1,
+          "bits": [ 305 ],
+          "attributes": {
+            "src": "rtl/reed8.v:81.37-81.43"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$eq$72_Y": {
+          "hide_name": 1,
+          "bits": [ 306 ],
+          "attributes": {
+            "src": "rtl/reed8.v:81.47-81.55"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$eq$74_Y": {
+          "hide_name": 1,
+          "bits": [ 307 ],
+          "attributes": {
+            "src": "rtl/reed8.v:81.59-81.66"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$le$69_Y": {
+          "hide_name": 1,
+          "bits": [ 308 ],
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.33"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$logic_or$71_Y": {
+          "hide_name": 1,
+          "bits": [ 309 ],
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.43"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:81$logic_or$73_Y": {
+          "hide_name": 1,
+          "bits": [ 310 ],
+          "attributes": {
+            "src": "rtl/reed8.v:81.25-81.55"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$eq$76_Y": {
+          "hide_name": 1,
+          "bits": [ 311 ],
+          "attributes": {
+            "src": "rtl/reed8.v:83.31-83.39"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$logic_and$79_Y": {
+          "hide_name": 1,
+          "bits": [ 175 ],
+          "attributes": {
+            "src": "rtl/reed8.v:83.30-83.60"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$logic_not$78_Y": {
+          "hide_name": 1,
+          "bits": [ 313 ],
+          "attributes": {
+            "src": "rtl/reed8.v:83.49-83.60"
+          }
+        },
+        "$flatten\\cpu.$rtl/reed8.v:83$logic_or$77_Y": {
+          "hide_name": 1,
+          "bits": [ 312 ],
+          "attributes": {
+            "src": "rtl/reed8.v:83.31-83.44"
+          }
+        },
+        "$procmux$83_Y": {
+          "hide_name": 1,
+          "bits": [ 323, 324, 325, 326, 327 ],
+          "attributes": {
+          }
+        },
+        "$procmux$86_Y": {
+          "hide_name": 1,
+          "bits": [ 328, 329, 330, 331, 332 ],
+          "attributes": {
+          }
+        },
+        "clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:5.16-5.19"
+          }
+        },
+        "cpu.a": {
+          "hide_name": 0,
+          "bits": [ 22, 23, 24, 25, 26, 27, 28, 29 ],
+          "attributes": {
+            "hdlname": "cpu a",
+            "src": "rtl/reed8.v:11.15-11.16"
+          }
+        },
+        "cpu.arg": {
+          "hide_name": 0,
+          "bits": [ 61, 62, 63, 64, 65, 66, 67, 68 ],
+          "attributes": {
+            "hdlname": "cpu arg",
+            "src": "rtl/reed8.v:11.22-11.25"
+          }
+        },
+        "cpu.arithmetic": {
+          "hide_name": 0,
+          "bits": [ 251 ],
+          "attributes": {
+            "hdlname": "cpu arithmetic",
+            "src": "rtl/reed8.v:28.10-28.20"
+          }
+        },
+        "cpu.bitno": {
+          "hide_name": 0,
+          "bits": [ 80, 81, 82 ],
+          "attributes": {
+            "hdlname": "cpu bitno",
+            "src": "rtl/reed8.v:13.15-13.20"
+          }
+        },
+        "cpu.c": {
+          "hide_name": 0,
+          "bits": [ 31 ],
+          "attributes": {
+            "hdlname": "cpu c",
+            "src": "rtl/reed8.v:14.9-14.10"
+          }
+        },
+        "cpu.cin": {
+          "hide_name": 0,
+          "bits": [ 235 ],
+          "attributes": {
+            "hdlname": "cpu cin",
+            "src": "rtl/reed8.v:24.10-24.13"
+          }
+        },
+        "cpu.clk": {
+          "hide_name": 0,
+          "bits": [ 2 ],
+          "attributes": {
+            "hdlname": "cpu clk",
+            "src": "rtl/reed8.v:3.25-3.28"
+          }
+        },
+        "cpu.cout": {
+          "hide_name": 0,
+          "bits": [ 85 ],
+          "attributes": {
+            "hdlname": "cpu cout",
+            "src": "rtl/reed8.v:27.10-27.14"
+          }
+        },
+        "cpu.last": {
+          "hide_name": 0,
+          "bits": [ 133 ],
+          "attributes": {
+            "hdlname": "cpu last",
+            "src": "rtl/reed8.v:15.10-15.14"
+          }
+        },
+        "cpu.op": {
+          "hide_name": 0,
+          "bits": [ 73, 74, 75, 76 ],
+          "attributes": {
+            "hdlname": "cpu op",
+            "src": "rtl/reed8.v:12.15-12.17"
+          }
+        },
+        "cpu.operand": {
+          "hide_name": 0,
+          "bits": [ 228 ],
+          "attributes": {
+            "hdlname": "cpu operand",
+            "src": "rtl/reed8.v:22.10-22.17"
+          }
+        },
+        "cpu.pc": {
+          "hide_name": 0,
+          "bits": [ 45, 46, 47, 48, 49, 50, 51, 52 ],
+          "attributes": {
+            "hdlname": "cpu pc",
+            "src": "rtl/reed8.v:11.18-11.20"
+          }
+        },
+        "cpu.phase": {
+          "hide_name": 0,
+          "bits": [ 9, 10, 11 ],
+          "attributes": {
+            "hdlname": "cpu phase",
+            "src": "rtl/reed8.v:4.31-4.36"
+          }
+        },
+        "cpu.reset": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "hdlname": "cpu reset",
+            "src": "rtl/reed8.v:3.30-3.35"
+          }
+        },
+        "cpu.result_bit": {
+          "hide_name": 0,
+          "bits": [ 188 ],
+          "attributes": {
+            "hdlname": "cpu result_bit",
+            "src": "rtl/reed8.v:29.10-29.20"
+          }
+        },
+        "cpu.ripple": {
+          "hide_name": 0,
+          "bits": [ 84 ],
+          "attributes": {
+            "hdlname": "cpu ripple",
+            "src": "rtl/reed8.v:14.15-14.21"
+          }
+        },
+        "cpu.rx": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "hdlname": "cpu rx",
+            "src": "rtl/reed8.v:3.37-3.39"
+          }
+        },
+        "cpu.sum": {
+          "hide_name": 0,
+          "bits": [ 120 ],
+          "attributes": {
+            "hdlname": "cpu sum",
+            "src": "rtl/reed8.v:26.10-26.13"
+          }
+        },
+        "cpu.take": {
+          "hide_name": 0,
+          "bits": [ 111 ],
+          "attributes": {
+            "hdlname": "cpu take",
+            "src": "rtl/reed8.v:33.10-33.14"
+          }
+        },
+        "cpu.tx": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "hdlname": "cpu tx",
+            "src": "rtl/reed8.v:3.53-3.55"
+          }
+        },
+        "cpu.x": {
+          "hide_name": 0,
+          "bits": [ 226 ],
+          "attributes": {
+            "hdlname": "cpu x",
+            "src": "rtl/reed8.v:21.10-21.11"
+          }
+        },
+        "cpu.y": {
+          "hide_name": 0,
+          "bits": [ 232 ],
+          "attributes": {
+            "hdlname": "cpu y",
+            "src": "rtl/reed8.v:23.10-23.11"
+          }
+        },
+        "cpu.z": {
+          "hide_name": 0,
+          "bits": [ 33 ],
+          "attributes": {
+            "hdlname": "cpu z",
+            "src": "rtl/reed8.v:14.12-14.13"
+          }
+        },
+        "diag_capture": {
+          "hide_name": 0,
+          "bits": [ 5 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:6.16-6.28"
+          }
+        },
+        "diag_in": {
+          "hide_name": 0,
+          "bits": [ 7 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:6.42-6.49"
+          }
+        },
+        "diag_out": {
+          "hide_name": 0,
+          "bits": [ 12 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:8.17-8.25"
+          }
+        },
+        "diag_shift": {
+          "hide_name": 0,
+          "bits": [ 6 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:6.30-6.40"
+          }
+        },
+        "halted": {
+          "hide_name": 0,
+          "bits": [ 13 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:8.27-8.33"
+          }
+        },
+        "phase": {
+          "hide_name": 0,
+          "bits": [ 9, 10, 11 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:7.39-7.44"
+          }
+        },
+        "reset": {
+          "hide_name": 0,
+          "bits": [ 3 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:5.21-5.26"
+          }
+        },
+        "rx": {
+          "hide_name": 0,
+          "bits": [ 4 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:5.28-5.30"
+          }
+        },
+        "snapshot": {
+          "hide_name": 0,
+          "bits": [ 12, 319, 320, 321, 322 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:14.15-14.23"
+          }
+        },
+        "tx": {
+          "hide_name": 0,
+          "bits": [ 8 ],
+          "attributes": {
+            "src": "rtl/reed8_chip.v:7.17-7.19"
+          }
+        }
+      }
+    }
+  }
+}

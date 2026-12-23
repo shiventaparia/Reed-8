@@ -1,0 +1,4841 @@
+[
+  {
+   "pins": [
+      [
+        "1",
+        "2",
+        "3"
+      ], [
+        "1",
+        "2",
+        "3"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "1",
+        "2"
+      ], [
+        "1",
+        "2"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "1",
+        "2"
+      ], [
+        "1",
+        "2"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "1",
+        "2",
+        "3",
+        "4"
+      ], [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "1",
+        "2",
+        "3",
+        "4"
+      ], [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "1",
+        "2",
+        "3",
+        "4"
+      ], [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+   ]
+  },
+  {
+   "pins": [
+      [
+        "1",
+        "2",
+        "3",
+        "4"
+      ], [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_SecondaryProtection",
+      "sg13g2_SecondaryProtection"
+   ],
+   "devices": [
+       [
+         ["rppd", 1],
+         ["dantenna", 1],
+         ["dpantenna", 1 ]
+       ], [
+         ["rppd", 1 ],
+         ["dantenna", 1 ],
+         ["dpantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    4,
+    5
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "iovss",
+            [
+              [ "rppd", "3", 1 ],
+              [ "dantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "iovss",
+            [
+              [ "dantenna", "1", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_LevelUpInv",
+      "sg13g2_LevelUpInv"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_pmos", 3],
+         ["sg13_hv_nmos", 3],
+         ["sg13_lv_pmos", 1],
+         ["sg13_lv_nmos", 1 ]
+       ], [
+         ["sg13_hv_pmos", 3 ],
+         ["sg13_hv_nmos", 3 ],
+         ["sg13_lv_pmos", 1 ],
+         ["sg13_lv_nmos", 1 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "vdd",
+        "o",
+        "vss",
+        "i",
+        "iovdd"
+      ], [
+        "vdd",
+        "o",
+        "vss",
+        "i",
+        "iovdd"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_DCNDiode",
+      "sg13g2_DCNDiode"
+   ],
+   "devices": [
+       [
+         ["dantenna", 2 ]
+       ], [
+         ["dantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    3,
+    2
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "anode",
+            [
+              [ "dantenna", "1", 2 ]
+            ]
+          ]
+        ], [
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "cathode",
+            [
+              [ "dantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "cathode_uq0",
+            [
+              [ "dantenna", "2", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "cathode",
+            [
+              [ "dantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "anode",
+            [
+              [ "dantenna", "1", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "dantenna:0",
+            [
+              [ "1", 2 ],
+              [ "2", 1 ]
+            ]
+          ],
+          [
+            "dantenna:1",
+            [
+              [ "1", 2 ],
+              [ "2", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "dantenna:dcdiode[0]",
+            [
+              [ "1", 1 ],
+              [ "2", 1 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_DCPDiode",
+      "sg13g2_DCPDiode"
+   ],
+   "devices": [
+       [
+         ["dpantenna", 2 ]
+       ], [
+         ["dpantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    3,
+    2
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "cathode",
+            [
+              [ "dpantenna", "2", 2 ]
+            ]
+          ]
+        ], [
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "anode_uq0",
+            [
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "anode",
+            [
+              [ "dpantenna", "1", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "cathode",
+            [
+              [ "dpantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "anode",
+            [
+              [ "dpantenna", "1", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "dpantenna:0",
+            [
+              [ "1", 1 ],
+              [ "2", 2 ]
+            ]
+          ],
+          [
+            "dpantenna:1",
+            [
+              [ "1", 1 ],
+              [ "2", 2 ]
+            ]
+          ]
+        ], [
+          [
+            "dpantenna:dcdiode[0]",
+            [
+              [ "1", 1 ],
+              [ "2", 1 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_LevelDown",
+      "sg13g2_LevelDown"
+   ],
+   "devices": [
+       [
+         ["rppd", 1],
+         ["dantenna", 1],
+         ["dpantenna", 1],
+         ["sg13_lv_pmos", 1],
+         ["sg13_hv_nmos", 1],
+         ["sg13_lv_nmos", 1],
+         ["sg13_hv_pmos", 1 ]
+       ], [
+         ["rppd", 1 ],
+         ["dantenna", 1 ],
+         ["dpantenna", 1 ],
+         ["sg13_lv_pmos", 1 ],
+         ["sg13_hv_nmos", 1 ],
+         ["sg13_lv_nmos", 1 ],
+         ["sg13_hv_pmos", 1 ]
+       ]
+   ],
+   "nets": [
+    7,
+    9
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "vss",
+            [
+              [ "rppd", "3", 1 ],
+              [ "dantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "sg13_lv_nmos", "1|3", 1 ],
+              [ "sg13_lv_nmos", "4", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "iovss",
+            [
+              [ "dantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "vss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "sg13_lv_nmos", "1|3", 1 ],
+              [ "sg13_lv_nmos", "4", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_Clamp_P8N8D",
+      "sg13g2_Clamp_P8N8D"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_pmos", 4],
+         ["dpantenna", 1 ]
+       ], [
+         ["sg13_hv_pmos", 1 ],
+         ["dpantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    6,
+    3
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "pad_uq0",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq2",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq1",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [ "sg13_hv_pmos", "2", 4 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "iovdd",
+            [
+              [ "sg13_hv_pmos", "1|3", 4 ],
+              [ "sg13_hv_pmos", "4", 4 ],
+              [ "dpantenna", "2", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "pad",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "iovdd",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "4", 1 ],
+              [ "dpantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "sg13_hv_pmos:0",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ],
+          [
+            "sg13_hv_pmos:2",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ],
+          [
+            "sg13_hv_pmos:3",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ],
+          [
+            "sg13_hv_pmos:5",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 3 ],
+              [ "2", 2 ],
+              [ "4", 3 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_Clamp_N8N8D",
+      "sg13g2_Clamp_N8N8D"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_nmos", 4],
+         ["dantenna", 1 ]
+       ], [
+         ["sg13_hv_nmos", 1 ],
+         ["dantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    6,
+    3
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "pad_uq2",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq0",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq1",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [ "sg13_hv_nmos", "2", 4 ],
+              [ "dantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 4 ],
+              [ "sg13_hv_nmos", "4", 4 ],
+              [ "dantenna", "1", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "pad",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "sg13_hv_nmos:0",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:2",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:4",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:6",
+            [
+              [ "1", 9 ],
+              [ "2", 5 ],
+              [ "4", 9 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 3 ],
+              [ "2", 2 ],
+              [ "4", 3 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_GateLevelUpInv",
+      "sg13g2_GateLevelUpInv"
+   ],
+   "devices": [
+       [
+         ["sg13g2_LevelUpInv", 2 ]
+       ], [
+         ["sg13g2_LevelUpInv", 2 ]
+       ]
+   ],
+   "nets": [
+    6,
+    6
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "pgate",
+        "ngate",
+        "vdd",
+        "iovdd",
+        "vss",
+        "core"
+      ], [
+        "pgate",
+        "ngate",
+        "vdd",
+        "iovdd",
+        "vss",
+        "core"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_Clamp_N43N43D4R",
+      "sg13g2_Clamp_N43N43D4R"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_nmos", 22],
+         ["dantenna", 1 ]
+       ], [
+         ["sg13_hv_nmos", 1 ],
+         ["dantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    24,
+    3
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "pad_uq9",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq4",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq13",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq19",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq1",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq15",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq17",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq0",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq12",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq5",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq16",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq3",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq6",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq18",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq14",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq20",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq10",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq8",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq11",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq2",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "pad_uq7",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [ "sg13_hv_nmos", "2", 22 ],
+              [ "dantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 22 ],
+              [ "sg13_hv_nmos", "4", 22 ],
+              [ "dantenna", "1", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "pad",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ]
+            ]
+          ],
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "sg13_hv_nmos:0",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:1",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:3",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:4",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:5",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:6",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:7",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:10",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:11",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:12",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:13",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:14",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:15",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:16",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:18",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:20",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:22",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:24",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:27",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:29",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:31",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ],
+          [
+            "sg13_hv_nmos:38",
+            [
+              [ "1", 45 ],
+              [ "2", 23 ],
+              [ "4", 45 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13_hv_nmos:clamp_g0_r0",
+            [
+              [ "1", 3 ],
+              [ "2", 2 ],
+              [ "4", 3 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ]
+        ]
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_RCClampInverter",
+      "sg13g2_RCClampInverter"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_nmos", 2],
+         ["sg13_hv_pmos", 1 ]
+       ], [
+         ["sg13_hv_nmos", 2 ],
+         ["sg13_hv_pmos", 1 ]
+       ]
+   ],
+   "nets": [
+    4,
+    4
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "out",
+        "supply",
+        "in",
+        "iovss"
+      ], [
+        "out",
+        "supply",
+        "in",
+        "(no matching pin)"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_RCClampResistor",
+      "sg13g2_RCClampResistor"
+   ],
+   "devices": [
+       [
+         ["rppd", 1 ]
+       ], [
+         ["rppd", 1 ]
+       ]
+   ],
+   "nets": [
+    3,
+    3
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "properties": [
+   ],
+   "pins": [
+      [
+        "sub",
+        "pin1",
+        "pin2"
+      ], [
+        "(no matching pin)",
+        "pin1",
+        "pin2"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_decap_8",
+      "sg13g2_decap_8"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 1],
+         ["sg13_lv_nmos", 1 ]
+       ], [
+         ["sg13_lv_pmos", 1 ],
+         ["sg13_lv_nmos", 1 ]
+       ]
+   ],
+   "nets": [
+    2,
+    2
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD"
+      ], [
+        "VSS",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_and2_1",
+      "sg13g2_and2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 3],
+         ["sg13_lv_nmos", 3 ]
+       ], [
+         ["sg13_lv_pmos", 3 ],
+         ["sg13_lv_nmos", 3 ]
+       ]
+   ],
+   "nets": [
+    7,
+    7
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "VSS",
+        "X",
+        "B",
+        "A"
+      ], [
+        "VDD",
+        "VSS",
+        "X",
+        "B",
+        "A"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nand2b_1",
+      "sg13g2_nand2b_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 3],
+         ["sg13_lv_pmos", 3 ]
+       ], [
+         ["sg13_lv_nmos", 3 ],
+         ["sg13_lv_pmos", 3 ]
+       ]
+   ],
+   "nets": [
+    7,
+    7
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "Y",
+        "VDD",
+        "A_N",
+        "B",
+        "VSS"
+      ], [
+        "Y",
+        "VDD",
+        "A_N",
+        "B",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_buf_1",
+      "sg13g2_buf_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 2],
+         ["sg13_lv_pmos", 2 ]
+       ], [
+         ["sg13_lv_nmos", 2 ],
+         ["sg13_lv_pmos", 2 ]
+       ]
+   ],
+   "nets": [
+    5,
+    5
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD",
+        "A",
+        "X"
+      ], [
+        "VSS",
+        "VDD",
+        "A",
+        "X"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nor3_1",
+      "sg13g2_nor3_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 3],
+         ["sg13_lv_pmos", 3 ]
+       ], [
+         ["sg13_lv_nmos", 3 ],
+         ["sg13_lv_pmos", 3 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "B",
+        "C",
+        "A",
+        "Y",
+        "VDD"
+      ], [
+        "VSS",
+        "B",
+        "C",
+        "A",
+        "Y",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_inv_1",
+      "sg13g2_inv_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 1],
+         ["sg13_lv_pmos", 1 ]
+       ], [
+         ["sg13_lv_nmos", 1 ],
+         ["sg13_lv_pmos", 1 ]
+       ]
+   ],
+   "nets": [
+    4,
+    4
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "Y",
+        "A",
+        "VSS",
+        "VDD"
+      ], [
+        "Y",
+        "A",
+        "VSS",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_tiehi",
+      "sg13g2_tiehi"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 2],
+         ["sg13_lv_nmos", 2 ]
+       ], [
+         ["sg13_lv_pmos", 2 ],
+         ["sg13_lv_nmos", 2 ]
+       ]
+   ],
+   "nets": [
+    6,
+    6
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD",
+        "L_HI"
+      ], [
+        "VSS",
+        "VDD",
+        "L_HI"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_dlygate4sd3_1",
+      "sg13g2_dlygate4sd3_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 4],
+         ["sg13_lv_nmos", 4 ]
+       ], [
+         ["sg13_lv_pmos", 4 ],
+         ["sg13_lv_nmos", 4 ]
+       ]
+   ],
+   "nets": [
+    7,
+    7
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ], [
+        "X",
+        "A",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nor2_1",
+      "sg13g2_nor2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 2],
+         ["sg13_lv_pmos", 2 ]
+       ], [
+         ["sg13_lv_nmos", 2 ],
+         ["sg13_lv_pmos", 2 ]
+       ]
+   ],
+   "nets": [
+    6,
+    6
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "B",
+        "A",
+        "Y",
+        "VDD"
+      ], [
+        "VSS",
+        "B",
+        "A",
+        "Y",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_decap_4",
+      "sg13g2_decap_4"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 1],
+         ["sg13_lv_nmos", 1 ]
+       ], [
+         ["sg13_lv_pmos", 1 ],
+         ["sg13_lv_nmos", 1 ]
+       ]
+   ],
+   "nets": [
+    2,
+    2
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD"
+      ], [
+        "VSS",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_dfrbpq_1",
+      "sg13g2_dfrbpq_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 16],
+         ["sg13_lv_pmos", 16 ]
+       ], [
+         ["sg13_lv_nmos", 16 ],
+         ["sg13_lv_pmos", 16 ]
+       ]
+   ],
+   "nets": [
+    21,
+    21
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "D",
+        "CLK",
+        "Q",
+        "RESET_B",
+        "VSS"
+      ], [
+        "VDD",
+        "D",
+        "CLK",
+        "Q",
+        "RESET_B",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_IOPadIn",
+      "sg13g2_IOPadIn"
+   ],
+   "devices": [
+       [
+         ["dantenna", 2],
+         ["dpantenna", 2],
+         ["rppd", 1],
+         ["sg13_lv_pmos", 1],
+         ["sg13_hv_nmos", 1],
+         ["sg13_lv_nmos", 1],
+         ["sg13_hv_pmos", 1 ]
+       ], [
+         ["dantenna", 2 ],
+         ["dpantenna", 2 ],
+         ["rppd", 1 ],
+         ["sg13_lv_pmos", 1 ],
+         ["sg13_hv_nmos", 1 ],
+         ["sg13_lv_nmos", 1 ],
+         ["sg13_hv_pmos", 1 ]
+       ]
+   ],
+   "nets": [
+    7,
+    9
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "vss",
+            [
+              [ "dantenna", "1", 2 ],
+              [ "rppd", "3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "sg13_lv_nmos", "1|3", 1 ],
+              [ "sg13_lv_nmos", "4", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "iovss",
+            [
+              [ "dantenna", "1", 2 ]
+            ]
+          ],
+          [
+            "vss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "sg13_lv_nmos", "1|3", 1 ],
+              [ "sg13_lv_nmos", "4", 1 ]
+            ]
+          ],
+          [
+            "sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_IOPadOut16mA",
+      "sg13g2_IOPadOut16mA"
+   ],
+   "devices": [
+       [
+         ["dantenna", 2],
+         ["sg13_hv_pmos", 1],
+         ["dpantenna", 2],
+         ["sg13_hv_nmos", 1],
+         ["sg13g2_GateLevelUpInv", 1 ]
+       ], [
+         ["dantenna", 2 ],
+         ["sg13_hv_pmos", 1 ],
+         ["dpantenna", 2 ],
+         ["sg13_hv_nmos", 1 ],
+         ["sg13g2_GateLevelUpInv", 1 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "vdd",
+            [
+              [ "sg13g2_GateLevelUpInv", "vdd", 1 ]
+            ]
+          ],
+          [
+            "c2p",
+            [
+              [ "sg13g2_GateLevelUpInv", "core", 1 ]
+            ]
+          ],
+          [
+            "iovdd",
+            [
+              [ "sg13g2_GateLevelUpInv", "iovdd", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "c2p",
+            [
+              [ "sg13g2_GateLevelUpInv", "core", 1 ]
+            ]
+          ],
+          [
+            "vss",
+            [
+              [ "sg13g2_GateLevelUpInv", "vss", 1 ]
+            ]
+          ],
+          [
+            "vdd",
+            [
+              [ "sg13g2_GateLevelUpInv", "vdd", 1 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "iovdd_uq0",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "4", 1 ],
+              [ "dpantenna", "2", 2 ]
+            ]
+          ],
+          [
+            "pad",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "pad",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 2 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "vss",
+            [
+              [ "dantenna", "1", 2 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "sg13g2_GateLevelUpInv", "vss", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "iovdd",
+            [
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "4", 1 ],
+              [ "dpantenna", "2", 2 ],
+              [ "sg13g2_GateLevelUpInv", "iovdd", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "sg13g2_GateLevelUpInv_0",
+            [
+              [ "iovdd", 1 ],
+              [ "pgate", 3 ],
+              [ "ngate", 3 ],
+              [ "core", 1 ],
+              [ "vdd", 1 ],
+              [ "vss", 5 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13g2_GateLevelUpInv:gatelu",
+            [
+              [ "iovdd", 5 ],
+              [ "pgate", 3 ],
+              [ "ngate", 3 ],
+              [ "core", 1 ],
+              [ "vdd", 1 ],
+              [ "vss", 1 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 5 ],
+              [ "2", 3 ],
+              [ "4", 5 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 4 ],
+              [ "2", 3 ],
+              [ "4", 4 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_DCPDiode_0/dpantenna:0",
+            [
+              [ "1", 4 ],
+              [ "2", 4 ]
+            ]
+          ],
+          [
+            "sg13g2_Clamp_P8N8D_0/dpantenna:7",
+            [
+              [ "1", 3 ],
+              [ "2", 4 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13g2_DCPDiode:dcpdiode/dpantenna:dcdiode[0]",
+            [
+              [ "1", 4 ],
+              [ "2", 5 ]
+            ]
+          ],
+          [
+            "sg13g2_Clamp_P8N8D:pclamp/dpantenna:DGATE",
+            [
+              [ "1", 3 ],
+              [ "2", 5 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 4 ],
+              [ "2", 3 ],
+              [ "4", 4 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 5 ],
+              [ "2", 3 ],
+              [ "4", 5 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_Clamp_N8N8D_0/dantenna:1",
+            [
+              [ "1", 5 ],
+              [ "2", 3 ]
+            ]
+          ],
+          [
+            "sg13g2_DCNDiode_0/dantenna:0",
+            [
+              [ "1", 5 ],
+              [ "2", 4 ]
+            ]
+          ]
+        ], [
+          [
+            "sg13g2_DCNDiode:dcndiode/dantenna:dcdiode[0]",
+            [
+              [ "1", 4 ],
+              [ "2", 4 ]
+            ]
+          ],
+          [
+            "sg13g2_Clamp_N8N8D:nclamp/dantenna:DGATE",
+            [
+              [ "1", 4 ],
+              [ "2", 3 ]
+            ]
+          ]
+        ]
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nand4_1",
+      "sg13g2_nand4_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 4],
+         ["sg13_lv_nmos", 4 ]
+       ], [
+         ["sg13_lv_pmos", 4 ],
+         ["sg13_lv_nmos", 4 ]
+       ]
+   ],
+   "nets": [
+    10,
+    10
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "A",
+        "D",
+        "B",
+        "C",
+        "Y",
+        "VSS"
+      ], [
+        "VDD",
+        "A",
+        "D",
+        "B",
+        "C",
+        "Y",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_xnor2_1",
+      "sg13g2_xnor2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 5],
+         ["sg13_lv_nmos", 5 ]
+       ], [
+         ["sg13_lv_pmos", 5 ],
+         ["sg13_lv_nmos", 5 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "Y",
+        "VSS",
+        "VDD",
+        "B",
+        "A"
+      ], [
+        "Y",
+        "VSS",
+        "VDD",
+        "B",
+        "A"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_a221oi_1",
+      "sg13g2_a221oi_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 5],
+         ["sg13_lv_pmos", 5 ]
+       ], [
+         ["sg13_lv_nmos", 5 ],
+         ["sg13_lv_pmos", 5 ]
+       ]
+   ],
+   "nets": [
+    12,
+    12
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "VSS",
+        "Y",
+        "C1",
+        "B2",
+        "B1",
+        "A2",
+        "A1"
+      ], [
+        "VDD",
+        "VSS",
+        "Y",
+        "C1",
+        "B2",
+        "B1",
+        "A2",
+        "A1"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_a21o_1",
+      "sg13g2_a21o_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 4],
+         ["sg13_lv_pmos", 4 ]
+       ], [
+         ["sg13_lv_nmos", 4 ],
+         ["sg13_lv_pmos", 4 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "A1",
+        "A2",
+        "B1",
+        "X",
+        "VSS",
+        "VDD"
+      ], [
+        "A1",
+        "A2",
+        "B1",
+        "X",
+        "VSS",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_buf_16",
+      "sg13g2_buf_16"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 2],
+         ["sg13_lv_pmos", 2 ]
+       ], [
+         ["sg13_lv_nmos", 2 ],
+         ["sg13_lv_pmos", 2 ]
+       ]
+   ],
+   "nets": [
+    5,
+    5
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "A",
+        "X",
+        "VSS",
+        "VDD"
+      ], [
+        "A",
+        "X",
+        "VSS",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_or3_1",
+      "sg13g2_or3_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 4],
+         ["sg13_lv_pmos", 4 ]
+       ], [
+         ["sg13_lv_nmos", 4 ],
+         ["sg13_lv_pmos", 4 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "X",
+        "B",
+        "C",
+        "A",
+        "VSS"
+      ], [
+        "VDD",
+        "X",
+        "B",
+        "C",
+        "A",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_a21oi_1",
+      "sg13g2_a21oi_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 3],
+         ["sg13_lv_pmos", 3 ]
+       ], [
+         ["sg13_lv_nmos", 3 ],
+         ["sg13_lv_pmos", 3 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD",
+        "B1",
+        "A2",
+        "A1",
+        "Y"
+      ], [
+        "VSS",
+        "VDD",
+        "B1",
+        "A2",
+        "A1",
+        "Y"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_IOPadIOVss",
+      "sg13g2_IOPadIOVss"
+   ],
+   "devices": [
+       [
+         ["dantenna", 1],
+         ["dpantenna", 1 ]
+       ], [
+         ["dantenna", 1 ],
+         ["dpantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    2,
+    2
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "iovdd",
+        "vss",
+        "vdd",
+        "(no pin)"
+      ], [
+        "iovdd",
+        "(no matching pin)",
+        "vdd",
+        "vss"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_o21ai_1",
+      "sg13g2_o21ai_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 3],
+         ["sg13_lv_pmos", 3 ]
+       ], [
+         ["sg13_lv_nmos", 3 ],
+         ["sg13_lv_pmos", 3 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "Y",
+        "A1",
+        "A2",
+        "B1",
+        "VDD",
+        "VSS"
+      ], [
+        "Y",
+        "A1",
+        "A2",
+        "B1",
+        "VDD",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_IOPadIOVdd",
+      "sg13g2_IOPadIOVdd"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_nmos", 1],
+         ["dantenna", 1],
+         ["sg13g2_RCClampInverter", 1],
+         ["sg13g2_RCClampResistor", 1 ]
+       ], [
+         ["sg13_hv_nmos", 1 ],
+         ["dantenna", 1 ],
+         ["sg13g2_RCClampInverter", 1 ],
+         ["sg13g2_RCClampResistor", 1 ]
+       ]
+   ],
+   "nets": [
+    4,
+    5
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "vss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 1 ],
+              [ "sg13g2_RCClampInverter", "iovss", 1 ],
+              [ "sg13g2_RCClampResistor", "sub", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 1 ],
+              [ "sg13g2_RCClampInverter", "ground", 1 ]
+            ]
+          ],
+          [
+            "dummy_5",
+            [
+              [ "sg13g2_RCClampResistor", "proxysub", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nor4_1",
+      "sg13g2_nor4_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 4],
+         ["sg13_lv_nmos", 4 ]
+       ], [
+         ["sg13_lv_pmos", 4 ],
+         ["sg13_lv_nmos", 4 ]
+       ]
+   ],
+   "nets": [
+    10,
+    10
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD",
+        "Y",
+        "B",
+        "C",
+        "A",
+        "D"
+      ], [
+        "VSS",
+        "VDD",
+        "Y",
+        "B",
+        "C",
+        "A",
+        "D"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nand3_1",
+      "sg13g2_nand3_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 3],
+         ["sg13_lv_nmos", 3 ]
+       ], [
+         ["sg13_lv_pmos", 3 ],
+         ["sg13_lv_nmos", 3 ]
+       ]
+   ],
+   "nets": [
+    8,
+    8
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "B",
+        "A",
+        "C",
+        "Y",
+        "VSS"
+      ], [
+        "VDD",
+        "B",
+        "A",
+        "C",
+        "Y",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_or2_1",
+      "sg13g2_or2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 3],
+         ["sg13_lv_nmos", 3 ]
+       ], [
+         ["sg13_lv_pmos", 3 ],
+         ["sg13_lv_nmos", 3 ]
+       ]
+   ],
+   "nets": [
+    7,
+    7
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD",
+        "A",
+        "B",
+        "X"
+      ], [
+        "VSS",
+        "VDD",
+        "A",
+        "B",
+        "X"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_a22oi_1",
+      "sg13g2_a22oi_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 4],
+         ["sg13_lv_pmos", 4 ]
+       ], [
+         ["sg13_lv_nmos", 4 ],
+         ["sg13_lv_pmos", 4 ]
+       ]
+   ],
+   "nets": [
+    10,
+    10
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VSS",
+        "VDD",
+        "B1",
+        "B2",
+        "A2",
+        "A1",
+        "Y"
+      ], [
+        "VSS",
+        "VDD",
+        "B1",
+        "B2",
+        "A2",
+        "A1",
+        "Y"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nand2_1",
+      "sg13g2_nand2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 2],
+         ["sg13_lv_pmos", 2 ]
+       ], [
+         ["sg13_lv_nmos", 2 ],
+         ["sg13_lv_pmos", 2 ]
+       ]
+   ],
+   "nets": [
+    6,
+    6
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "Y",
+        "VSS",
+        "A",
+        "B"
+      ], [
+        "VDD",
+        "Y",
+        "VSS",
+        "A",
+        "B"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_IOPadVss",
+      "sg13g2_IOPadVss"
+   ],
+   "devices": [
+       [
+         ["dantenna", 1],
+         ["dpantenna", 1 ]
+       ], [
+         ["dantenna", 1 ],
+         ["dpantenna", 1 ]
+       ]
+   ],
+   "nets": [
+    2,
+    3
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "vss",
+            [
+              [ "dantenna", "1", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "iovss",
+            [
+              [ "dantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "vss",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_and3_1",
+      "sg13g2_and3_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 4],
+         ["sg13_lv_pmos", 4 ]
+       ], [
+         ["sg13_lv_nmos", 4 ],
+         ["sg13_lv_pmos", 4 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "VSS",
+        "X",
+        "C",
+        "A",
+        "B"
+      ], [
+        "VDD",
+        "VSS",
+        "X",
+        "C",
+        "A",
+        "B"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_IOPadVdd",
+      "sg13g2_IOPadVdd"
+   ],
+   "devices": [
+       [
+         ["sg13_hv_nmos", 1],
+         ["dantenna", 1],
+         ["sg13g2_RCClampInverter", 1],
+         ["sg13g2_RCClampResistor", 1 ]
+       ], [
+         ["sg13_hv_nmos", 1 ],
+         ["dantenna", 1 ],
+         ["sg13g2_RCClampInverter", 1 ],
+         ["sg13g2_RCClampResistor", 1 ]
+       ]
+   ],
+   "nets": [
+    4,
+    5
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "vss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 1 ],
+              [ "sg13g2_RCClampInverter", "iovss", 1 ],
+              [ "sg13g2_RCClampResistor", "sub", 1 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "iovss",
+            [
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "4", 1 ],
+              [ "dantenna", "1", 1 ],
+              [ "sg13g2_RCClampInverter", "ground", 1 ]
+            ]
+          ],
+          [
+            "dummy_6",
+            [
+              [ "sg13g2_RCClampResistor", "proxysub", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_mux2_1",
+      "sg13g2_mux2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 6],
+         ["sg13_lv_nmos", 6 ]
+       ], [
+         ["sg13_lv_pmos", 6 ],
+         ["sg13_lv_nmos", 6 ]
+       ]
+   ],
+   "nets": [
+    12,
+    12
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "S",
+        "VDD",
+        "VSS",
+        "X",
+        "A1",
+        "A0"
+      ], [
+        "S",
+        "VDD",
+        "VSS",
+        "X",
+        "A1",
+        "A0"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_xor2_1",
+      "sg13g2_xor2_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 5],
+         ["sg13_lv_pmos", 5 ]
+       ], [
+         ["sg13_lv_nmos", 5 ],
+         ["sg13_lv_pmos", 5 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "A",
+        "B",
+        "VDD",
+        "X",
+        "VSS"
+      ], [
+        "A",
+        "B",
+        "VDD",
+        "X",
+        "VSS"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nor2b_1",
+      "sg13g2_nor2b_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_pmos", 3],
+         ["sg13_lv_nmos", 3 ]
+       ], [
+         ["sg13_lv_pmos", 3 ],
+         ["sg13_lv_nmos", 3 ]
+       ]
+   ],
+   "nets": [
+    7,
+    7
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "Y",
+        "VSS",
+        "B_N",
+        "A",
+        "VDD"
+      ], [
+        "Y",
+        "VSS",
+        "B_N",
+        "A",
+        "VDD"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "sg13g2_nand3b_1",
+      "sg13g2_nand3b_1"
+   ],
+   "devices": [
+       [
+         ["sg13_lv_nmos", 4],
+         ["sg13_lv_pmos", 4 ]
+       ], [
+         ["sg13_lv_nmos", 4 ],
+         ["sg13_lv_pmos", 4 ]
+       ]
+   ],
+   "nets": [
+    9,
+    9
+   ],
+   "badnets": [
+   ],
+   "badelements": [
+   ],
+   "pins": [
+      [
+        "VDD",
+        "Y",
+        "VSS",
+        "A_N",
+        "B",
+        "C"
+      ], [
+        "VDD",
+        "Y",
+        "VSS",
+        "A_N",
+        "B",
+        "C"
+      ]
+   ]
+  },
+  {
+   "name": [
+      "reed8_die",
+      "reed8_die"
+   ],
+   "devices": [
+       [
+         ["sg13g2_decap_8", 1],
+         ["sg13g2_and2_1", 7],
+         ["sg13g2_nand2b_1", 1],
+         ["sg13g2_buf_1", 18],
+         ["sg13g2_nor3_1", 16],
+         ["sg13g2_inv_1", 29],
+         ["sg13g2_tiehi", 42],
+         ["sg13g2_dlygate4sd3_1", 48],
+         ["sg13g2_nor2_1", 10],
+         ["sg13g2_decap_4", 1],
+         ["sg13g2_dfrbpq_1", 42],
+         ["dantenna", 29],
+         ["dpantenna", 25],
+         ["rppd", 6],
+         ["sg13_lv_pmos", 6],
+         ["sg13_hv_nmos", 16],
+         ["sg13_lv_nmos", 6],
+         ["sg13_hv_pmos", 12],
+         ["sg13g2_GateLevelUpInv", 6],
+         ["sg13g2_nand4_1", 2],
+         ["sg13g2_xnor2_1", 1],
+         ["sg13g2_a221oi_1", 1],
+         ["sg13g2_a21o_1", 5],
+         ["sg13g2_buf_16", 9],
+         ["sg13g2_or3_1", 1],
+         ["sg13g2_a21oi_1", 42],
+         ["sg13g2_IOPadIOVss", 2],
+         ["sg13g2_o21ai_1", 36],
+         ["sg13g2_RCClampInverter", 4],
+         ["sg13g2_RCClampResistor", 4],
+         ["sg13g2_nor4_1", 4],
+         ["sg13g2_nand3_1", 6],
+         ["sg13g2_or2_1", 1],
+         ["sg13g2_a22oi_1", 7],
+         ["sg13g2_nand2_1", 14],
+         ["sg13g2_and3_1", 2],
+         ["sg13g2_mux2_1", 2],
+         ["sg13g2_xor2_1", 2],
+         ["sg13g2_nor2b_1", 10],
+         ["sg13g2_nand3b_1", 3],
+         ["(no matching element)", 0 ]
+       ], [
+         ["sg13g2_decap_8", 1 ],
+         ["sg13g2_and2_1", 7 ],
+         ["sg13g2_nand2b_1", 1 ],
+         ["sg13g2_buf_1", 18 ],
+         ["sg13g2_nor3_1", 16 ],
+         ["sg13g2_inv_1", 29 ],
+         ["sg13g2_tiehi", 42 ],
+         ["sg13g2_dlygate4sd3_1", 48 ],
+         ["sg13g2_nor2_1", 10 ],
+         ["sg13g2_decap_4", 1 ],
+         ["sg13g2_dfrbpq_1", 42 ],
+         ["dantenna", 29 ],
+         ["dpantenna", 25 ],
+         ["rppd", 6 ],
+         ["sg13_lv_pmos", 6 ],
+         ["sg13_hv_nmos", 16 ],
+         ["sg13_lv_nmos", 6 ],
+         ["sg13_hv_pmos", 12 ],
+         ["sg13g2_GateLevelUpInv", 6 ],
+         ["sg13g2_nand4_1", 2 ],
+         ["sg13g2_xnor2_1", 1 ],
+         ["sg13g2_a221oi_1", 1 ],
+         ["sg13g2_a21o_1", 5 ],
+         ["sg13g2_buf_16", 9 ],
+         ["sg13g2_or3_1", 1 ],
+         ["sg13g2_a21oi_1", 42 ],
+         ["sg13g2_IOPadIOVss", 2 ],
+         ["sg13g2_o21ai_1", 36 ],
+         ["sg13g2_RCClampInverter", 4 ],
+         ["sg13g2_RCClampResistor", 4 ],
+         ["sg13g2_nor4_1", 4 ],
+         ["sg13g2_nand3_1", 6 ],
+         ["sg13g2_or2_1", 1 ],
+         ["sg13g2_a22oi_1", 7 ],
+         ["sg13g2_nand2_1", 14 ],
+         ["sg13g2_and3_1", 2 ],
+         ["sg13g2_mux2_1", 2 ],
+         ["sg13g2_xor2_1", 2 ],
+         ["sg13g2_nor2b_1", 10 ],
+         ["sg13g2_nand3b_1", 3 ],
+         ["bondpad_70x70_novias", 20 ]
+       ]
+   ],
+   "nets": [
+    414,
+    425
+   ],
+   "badnets": [
+      [
+        [
+          [
+            "VDD",
+            [
+              [ "sg13g2_decap_8", "VDD", 1 ],
+              [ "sg13g2_and2_1", "VDD", 7 ],
+              [ "sg13g2_nand2b_1", "VDD", 1 ],
+              [ "sg13g2_buf_1", "VDD", 18 ],
+              [ "sg13g2_nor3_1", "VDD", 16 ],
+              [ "sg13g2_inv_1", "VDD", 29 ],
+              [ "sg13g2_tiehi", "VDD", 42 ],
+              [ "sg13g2_dlygate4sd3_1", "VDD", 48 ],
+              [ "sg13g2_nor2_1", "VDD", 10 ],
+              [ "sg13g2_decap_4", "VDD", 1 ],
+              [ "sg13g2_dfrbpq_1", "VDD", 42 ],
+              [ "sg13_lv_pmos", "1|3", 6 ],
+              [ "sg13_lv_pmos", "4", 6 ],
+              [ "sg13_hv_pmos", "1|3", 6 ],
+              [ "sg13_hv_pmos", "4", 6 ],
+              [ "sg13g2_GateLevelUpInv", "vdd", 6 ],
+              [ "sg13g2_nand4_1", "VDD", 2 ],
+              [ "sg13g2_xnor2_1", "VDD", 1 ],
+              [ "sg13g2_a221oi_1", "VDD", 1 ],
+              [ "sg13g2_a21o_1", "VDD", 5 ],
+              [ "sg13g2_buf_16", "VDD", 9 ],
+              [ "sg13g2_or3_1", "VDD", 1 ],
+              [ "sg13g2_a21oi_1", "VDD", 42 ],
+              [ "sg13g2_IOPadIOVss", "vdd", 2 ],
+              [ "sg13g2_o21ai_1", "VDD", 36 ],
+              [ "sg13g2_nor4_1", "VDD", 4 ],
+              [ "sg13g2_nand3_1", "VDD", 6 ],
+              [ "sg13g2_or2_1", "VDD", 1 ],
+              [ "sg13g2_a22oi_1", "VDD", 7 ],
+              [ "sg13g2_nand2_1", "VDD", 14 ],
+              [ "sg13g2_and3_1", "VDD", 2 ],
+              [ "sg13_hv_nmos", "1|3", 2 ],
+              [ "sg13g2_RCClampInverter", "supply", 2 ],
+              [ "sg13g2_RCClampResistor", "pin1", 2 ],
+              [ "sg13g2_mux2_1", "VDD", 2 ],
+              [ "sg13g2_xor2_1", "VDD", 2 ],
+              [ "sg13g2_nor2b_1", "VDD", 10 ],
+              [ "sg13g2_nand3b_1", "VDD", 3 ]
+            ]
+          ],
+          [
+            "VSS",
+            [
+              [ "sg13g2_decap_8", "VSS", 1 ],
+              [ "sg13g2_and2_1", "VSS", 7 ],
+              [ "sg13g2_nand2b_1", "VSS", 1 ],
+              [ "sg13g2_buf_1", "VSS", 18 ],
+              [ "sg13g2_nor3_1", "VSS", 16 ],
+              [ "sg13g2_inv_1", "VSS", 29 ],
+              [ "sg13g2_tiehi", "VSS", 42 ],
+              [ "sg13g2_dlygate4sd3_1", "VSS", 48 ],
+              [ "sg13g2_nor2_1", "VSS", 10 ],
+              [ "sg13g2_decap_4", "VSS", 1 ],
+              [ "sg13g2_dfrbpq_1", "VSS", 42 ],
+              [ "dantenna", "1", 29 ],
+              [ "rppd", "3", 6 ],
+              [ "sg13_hv_nmos", "1|3", 16 ],
+              [ "sg13_hv_nmos", "4", 16 ],
+              [ "sg13_lv_nmos", "1|3", 6 ],
+              [ "sg13_lv_nmos", "4", 6 ],
+              [ "sg13g2_GateLevelUpInv", "vss", 6 ],
+              [ "sg13g2_nand4_1", "VSS", 2 ],
+              [ "sg13g2_xnor2_1", "VSS", 1 ],
+              [ "sg13g2_a221oi_1", "VSS", 1 ],
+              [ "sg13g2_a21o_1", "VSS", 5 ],
+              [ "sg13g2_buf_16", "VSS", 9 ],
+              [ "sg13g2_or3_1", "VSS", 1 ],
+              [ "sg13g2_a21oi_1", "VSS", 42 ],
+              [ "sg13g2_IOPadIOVss", "vss", 2 ],
+              [ "sg13g2_o21ai_1", "VSS", 36 ],
+              [ "sg13g2_RCClampInverter", "iovss", 4 ],
+              [ "sg13g2_RCClampResistor", "sub", 4 ],
+              [ "sg13g2_nor4_1", "VSS", 4 ],
+              [ "sg13g2_nand3_1", "VSS", 6 ],
+              [ "sg13g2_or2_1", "VSS", 1 ],
+              [ "sg13g2_a22oi_1", "VSS", 7 ],
+              [ "sg13g2_nand2_1", "VSS", 14 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_and3_1", "VSS", 2 ],
+              [ "sg13g2_mux2_1", "VSS", 2 ],
+              [ "sg13g2_xor2_1", "VSS", 2 ],
+              [ "sg13g2_nor2b_1", "VSS", 10 ],
+              [ "sg13g2_nand3b_1", "VSS", 3 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadIn_5//sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/core",
+            [
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadIn_0//sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/core",
+            [
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadIn_2//sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/core",
+            [
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadIn_3//sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/core",
+            [
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadIn_1//sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/core",
+            [
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadIn_4//sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/core",
+            [
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ]
+            ]
+          ],
+          [
+            "reset",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "clk",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "rx",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "diag_shift",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "diag_in",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "diag_capture",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_2/sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_3/sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_0/sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_4/sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_5/sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_1/sg13g2_Clamp_P8N8D_0/gate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_2/sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_3/sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_0/sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_4/sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_5/sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "/sg13g2_IOPadOut16mA_1/sg13g2_Clamp_N8N8D_0/gate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "IOVDD",
+            [
+              [ "dpantenna", "2", 25 ],
+              [ "sg13_hv_pmos", "1|3", 6 ],
+              [ "sg13_hv_pmos", "4", 6 ],
+              [ "sg13g2_GateLevelUpInv", "iovdd", 6 ],
+              [ "sg13g2_IOPadIOVss", "iovdd", 2 ],
+              [ "sg13_hv_nmos", "1|3", 2 ],
+              [ "sg13g2_RCClampInverter", "supply", 2 ],
+              [ "sg13g2_RCClampResistor", "pin1", 2 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ],
+          [
+            "(no matching net)",
+            [
+              [ "", "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "halted",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "diag_out",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "phase[0]",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "phase[1]",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "phase[2]",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "tx",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "capture_pad/sg13g2_LevelDown:leveldown/padres",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "clk_pad/sg13g2_LevelDown:leveldown/padres",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "in_pad/sg13g2_LevelDown:leveldown/padres",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "reset_pad/sg13g2_LevelDown:leveldown/padres",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "shift_pad/sg13g2_LevelDown:leveldown/padres",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "rx_pad/sg13g2_LevelDown:leveldown/padres",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "rppd", "1|2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "halt_pad/ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "out_pad/ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "p0_pad/ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "p2_pad/ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "p1_pad/ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "tx_pad/ngate",
+            [
+              [ "sg13_hv_nmos", "2", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "sg13g2_GateLevelUpInv", "ngate", 1 ]
+            ]
+          ],
+          [
+            "halt_pad/pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "out_pad/pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "p0_pad/pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "p2_pad/pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "p1_pad/pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "tx_pad/pgate",
+            [
+              [ "sg13_hv_pmos", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "sg13g2_GateLevelUpInv", "pgate", 1 ]
+            ]
+          ],
+          [
+            "capture_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "clk_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "in_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "reset_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "rx_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "shift_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/sub!",
+            [
+              [ "rppd", "3", 1 ]
+            ]
+          ],
+          [
+            "east_iovdd/dummy_5",
+            [
+              [ "sg13g2_RCClampResistor", "proxysub", 1 ]
+            ]
+          ],
+          [
+            "west_iovdd/dummy_5",
+            [
+              [ "sg13g2_RCClampResistor", "proxysub", 1 ]
+            ]
+          ],
+          [
+            "north_vdd/dummy_6",
+            [
+              [ "sg13g2_RCClampResistor", "proxysub", 1 ]
+            ]
+          ],
+          [
+            "south_vdd/dummy_6",
+            [
+              [ "sg13g2_RCClampResistor", "proxysub", 1 ]
+            ]
+          ],
+          [
+            "VDD",
+            [
+              [ "sg13g2_decap_8", "VDD", 1 ],
+              [ "sg13g2_decap_4", "VDD", 1 ],
+              [ "bondpad_70x70_novias", "pad", 2 ],
+              [ "sg13g2_inv_1", "VDD", 29 ],
+              [ "sg13g2_o21ai_1", "VDD", 36 ],
+              [ "sg13g2_a21oi_1", "VDD", 42 ],
+              [ "sg13g2_nand2_1", "VDD", 14 ],
+              [ "sg13g2_nor2_1", "VDD", 10 ],
+              [ "sg13g2_nor2b_1", "VDD", 10 ],
+              [ "sg13g2_and2_1", "VDD", 7 ],
+              [ "sg13g2_nor3_1", "VDD", 16 ],
+              [ "sg13g2_nor4_1", "VDD", 4 ],
+              [ "sg13g2_mux2_1", "VDD", 2 ],
+              [ "sg13g2_nand4_1", "VDD", 2 ],
+              [ "sg13g2_a21o_1", "VDD", 5 ],
+              [ "sg13g2_or2_1", "VDD", 1 ],
+              [ "sg13g2_nand3_1", "VDD", 6 ],
+              [ "sg13g2_xor2_1", "VDD", 2 ],
+              [ "sg13g2_a22oi_1", "VDD", 7 ],
+              [ "sg13g2_and3_1", "VDD", 2 ],
+              [ "sg13g2_nand3b_1", "VDD", 3 ],
+              [ "sg13g2_nand2b_1", "VDD", 1 ],
+              [ "sg13g2_a221oi_1", "VDD", 1 ],
+              [ "sg13g2_or3_1", "VDD", 1 ],
+              [ "sg13g2_xnor2_1", "VDD", 1 ],
+              [ "sg13g2_dfrbpq_1", "VDD", 42 ],
+              [ "sg13g2_tiehi", "VDD", 42 ],
+              [ "sg13_hv_pmos", "1|3", 6 ],
+              [ "sg13_hv_pmos", "4", 6 ],
+              [ "sg13_lv_pmos", "1|3", 6 ],
+              [ "sg13_lv_pmos", "4", 6 ],
+              [ "sg13g2_buf_16", "VDD", 9 ],
+              [ "sg13g2_IOPadIOVss", "vdd", 2 ],
+              [ "sg13g2_buf_1", "VDD", 18 ],
+              [ "sg13g2_GateLevelUpInv", "vdd", 6 ],
+              [ "sg13g2_dlygate4sd3_1", "VDD", 48 ],
+              [ "sg13_hv_nmos", "1|3", 2 ],
+              [ "sg13g2_RCClampResistor", "pin1", 2 ],
+              [ "sg13g2_RCClampInverter", "supply", 2 ]
+            ]
+          ],
+          [
+            "VSS",
+            [
+              [ "sg13g2_decap_8", "VSS", 1 ],
+              [ "sg13g2_decap_4", "VSS", 1 ],
+              [ "bondpad_70x70_novias", "pad", 2 ],
+              [ "sg13g2_inv_1", "VSS", 29 ],
+              [ "sg13g2_o21ai_1", "VSS", 36 ],
+              [ "sg13g2_a21oi_1", "VSS", 42 ],
+              [ "sg13g2_nand2_1", "VSS", 14 ],
+              [ "sg13g2_nor2_1", "VSS", 10 ],
+              [ "sg13g2_nor2b_1", "VSS", 10 ],
+              [ "sg13g2_and2_1", "VSS", 7 ],
+              [ "sg13g2_nor3_1", "VSS", 16 ],
+              [ "sg13g2_nor4_1", "VSS", 4 ],
+              [ "sg13g2_mux2_1", "VSS", 2 ],
+              [ "sg13g2_nand4_1", "VSS", 2 ],
+              [ "sg13g2_a21o_1", "VSS", 5 ],
+              [ "sg13g2_or2_1", "VSS", 1 ],
+              [ "sg13g2_nand3_1", "VSS", 6 ],
+              [ "sg13g2_xor2_1", "VSS", 2 ],
+              [ "sg13g2_a22oi_1", "VSS", 7 ],
+              [ "sg13g2_and3_1", "VSS", 2 ],
+              [ "sg13g2_nand3b_1", "VSS", 3 ],
+              [ "sg13g2_nand2b_1", "VSS", 1 ],
+              [ "sg13g2_a221oi_1", "VSS", 1 ],
+              [ "sg13g2_or3_1", "VSS", 1 ],
+              [ "sg13g2_xnor2_1", "VSS", 1 ],
+              [ "sg13g2_dfrbpq_1", "VSS", 42 ],
+              [ "sg13g2_tiehi", "VSS", 42 ],
+              [ "sg13_hv_nmos", "1|3", 6 ],
+              [ "sg13_hv_nmos", "4", 6 ],
+              [ "sg13_lv_nmos", "1|3", 6 ],
+              [ "sg13_lv_nmos", "4", 6 ],
+              [ "sg13g2_buf_16", "VSS", 9 ],
+              [ "sg13g2_buf_1", "VSS", 18 ],
+              [ "sg13g2_GateLevelUpInv", "vss", 6 ],
+              [ "sg13g2_dlygate4sd3_1", "VSS", 48 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "IOVDD",
+            [
+              [ "bondpad_70x70_novias", "pad", 2 ],
+              [ "dpantenna", "2", 25 ],
+              [ "sg13_hv_nmos", "1|3", 2 ],
+              [ "sg13g2_RCClampResistor", "pin1", 2 ],
+              [ "sg13g2_RCClampInverter", "supply", 2 ],
+              [ "sg13g2_IOPadIOVss", "iovdd", 2 ],
+              [ "sg13_hv_pmos", "1|3", 6 ],
+              [ "sg13_hv_pmos", "4", 6 ],
+              [ "sg13g2_GateLevelUpInv", "iovdd", 6 ]
+            ]
+          ],
+          [
+            "IOVSS",
+            [
+              [ "bondpad_70x70_novias", "pad", 2 ],
+              [ "dantenna", "1", 29 ],
+              [ "sg13_hv_nmos", "1|3", 10 ],
+              [ "sg13_hv_nmos", "4", 10 ],
+              [ "sg13g2_RCClampInverter", "ground", 4 ],
+              [ "sg13g2_IOPadIOVss", "iovss", 2 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "halted",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "phase[0]",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "diag_out",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "phase[1]",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "phase[2]",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ],
+          [
+            "tx",
+            [
+              [ "dantenna", "2", 1 ],
+              [ "sg13_hv_pmos", "1|3", 1 ],
+              [ "sg13_hv_nmos", "1|3", 1 ],
+              [ "dpantenna", "1", 1 ]
+            ]
+          ]
+        ], [
+          [
+            "diag_shift",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "rx",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "reset",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "diag_in",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "clk",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ],
+          [
+            "diag_capture",
+            [
+              [ "bondpad_70x70_novias", "pad", 1 ],
+              [ "dantenna", "2", 1 ],
+              [ "dpantenna", "1", 1 ],
+              [ "rppd", "1|2", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "badelements": [
+      [
+        [
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ],
+          [
+            "(no matching instance)",
+            [
+              [ "", 0 ]
+            ]
+          ]
+        ], [
+          [
+            "IO_BOND_capture_pad",
+            [
+              [ "pad", 4 ]
+            ]
+          ],
+          [
+            "IO_BOND_clk_pad",
+            [
+              [ "pad", 4 ]
+            ]
+          ],
+          [
+            "IO_BOND_in_pad",
+            [
+              [ "pad", 4 ]
+            ]
+          ],
+          [
+            "IO_BOND_reset_pad",
+            [
+              [ "pad", 4 ]
+            ]
+          ],
+          [
+            "IO_BOND_rx_pad",
+            [
+              [ "pad", 4 ]
+            ]
+          ],
+          [
+            "IO_BOND_shift_pad",
+            [
+              [ "pad", 4 ]
+            ]
+          ],
+          [
+            "IO_BOND_east_iovdd",
+            [
+              [ "pad", 53 ]
+            ]
+          ],
+          [
+            "IO_BOND_east_iovss",
+            [
+              [ "pad", 57 ]
+            ]
+          ],
+          [
+            "IO_BOND_halt_pad",
+            [
+              [ "pad", 5 ]
+            ]
+          ],
+          [
+            "IO_BOND_north_vdd",
+            [
+              [ "pad", 403 ]
+            ]
+          ],
+          [
+            "IO_BOND_north_vss",
+            [
+              [ "pad", 397 ]
+            ]
+          ],
+          [
+            "IO_BOND_out_pad",
+            [
+              [ "pad", 5 ]
+            ]
+          ],
+          [
+            "IO_BOND_p0_pad",
+            [
+              [ "pad", 5 ]
+            ]
+          ],
+          [
+            "IO_BOND_p1_pad",
+            [
+              [ "pad", 5 ]
+            ]
+          ],
+          [
+            "IO_BOND_p2_pad",
+            [
+              [ "pad", 5 ]
+            ]
+          ],
+          [
+            "IO_BOND_south_vdd",
+            [
+              [ "pad", 403 ]
+            ]
+          ],
+          [
+            "IO_BOND_south_vss",
+            [
+              [ "pad", 397 ]
+            ]
+          ],
+          [
+            "IO_BOND_tx_pad",
+            [
+              [ "pad", 5 ]
+            ]
+          ],
+          [
+            "IO_BOND_west_iovdd",
+            [
+              [ "pad", 53 ]
+            ]
+          ],
+          [
+            "IO_BOND_west_iovss",
+            [
+              [ "pad", 57 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_IOPadOut16mA_1//sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 51 ],
+              [ "2", 3 ],
+              [ "4", 51 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_0//sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 51 ],
+              [ "2", 3 ],
+              [ "4", 51 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_5//sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 51 ],
+              [ "2", 3 ],
+              [ "4", 51 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_4//sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 51 ],
+              [ "2", 3 ],
+              [ "4", 51 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_3//sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 51 ],
+              [ "2", 3 ],
+              [ "4", 51 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_2//sg13g2_Clamp_P8N8D_0/sg13_hv_pmos:0",
+            [
+              [ "1", 51 ],
+              [ "2", 3 ],
+              [ "4", 51 ]
+            ]
+          ]
+        ], [
+          [
+            "tx_pad/sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 53 ],
+              [ "2", 3 ],
+              [ "4", 53 ]
+            ]
+          ],
+          [
+            "p2_pad/sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 53 ],
+              [ "2", 3 ],
+              [ "4", 53 ]
+            ]
+          ],
+          [
+            "p1_pad/sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 53 ],
+              [ "2", 3 ],
+              [ "4", 53 ]
+            ]
+          ],
+          [
+            "p0_pad/sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 53 ],
+              [ "2", 3 ],
+              [ "4", 53 ]
+            ]
+          ],
+          [
+            "out_pad/sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 53 ],
+              [ "2", 3 ],
+              [ "4", 53 ]
+            ]
+          ],
+          [
+            "halt_pad/sg13g2_Clamp_P8N8D:pclamp/sg13_hv_pmos:clamp_g0_r0",
+            [
+              [ "1", 53 ],
+              [ "2", 3 ],
+              [ "4", 53 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_IOPadOut16mA_1//sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 460 ],
+              [ "2", 3 ],
+              [ "4", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_0//sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 460 ],
+              [ "2", 3 ],
+              [ "4", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_5//sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 460 ],
+              [ "2", 3 ],
+              [ "4", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_4//sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 460 ],
+              [ "2", 3 ],
+              [ "4", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_3//sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 460 ],
+              [ "2", 3 ],
+              [ "4", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadOut16mA_2//sg13g2_Clamp_N8N8D_0/sg13_hv_nmos:0",
+            [
+              [ "1", 460 ],
+              [ "2", 3 ],
+              [ "4", 460 ]
+            ]
+          ]
+        ], [
+          [
+            "tx_pad/sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 57 ],
+              [ "2", 3 ],
+              [ "4", 57 ]
+            ]
+          ],
+          [
+            "p2_pad/sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 57 ],
+              [ "2", 3 ],
+              [ "4", 57 ]
+            ]
+          ],
+          [
+            "p1_pad/sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 57 ],
+              [ "2", 3 ],
+              [ "4", 57 ]
+            ]
+          ],
+          [
+            "p0_pad/sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 57 ],
+              [ "2", 3 ],
+              [ "4", 57 ]
+            ]
+          ],
+          [
+            "out_pad/sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 57 ],
+              [ "2", 3 ],
+              [ "4", 57 ]
+            ]
+          ],
+          [
+            "halt_pad/sg13g2_Clamp_N8N8D:nclamp/sg13_hv_nmos:clamp_g0",
+            [
+              [ "1", 57 ],
+              [ "2", 3 ],
+              [ "4", 57 ]
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          [
+            "sg13g2_IOPadIn_4//sg13g2_LevelDown_0//sg13g2_SecondaryProtection_0/rppd:0",
+            [
+              [ "1", 5 ],
+              [ "3", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadIn_3//sg13g2_LevelDown_0//sg13g2_SecondaryProtection_0/rppd:0",
+            [
+              [ "1", 5 ],
+              [ "3", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadIn_2//sg13g2_LevelDown_0//sg13g2_SecondaryProtection_0/rppd:0",
+            [
+              [ "1", 5 ],
+              [ "3", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadIn_1//sg13g2_LevelDown_0//sg13g2_SecondaryProtection_0/rppd:0",
+            [
+              [ "1", 5 ],
+              [ "3", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadIn_0//sg13g2_LevelDown_0//sg13g2_SecondaryProtection_0/rppd:0",
+            [
+              [ "1", 5 ],
+              [ "3", 460 ]
+            ]
+          ],
+          [
+            "sg13g2_IOPadIn_5//sg13g2_LevelDown_0//sg13g2_SecondaryProtection_0/rppd:0",
+            [
+              [ "1", 5 ],
+              [ "3", 460 ]
+            ]
+          ]
+        ], [
+          [
+            "shift_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/rppd:R",
+            [
+              [ "1", 5 ],
+              [ "3", 1 ]
+            ]
+          ],
+          [
+            "rx_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/rppd:R",
+            [
+              [ "1", 5 ],
+              [ "3", 1 ]
+            ]
+          ],
+          [
+            "reset_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/rppd:R",
+            [
+              [ "1", 5 ],
+              [ "3", 1 ]
+            ]
+          ],
+          [
+            "in_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/rppd:R",
+            [
+              [ "1", 5 ],
+              [ "3", 1 ]
+            ]
+          ],
+          [
+            "clk_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/rppd:R",
+            [
+              [ "1", 5 ],
+              [ "3", 1 ]
+            ]
+          ],
+          [
+            "capture_pad/sg13g2_LevelDown:leveldown/sg13g2_SecondaryProtection:secondprot/rppd:R",
+            [
+              [ "1", 5 ],
+              [ "3", 1 ]
+            ]
+          ]
+        ]
+      ]
+   ],
+   "pins": [
+      [
+        "VDD",
+        "VSS",
+        "reset",
+        "clk",
+        "rx",
+        "diag_shift",
+        "diag_in",
+        "diag_capture",
+        "IOVDD",
+        "halted",
+        "phase[0]",
+        "diag_out",
+        "phase[1]",
+        "phase[2]",
+        "tx",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)"
+      ], [
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "(no matching pin)",
+        "tx",
+        "VSS",
+        "VDD",
+        "IOVSS",
+        "IOVDD",
+        "phase[2]",
+        "phase[1]",
+        "phase[0]"
+      ]
+   ]
+  }
+]

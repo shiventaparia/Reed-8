@@ -1,0 +1,1110 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+
+-- Executing script file `formal/reed8.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/reed8.v
+Parsing Verilog input from `rtl/reed8.v' to AST representation.
+Generating RTLIL representation for module `\reed8'.
+Successfully finished Verilog frontend.
+
+2. Executing PROC pass (convert processes to netlists).
+
+2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $rtl/reed8.v:36$proc$58 in module reed8.
+Removed a total of 0 dead cases.
+
+2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+2.4. Executing PROC_INIT pass (extract init attributes).
+
+2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~13 debug messages>
+
+2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\reed8.$rtl/reed8.v:36$proc$58'.
+     1/9: $0\bitno[2:0]
+     2/9: $0\ripple[0:0]
+     3/9: $0\op[3:0]
+     4/9: $0\arg[7:0]
+     5/9: $0\pc[7:0]
+     6/9: $0\phase[2:0]
+     7/9: $0\z[0:0]
+     8/9: $0\c[0:0]
+     9/9: $0\a[7:0]
+
+2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\reed8.\a' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$181' with positive edge clock.
+Creating register for signal `\reed8.\c' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$182' with positive edge clock.
+Creating register for signal `\reed8.\z' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$183' with positive edge clock.
+Creating register for signal `\reed8.\phase' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$184' with positive edge clock.
+Creating register for signal `\reed8.\pc' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$185' with positive edge clock.
+Creating register for signal `\reed8.\arg' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$186' with positive edge clock.
+Creating register for signal `\reed8.\op' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$187' with positive edge clock.
+Creating register for signal `\reed8.\bitno' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$188' with positive edge clock.
+Creating register for signal `\reed8.\ripple' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$189' with positive edge clock.
+
+2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 13 empty switches in `\reed8.$rtl/reed8.v:36$proc$58'.
+Removing empty process `reed8.$rtl/reed8.v:36$proc$58'.
+Cleaned up 13 empty switches.
+
+2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+<suppressed ~9 debug messages>
+
+3. Executing EXPOSE pass (exposing internal signals as outputs).
+New module port: reed8/z
+New module port: reed8/c
+New module port: reed8/bitno
+New module port: reed8/pc
+New module port: reed8/a
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1.1. Analyzing design hierarchy..
+Top module:  \reed8
+
+4.1.2. Analyzing design hierarchy..
+Top module:  \reed8
+Removed 0 unused modules.
+
+4.2. Executing PROC pass (convert processes to netlists).
+
+4.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+4.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+4.2.4. Executing PROC_INIT pass (extract init attributes).
+
+4.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+4.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+4.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+4.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.3. Executing FUTURE pass.
+
+4.4. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.5. Executing CHECK pass (checking for obvious problems).
+Checking module reed8...
+Found and reported 0 problems.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8..
+Removed 0 unused cells and 44 unused wires.
+<suppressed ~1 debug messages>
+
+4.7. Executing OPT pass (performing simple optimizations).
+
+4.7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reed8'.
+Computing hashes of 155 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+Computing hashes of 120 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+Computing hashes of 114 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+<suppressed ~123 debug messages>
+Removed a total of 41 cells.
+
+4.7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \reed8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~60 debug messages>
+
+4.7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \reed8.
+    New ctrl vector for $pmux cell $procmux$109: { $auto$opt_reduce.cc:137:opt_pmux$191 $procmux$144_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$190: { $procmux$176_CMP $procmux$135_CMP }
+  Optimizing cells in module \reed8.
+Performed a total of 2 changes.
+
+4.7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reed8'.
+Computing hashes of 115 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+Computing hashes of 114 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+4.7.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8..
+Removed 0 unused cells and 36 unused wires.
+<suppressed ~1 debug messages>
+
+4.7.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.7.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.7.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \reed8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~62 debug messages>
+
+4.7.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \reed8.
+    New ctrl vector for $pmux cell $procmux$128: { $auto$opt_reduce.cc:137:opt_pmux$193 $procmux$111_CMP $procmux$112_CMP $procmux$104_CMP $procmux$121_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$192: { $procmux$132_CMP $procmux$110_CMP }
+  Optimizing cells in module \reed8.
+Performed a total of 2 changes.
+
+4.7.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reed8'.
+Computing hashes of 115 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+Removed a total of 0 cells.
+
+4.7.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8..
+
+4.7.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.7.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.7.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \reed8..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~59 debug messages>
+
+4.7.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \reed8.
+Performed a total of 0 changes.
+
+4.7.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reed8'.
+Computing hashes of 115 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+Removed a total of 0 cells.
+
+4.7.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8..
+
+4.7.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.7.20. Finished fast OPT passes. (There is nothing left to do.)
+
+4.8. Executing WREDUCE pass (reducing word size of cells).
+Removed top 3 bits (of 4) from port B of cell reed8.$rtl/reed8.v:28$eq$30 ($eq).
+Removed top 2 bits (of 4) from port B of cell reed8.$rtl/reed8.v:28$eq$31 ($eq).
+Removed top 2 bits (of 4) from port B of cell reed8.$rtl/reed8.v:28$eq$33 ($eq).
+Removed top 1 bits (of 4) from port B of cell reed8.$rtl/reed8.v:30$eq$37 ($eq).
+Removed top 1 bits (of 4) from port B of cell reed8.$rtl/reed8.v:31$eq$39 ($eq).
+Removed top 2 bits (of 3) from port B of cell reed8.$rtl/reed8.v:48$add$59 ($add).
+Removed top 1 bits (of 3) from port B of cell reed8.$rtl/reed8.v:57$eq$60 ($eq).
+Removed top 1 bits (of 4) from port B of cell reed8.$rtl/reed8.v:72$eq$67 ($eq).
+Removed top 30 bits (of 32) from mux cell reed8.$rtl/reed8.v:72$ternary$68 ($mux).
+Removed top 29 bits (of 32) from port B of cell reed8.$rtl/reed8.v:81$le$69 ($le).
+Removed top 1 bits (of 4) from port B of cell reed8.$rtl/reed8.v:81$eq$70 ($eq).
+Removed top 1 bits (of 3) from port B of cell reed8.$procmux$144_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell reed8.$procmux$147_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell reed8.$procmux$176_CMP0 ($eq).
+Removed top 30 bits (of 32) from wire reed8.$rtl/reed8.v:72$ternary$68_Y.
+
+4.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+4.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.11. Executing OPT pass (performing simple optimizations).
+
+4.11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8.
+
+4.11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\reed8'.
+Computing hashes of 115 cells of `\reed8'.
+Finding duplicate cells in `\reed8'.
+Removed a total of 0 cells.
+
+4.11.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8..
+
+4.11.4. Finished fast OPT passes.
+
+4.12. Executing SORT pass.
+
+4.13. Printing statistics.
+
+=== reed8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      117 wires
+      265 wire bits
+       23 public wires
+       51 public wire bits
+       10 ports
+       28 port bits
+      115 cells
+        1   $add
+        3   $and
+        9   $dff
+       22   $eq
+        1   $le
+        6   $logic_and
+        4   $logic_not
+       14   $logic_or
+       38   $mux
+        2   $or
+        6   $pmux
+        1   $reduce_and
+        1   $reduce_bool
+        3   $reduce_or
+        4   $xor
+
+4.14. Executing CHECK pass (checking for obvious problems).
+Checking module reed8...
+Found and reported 0 problems.
+
+5. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up time step 1:
+Import set-constraint for this timestep: \reset = 1'1
+Final constraint equation: \reset = 1'1
+Imported 115 cells to SAT database.
+No constraints for initial state found.
+
+
+Setting up time step 2:
+Final constraint equation: { } = { }
+Imported 115 cells to SAT database.
+Import proof-constraint: \phase = 3'000
+Import proof-constraint: \bitno = 3'000
+Import proof-constraint: \a = 8'00000000
+Import proof-constraint: \pc = 8'00000000
+Import proof-constraint: \c = 1'0
+Import proof-constraint: \z = 1'1
+Import proof-constraint: \tx = 1'0
+Final proof equation: { \tx \z \c \pc \a \bitno \phase } = 25'0100000000000000000000000
+
+Solving problem with 2933 variables and 7926 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+6. Executing Verilog-2005 frontend: formal/instruction.sv
+Parsing formal SystemVerilog input from `formal/instruction.sv' to AST representation.
+Generating RTLIL representation for module `\instruction'.
+Successfully finished Verilog frontend.
+
+7. Executing PREP pass.
+
+7.1. Executing HIERARCHY pass (managing design hierarchy).
+
+7.1.1. Analyzing design hierarchy..
+Top module:  \instruction
+Used module:     \reed8
+
+7.1.2. Analyzing design hierarchy..
+Top module:  \instruction
+Used module:     \reed8
+Removed 0 unused modules.
+Module instruction directly or indirectly contains formal properties -> setting "keep" attribute.
+
+7.2. Executing PROC pass (convert processes to netlists).
+
+7.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+7.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 5 switch rules as full_case in process $formal/instruction.sv:29$proc$242 in module instruction.
+Removed a total of 0 dead cases.
+
+7.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 6 assignments to connections.
+
+7.2.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\instruction.$formal/instruction.sv:8$proc$284'.
+  Set init value: \cycle = 6'000000
+
+7.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+7.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~9 debug messages>
+
+7.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\instruction.$formal/instruction.sv:8$proc$284'.
+Creating decoders for process `\instruction.$formal/instruction.sv:53$proc$260'.
+     1/6: $formal/instruction.sv:62$assert$282_EN
+     2/6: $formal/instruction.sv:61$assert$280_EN
+     3/6: $formal/instruction.sv:60$assert$275_EN
+     4/6: $formal/instruction.sv:58$assert$269_EN
+     5/6: $formal/instruction.sv:56$assume$266_EN
+     6/6: $formal/instruction.sv:55$assume$262_EN
+Creating decoders for process `\instruction.$formal/instruction.sv:29$proc$242'.
+     1/7: $1\new_z[0:0]
+     2/7: $4\new_pc[7:0]
+     3/7: $1\new_c[0:0]
+     4/7: $2\new_pc[7:0]
+     5/7: $1\new_a[7:0]
+     6/7: $3\new_pc[7:0]
+     7/7: $1\new_pc[7:0]
+Creating decoders for process `\instruction.$formal/instruction.sv:9$proc$197'.
+
+7.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\instruction.\new_a' from process `\instruction.$formal/instruction.sv:29$proc$242'.
+No latch inferred for signal `\instruction.\new_pc' from process `\instruction.$formal/instruction.sv:29$proc$242'.
+No latch inferred for signal `\instruction.\new_c' from process `\instruction.$formal/instruction.sv:29$proc$242'.
+No latch inferred for signal `\instruction.\new_z' from process `\instruction.$formal/instruction.sv:29$proc$242'.
+
+7.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\instruction.\cycle' using process `\instruction.$formal/instruction.sv:9$proc$197'.
+  created $dff cell `$procdff$353' with positive edge clock.
+
+7.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+7.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `instruction.$formal/instruction.sv:8$proc$284'.
+Found and cleaned up 4 empty switches in `\instruction.$formal/instruction.sv:53$proc$260'.
+Removing empty process `instruction.$formal/instruction.sv:53$proc$260'.
+Found and cleaned up 5 empty switches in `\instruction.$formal/instruction.sv:29$proc$242'.
+Removing empty process `instruction.$formal/instruction.sv:29$proc$242'.
+Removing empty process `instruction.$formal/instruction.sv:9$proc$197'.
+Cleaned up 9 empty switches.
+
+7.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+<suppressed ~10 debug messages>
+Optimizing module reed8.
+
+7.3. Executing CHECK pass (checking for obvious problems).
+Checking module instruction...
+Checking module reed8...
+Found and reported 0 problems.
+
+7.4. Executing FLATTEN pass (flatten design).
+Deleting now unused module reed8.
+<suppressed ~1 debug messages>
+
+7.5. Executing FUTURE pass.
+
+7.6. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+<suppressed ~9 debug messages>
+
+7.7. Executing CHECK pass (checking for obvious problems).
+Checking module instruction...
+Found and reported 0 problems.
+
+7.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instruction..
+Removed 2 unused cells and 103 unused wires.
+<suppressed ~6 debug messages>
+
+7.9. Executing OPT pass (performing simple optimizations).
+
+7.9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+
+7.9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instruction'.
+Computing hashes of 271 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+Computing hashes of 219 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+Computing hashes of 213 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+<suppressed ~174 debug messages>
+Removed a total of 58 cells.
+
+7.9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instruction..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$345.
+    dead port 2/2 on $mux $procmux$324.
+    dead port 2/2 on $mux $procmux$306.
+Removed 3 multiplexer ports.
+<suppressed ~108 debug messages>
+
+7.9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instruction.
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$109: { $auto$opt_reduce.cc:137:opt_pmux$356 $flatten\dut.$procmux$112_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$355: { $flatten\dut.$procmux$93_CMP $flatten\dut.$procmux$111_CMP }
+  Optimizing cells in module \instruction.
+Performed a total of 2 changes.
+
+7.9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instruction'.
+Computing hashes of 211 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+Computing hashes of 208 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+7.9.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instruction..
+Removed 0 unused cells and 58 unused wires.
+<suppressed ~1 debug messages>
+
+7.9.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+
+7.9.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.9.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instruction..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~103 debug messages>
+
+7.9.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instruction.
+    New ctrl vector for $pmux cell $flatten\dut.$procmux$128: { $auto$opt_reduce.cc:137:opt_pmux$358 $flatten\dut.$procmux$111_CMP $flatten\dut.$procmux$112_CMP $flatten\dut.$procmux$104_CMP $flatten\dut.$procmux$121_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:131:opt_pmux$357: { $flatten\dut.$procmux$110_CMP $flatten\dut.$procmux$132_CMP }
+  Optimizing cells in module \instruction.
+Performed a total of 2 changes.
+
+7.9.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instruction'.
+Computing hashes of 209 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+Removed a total of 0 cells.
+
+7.9.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instruction..
+
+7.9.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+
+7.9.14. Rerunning OPT passes. (Maybe there is more to do..)
+
+7.9.15. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \instruction..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~100 debug messages>
+
+7.9.16. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \instruction.
+Performed a total of 0 changes.
+
+7.9.17. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instruction'.
+Computing hashes of 209 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+Removed a total of 0 cells.
+
+7.9.18. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instruction..
+
+7.9.19. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+
+7.9.20. Finished fast OPT passes. (There is nothing left to do.)
+
+7.10. Executing WREDUCE pass (reducing word size of cells).
+Removed top 26 bits (of 32) from mux cell instruction.$formal/instruction.sv:12$ternary$205 ($mux).
+Removed top 26 bits (of 32) from mux cell instruction.$formal/instruction.sv:12$ternary$206 ($mux).
+Removed top 28 bits (of 32) from port B of cell instruction.$formal/instruction.sv:13$lt$207 ($lt).
+Removed top 28 bits (of 32) from port B of cell instruction.$formal/instruction.sv:13$lt$208 ($lt).
+Removed top 27 bits (of 32) from port B of cell instruction.$formal/instruction.sv:13$lt$209 ($lt).
+Removed top 27 bits (of 32) from port B of cell instruction.$formal/instruction.sv:14$lt$211 ($lt).
+Removed top 1 bits (of 4) from port B of cell instruction.$formal/instruction.sv:14$eq$212 ($eq).
+Removed top 30 bits (of 32) from mux cell instruction.$formal/instruction.sv:14$ternary$213 ($mux).
+Removed top 30 bits (of 32) from mux cell instruction.$formal/instruction.sv:14$ternary$214 ($mux).
+Removed top 29 bits (of 32) from mux cell instruction.$formal/instruction.sv:14$ternary$215 ($mux).
+Removed top 29 bits (of 32) from mux cell instruction.$formal/instruction.sv:14$ternary$216 ($mux).
+Removed top 29 bits (of 32) from mux cell instruction.$formal/instruction.sv:13$ternary$217 ($mux).
+Removed top 29 bits (of 32) from mux cell instruction.$formal/instruction.sv:13$ternary$218 ($mux).
+Removed top 29 bits (of 32) from mux cell instruction.$formal/instruction.sv:13$ternary$219 ($mux).
+Removed top 2 bits (of 3) from port B of cell instruction.$formal/instruction.sv:16$eq$221 ($eq).
+Removed top 1 bits (of 3) from port B of cell instruction.$formal/instruction.sv:17$eq$223 ($eq).
+Removed top 31 bits (of 32) from mux cell instruction.$formal/instruction.sv:19$ternary$237 ($mux).
+Removed top 31 bits (of 32) from mux cell instruction.$formal/instruction.sv:19$ternary$239 ($mux).
+Removed top 31 bits (of 32) from mux cell instruction.$formal/instruction.sv:18$ternary$241 ($mux).
+Removed top 7 bits (of 8) from port B of cell instruction.$formal/instruction.sv:33$add$243 ($add).
+Removed top 1 bits (of 9) from port A of cell instruction.$formal/instruction.sv:37$add$245 ($add).
+Removed top 1 bits (of 9) from port A of cell instruction.$formal/instruction.sv:45$add$251 ($add).
+Removed top 29 bits (of 32) from port B of cell instruction.$formal/instruction.sv:50$le$254 ($le).
+Removed top 29 bits (of 32) from mux cell instruction.$formal/instruction.sv:60$ternary$276 ($mux).
+Removed top 29 bits (of 32) from port B of cell instruction.$formal/instruction.sv:60$eq$277 ($eq).
+Removed top 1 bits (of 4) from port B of cell instruction.$procmux$331_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell instruction.$procmux$332_CMP0 ($eq).
+Removed top 1 bits (of 4) from port B of cell instruction.$procmux$333_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell instruction.$procmux$334_CMP0 ($eq).
+Removed top 2 bits (of 4) from port B of cell instruction.$procmux$335_CMP0 ($eq).
+Removed top 3 bits (of 4) from port B of cell instruction.$procmux$336_CMP0 ($eq).
+Removed top 29 bits (of 32) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:81$le$69 ($le).
+Removed top 1 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:66$eq$63 ($eq).
+Removed top 1 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:66$eq$62 ($eq).
+Removed top 1 bits (of 3) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:57$eq$60 ($eq).
+Removed top 2 bits (of 3) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:48$add$59 ($add).
+Removed top 1 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:31$eq$39 ($eq).
+Removed top 1 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:30$eq$37 ($eq).
+Removed top 3 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:28$eq$30 ($eq).
+Removed top 2 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:25$eq$20 ($eq).
+Removed top 2 bits (of 4) from port B of cell instruction.$flatten\dut.$rtl/reed8.v:25$eq$18 ($eq).
+Removed top 1 bits (of 3) from port B of cell instruction.$flatten\dut.$procmux$112_CMP0 ($eq).
+Removed top 1 bits (of 3) from port B of cell instruction.$flatten\dut.$procmux$93_CMP0 ($eq).
+Removed top 2 bits (of 3) from port B of cell instruction.$flatten\dut.$procmux$85_CMP0 ($eq).
+Removed top 30 bits (of 32) from mux cell instruction.$flatten\dut.$rtl/reed8.v:72$ternary$68 ($mux).
+Removed top 30 bits (of 32) from wire instruction.$flatten\dut.$rtl/reed8.v:72$ternary$68_Y.
+Removed top 29 bits (of 32) from wire instruction.$formal/instruction.sv:60$ternary$276_Y.
+Removed top 31 bits (of 32) from wire instruction.$formal/instruction.sv:18$extend$240_Y.
+Removed top 31 bits (of 32) from wire instruction.$formal/instruction.sv:19$ternary$239_Y.
+Removed top 31 bits (of 32) from wire instruction.$formal/instruction.sv:19$ternary$237_Y.
+Removed top 31 bits (of 32) from wire instruction.$formal/instruction.sv:19$extend$236_Y.
+Removed top 29 bits (of 32) from wire instruction.$formal/instruction.sv:13$ternary$218_Y.
+Removed top 29 bits (of 32) from wire instruction.$formal/instruction.sv:13$ternary$217_Y.
+Removed top 29 bits (of 32) from wire instruction.$formal/instruction.sv:14$ternary$216_Y.
+Removed top 29 bits (of 32) from wire instruction.$formal/instruction.sv:14$ternary$215_Y.
+Removed top 30 bits (of 32) from wire instruction.$formal/instruction.sv:14$ternary$214_Y.
+Removed top 30 bits (of 32) from wire instruction.$formal/instruction.sv:14$ternary$213_Y.
+Removed top 26 bits (of 32) from wire instruction.$formal/instruction.sv:12$ternary$205_Y.
+
+7.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instruction..
+Removed 0 unused cells and 16 unused wires.
+<suppressed ~1 debug messages>
+
+7.12. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+7.13. Executing OPT pass (performing simple optimizations).
+
+7.13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module instruction.
+
+7.13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\instruction'.
+Computing hashes of 209 cells of `\instruction'.
+Finding duplicate cells in `\instruction'.
+Removed a total of 0 cells.
+
+7.13.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \instruction..
+
+7.13.4. Finished fast OPT passes.
+
+7.14. Executing SORT pass.
+
+7.15. Printing statistics.
+
+=== instruction ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      213 wires
+      867 wire bits
+       51 public wires
+      156 public wire bits
+        2 ports
+        2 port bits
+      209 cells
+        6   $add
+        4   $and
+        7   $anyconst
+        6   $check
+       10   $dff
+       46   $eq
+        1   $ge
+        1   $gt
+        2   $le
+        9   $logic_and
+        8   $logic_not
+       19   $logic_or
+        5   $lt
+       54   $mux
+        1   $not
+        3   $or
+        9   $pmux
+        1   $reduce_and
+        1   $reduce_bool
+        3   $reduce_or
+        1   $scopeinfo
+        5   $shiftx
+        2   $sub
+        5   $xor
+
+7.16. Executing CHECK pass (checking for obvious problems).
+Checking module instruction...
+Found and reported 0 problems.
+
+8. Executing SAT pass (solving SAT problems in the circuit).
+Using SAT solver `minisat`.
+
+Setting up time step 1:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import set-constraint from init attribute: \cycle = 6'000000
+Final init constraint equation: \cycle = 6'000000
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 2:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 3:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 4:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 5:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 6:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 7:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 8:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 9:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 10:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 11:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 12:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 13:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 14:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 15:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 16:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 17:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 18:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 19:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 20:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 21:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 22:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 23:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 24:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 25:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 26:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 27:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 28:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 29:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 30:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 31:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 32:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 33:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 34:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 35:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 36:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+
+Setting up time step 37:
+Final constraint equation: { } = { }
+Imported 221 cells to SAT database.
+Import constraint from assume cell: $formal/instruction.sv:55$logic_and$265_Y when $formal/instruction.sv:55$assume$262_EN.
+Import constraint from assume cell: $formal/instruction.sv:56$eq$267_Y when $formal/instruction.sv:55$assume$262_EN.
+Import proof for assert: $formal/instruction.sv:58$eq$270_Y when $formal/instruction.sv:58$assert$269_EN.
+Import proof for assert: $formal/instruction.sv:60$logic_and$279_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:61$eq$281_Y when $formal/instruction.sv:60$assert$275_EN.
+Import proof for assert: $formal/instruction.sv:62$eq$283_Y when $formal/instruction.sv:62$assert$282_EN.
+Import show expression: \clk
+Import show expression: \ignored_rx
+Import show expression: \cycle
+Import show expression: \dut.ripple
+Import show expression: \dut.bitno
+Import show expression: \dut.op
+Import show expression: \dut.arg
+Import show expression: \dut.pc
+Import show expression: \dut.phase
+Import show expression: \dut.z
+Import show expression: \dut.c
+Import show expression: \dut.a
+
+Solving problem with 144141 variables and 400375 clauses..
+SAT proof finished - no model found: SUCCESS!
+
+                  /$$$$$$      /$$$$$$$$     /$$$$$$$    
+                 /$$__  $$    | $$_____/    | $$__  $$   
+                | $$  \ $$    | $$          | $$  \ $$   
+                | $$  | $$    | $$$$$       | $$  | $$   
+                | $$  | $$    | $$__/       | $$  | $$   
+                | $$/$$ $$    | $$          | $$  | $$   
+                |  $$$$$$/ /$$| $$$$$$$$ /$$| $$$$$$$//$$
+                 \____ $$$|__/|________/|__/|_______/|__/
+                       \__/                              
+
+End of script. Logfile hash: 19a26027b5, time: 1.47s, user: 1.36s, system: 0.11s, MEM: 150.98 MB peak
+Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+Time spent: 97% 2x sat (1 sec), 0% 12x opt_clean (0 sec), ...

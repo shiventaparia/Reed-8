@@ -1,0 +1,260 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+
+-- Running command `read_verilog host/reed8_host.v; hierarchy -check -top reed8_host; proc; memory -nomap; check -assert; stat' --
+
+1. Executing Verilog-2005 frontend: host/reed8_host.v
+Parsing Verilog input from `host/reed8_host.v' to AST representation.
+Generating RTLIL representation for module `\reed8_host'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \reed8_host
+
+2.2. Analyzing design hierarchy..
+Top module:  \reed8_host
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 7 switch rules as full_case in process $host/reed8_host.v:29$proc$16 in module reed8_host.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 18 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~8 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+     1/54: $3$lookahead\pc$13[7:0]$78
+     2/54: $3$bitselwrite$pos$host/reed8_host.v:68$1[2:0]$75
+     3/54: $3$lookahead\data$15[7:0]$80
+     4/54: $3$lookahead\addr$14[7:0]$79
+     5/54: $3$bitselwrite$pos$host/reed8_host.v:77$3[2:0]$77
+     6/54: $3$bitselwrite$pos$host/reed8_host.v:71$2[2:0]$76
+     7/54: $4$memwr$\ram$host/reed8_host.v:58$6_EN[7:0]$73
+     8/54: $4$memwr$\ram$host/reed8_host.v:58$6_DATA[7:0]$72
+     9/54: $4$memwr$\ram$host/reed8_host.v:58$6_ADDR[7:0]$71
+    10/54: $3$memwr$\ram$host/reed8_host.v:58$6_EN[7:0]$69
+    11/54: $3$memwr$\ram$host/reed8_host.v:58$6_DATA[7:0]$68
+    12/54: $3$memwr$\ram$host/reed8_host.v:58$6_ADDR[7:0]$67
+    13/54: $2$memwr$\ram$host/reed8_host.v:58$6_EN[7:0]$63
+    14/54: $2$memwr$\ram$host/reed8_host.v:58$6_DATA[7:0]$62
+    15/54: $2$memwr$\ram$host/reed8_host.v:58$6_ADDR[7:0]$61
+    16/54: $2$lookahead\data$15[7:0]$66
+    17/54: $2$lookahead\addr$14[7:0]$65
+    18/54: $2$lookahead\pc$13[7:0]$64
+    19/54: $2$bitselwrite$pos$host/reed8_host.v:77$3[2:0]$60
+    20/54: $2$bitselwrite$pos$host/reed8_host.v:71$2[2:0]$59
+    21/54: $2$bitselwrite$pos$host/reed8_host.v:68$1[2:0]$58
+    22/54: $2$memwr$\ram$host/reed8_host.v:33$5_EN[7:0]$54
+    23/54: $2$memwr$\ram$host/reed8_host.v:33$5_DATA[7:0]$53
+    24/54: $2$memwr$\ram$host/reed8_host.v:33$5_ADDR[7:0]$52
+    25/54: $2$memwr$\rom$host/reed8_host.v:32$4_EN[11:0]$49
+    26/54: $2$memwr$\rom$host/reed8_host.v:32$4_DATA[11:0]$48
+    27/54: $2$memwr$\rom$host/reed8_host.v:32$4_ADDR[7:0]$47
+    28/54: $1$lookahead\data$15[7:0]$46
+    29/54: $1$lookahead\addr$14[7:0]$45
+    30/54: $1$lookahead\pc$13[7:0]$44
+    31/54: $0\tick[3:0]
+    32/54: $1$memwr$\ram$host/reed8_host.v:33$5_EN[7:0]$40
+    33/54: $1$memwr$\ram$host/reed8_host.v:33$5_DATA[7:0]$39
+    34/54: $1$memwr$\ram$host/reed8_host.v:33$5_ADDR[7:0]$38
+    35/54: $1$memwr$\rom$host/reed8_host.v:32$4_EN[11:0]$37
+    36/54: $1$memwr$\rom$host/reed8_host.v:32$4_DATA[11:0]$36
+    37/54: $1$memwr$\rom$host/reed8_host.v:32$4_ADDR[7:0]$35
+    38/54: $1$memwr$\ram$host/reed8_host.v:58$6_EN[7:0]$43
+    39/54: $1$memwr$\ram$host/reed8_host.v:58$6_DATA[7:0]$42
+    40/54: $1$memwr$\ram$host/reed8_host.v:58$6_ADDR[7:0]$41
+    41/54: $1$bitselwrite$pos$host/reed8_host.v:77$3[2:0]$34
+    42/54: $1$bitselwrite$pos$host/reed8_host.v:71$2[2:0]$33
+    43/54: $1$bitselwrite$pos$host/reed8_host.v:68$1[2:0]$32
+    44/54: $0\port_valid[0:0]
+    45/54: $0\commit[0:0]
+    46/54: $0\response[0:0]
+    47/54: $0\sample[7:0]
+    48/54: $0\next_bit[2:0]
+    49/54: $0\last_phase[2:0]
+    50/54: $0\rx[0:0]
+    51/54: $0\chip_reset[0:0]
+    52/54: $0\chip_clk[0:0]
+    53/54: $0\stopped[0:0]
+    54/54: $0\port_out[7:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\reed8_host.\port_out' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$526' with positive edge clock.
+Creating register for signal `\reed8_host.\port_valid' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$527' with positive edge clock.
+Creating register for signal `\reed8_host.\stopped' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$528' with positive edge clock.
+Creating register for signal `\reed8_host.\chip_clk' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$529' with positive edge clock.
+Creating register for signal `\reed8_host.\chip_reset' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$530' with positive edge clock.
+Creating register for signal `\reed8_host.\rx' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$531' with positive edge clock.
+Creating register for signal `\reed8_host.\tick' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$532' with positive edge clock.
+Creating register for signal `\reed8_host.\last_phase' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$533' with positive edge clock.
+Creating register for signal `\reed8_host.\next_bit' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$534' with positive edge clock.
+Creating register for signal `\reed8_host.\pc' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$535' with positive edge clock.
+Creating register for signal `\reed8_host.\addr' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$536' with positive edge clock.
+Creating register for signal `\reed8_host.\data' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$537' with positive edge clock.
+Creating register for signal `\reed8_host.\sample' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$538' with positive edge clock.
+Creating register for signal `\reed8_host.\response' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$539' with positive edge clock.
+Creating register for signal `\reed8_host.\commit' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$540' with positive edge clock.
+Creating register for signal `\reed8_host.$bitselwrite$pos$host/reed8_host.v:68$1' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$541' with positive edge clock.
+Creating register for signal `\reed8_host.$bitselwrite$pos$host/reed8_host.v:71$2' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$542' with positive edge clock.
+Creating register for signal `\reed8_host.$bitselwrite$pos$host/reed8_host.v:77$3' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$543' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\rom$host/reed8_host.v:32$4_ADDR' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$544' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\rom$host/reed8_host.v:32$4_DATA' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$545' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\rom$host/reed8_host.v:32$4_EN' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$546' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\ram$host/reed8_host.v:33$5_ADDR' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$547' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\ram$host/reed8_host.v:33$5_DATA' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$548' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\ram$host/reed8_host.v:33$5_EN' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$549' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\ram$host/reed8_host.v:58$6_ADDR' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$550' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\ram$host/reed8_host.v:58$6_DATA' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$551' with positive edge clock.
+Creating register for signal `\reed8_host.$memwr$\ram$host/reed8_host.v:58$6_EN' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$552' with positive edge clock.
+Creating register for signal `\reed8_host.$lookahead\pc$13' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$553' with positive edge clock.
+Creating register for signal `\reed8_host.$lookahead\addr$14' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$554' with positive edge clock.
+Creating register for signal `\reed8_host.$lookahead\data$15' using process `\reed8_host.$host/reed8_host.v:29$proc$16'.
+  created $dff cell `$procdff$555' with positive edge clock.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 8 empty switches in `\reed8_host.$host/reed8_host.v:29$proc$16'.
+Removing empty process `reed8_host.$host/reed8_host.v:29$proc$16'.
+Cleaned up 8 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8_host.
+<suppressed ~17 debug messages>
+
+4. Executing MEMORY pass.
+
+4.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+4.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+4.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+  Analyzing reed8_host.ram write port 0.
+  Analyzing reed8_host.ram write port 1.
+  Analyzing reed8_host.rom write port 0.
+
+4.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+4.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\ram'[0] in module `\reed8_host':
+    no output FF found.
+Checking read port `\rom'[0] in module `\reed8_host':
+    no output FF found.
+Checking read port address `\ram'[0] in module `\reed8_host':
+    merged address FF to cell.
+Checking read port address `\rom'[0] in module `\reed8_host':
+    merged address FF to cell.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8_host..
+Removed 42 unused cells and 191 unused wires.
+<suppressed ~43 debug messages>
+
+4.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating write ports of memory reed8_host.ram by address:
+Consolidating write ports of memory reed8_host.ram using sat-based resource sharing:
+  Checking group clocked with posedge \sys_clk, width 8: ports 0, 1.
+  Common input cone for all EN signals: 19 cells.
+  Size of unconstrained SAT problem: 687 variables, 1782 clauses
+  Merging port 1 into port 0.
+
+4.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+4.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8_host..
+
+4.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module reed8_host...
+Found and reported 0 problems.
+
+6. Printing statistics.
+
+=== reed8_host ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      205 wires
+     1093 wire bits
+       27 public wires
+      116 public wire bits
+       15 ports
+       49 port bits
+      196 cells
+        3   $add
+        3   $and
+       15   $dff
+       28   $eq
+        1   $logic_and
+       16   $logic_not
+        2   $mem_v2
+      102   $mux
+        1   $ne
+        6   $neg
+        3   $not
+        3   $or
+        3   $pmux
+        1   $reduce_or
+        6   $shift
+        3   $shiftx
+
+End of script. Logfile hash: d2f5476fd4, time: 0.03s, user: 0.02s, system: 0.01s, MEM: 30.80 MB peak
+Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+Time spent: 26% 2x read_verilog (0 sec), 16% 1x memory_share (0 sec), ...

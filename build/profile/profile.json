@@ -1,0 +1,152 @@
+{
+  "scope": "public SCL C1D profile and ideal logic only",
+  "chipflow": "0.2.0.dev4",
+  "profile_sha256": "fb530a731dacb3e42ba1f405b2bdd40a8f3f226123d84c0dffdfe6dda510c0fa",
+  "yosys": "Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)",
+  "die_um": 2000.0,
+  "rows": 13,
+  "sites_per_row": 304,
+  "raw_site_area_um2": 808342.08,
+  "source_sha256": {
+    "chip.toml": "4e261b0bf0b517bc652ecc0382ed89bbcf940d13d0527f4ce29617dafd048e1e",
+    "rtl/reed8.v": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+    "rtl/reed8_chip.v": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47",
+    "pads.toml": "265c76db1c7ba8198fa27cdc6b2c39fa1e339d49f0ec3440d3e599ecb73fd6b2",
+    "tests/pins_tb.v": "ae1363bc214e90ca60cde93f9b87096c60727d903164ad8c08b68e5c52b86d6e"
+  },
+  "checks": [
+    {
+      "id": "elab.top",
+      "status": "PASS",
+      "message": "top module 'reed8_chip' found"
+    },
+    {
+      "id": "elab.inout",
+      "status": "PASS",
+      "message": "no inout ports"
+    },
+    {
+      "id": "elab.tristate",
+      "status": "PASS",
+      "message": "no tristate or 'z' bits"
+    },
+    {
+      "id": "elab.blackbox",
+      "status": "PASS",
+      "message": "all cells are built-in primitives"
+    },
+    {
+      "id": "elab.async_or_latch",
+      "status": "PASS",
+      "message": "no async reset or latch cells"
+    },
+    {
+      "id": "elab.cell_types",
+      "status": "PASS",
+      "message": "all cell types are supported"
+    },
+    {
+      "id": "elab.clock_polarity",
+      "status": "PASS",
+      "message": "all flops are positive-edge"
+    },
+    {
+      "id": "elab.single_clock",
+      "status": "PASS",
+      "message": "all flops clocked by 'clk'"
+    },
+    {
+      "id": "elab.init_values",
+      "status": "PASS",
+      "message": "no register init attributes"
+    },
+    {
+      "id": "elab.clock_usage",
+      "status": "PASS",
+      "message": "clock net is only used by flop CLK pins"
+    },
+    {
+      "id": "elab.reset_used",
+      "status": "PASS",
+      "message": "reset port 'reset' is connected"
+    },
+    {
+      "id": "elab.state_bits",
+      "status": "PASS",
+      "message": "42 state bits"
+    },
+    {
+      "id": "pads.schema",
+      "status": "PASS",
+      "message": "strict pad-map schema validated"
+    },
+    {
+      "id": "pads.frame",
+      "status": "PASS",
+      "message": "frame scl-c1d-2mm v0.1.0 matched"
+    },
+    {
+      "id": "pads.slot_coverage",
+      "status": "PASS",
+      "message": "slots 1..12 covered exactly once"
+    },
+    {
+      "id": "pads.cell",
+      "status": "PASS",
+      "message": "all pad cells in allowlist"
+    },
+    {
+      "id": "pads.driver",
+      "status": "PASS",
+      "message": "drivers match cell requirements"
+    },
+    {
+      "id": "pads.unused",
+      "status": "PASS",
+      "message": "no unused slots"
+    },
+    {
+      "id": "pads.qualification",
+      "status": "PASS",
+      "message": "all pad cell and slot placements are qualified"
+    },
+    {
+      "id": "pads.direction",
+      "status": "PASS",
+      "message": "pad cell directions match design ports"
+    },
+    {
+      "id": "pads.port_coverage",
+      "status": "PASS",
+      "message": "all design port bits mapped exactly once"
+    },
+    {
+      "id": "pads.capacity",
+      "status": "PASS",
+      "message": "design I/O bits (12) fit in 12 signal slots"
+    },
+    {
+      "id": "synthesis.constraints.coverage",
+      "status": "PASS",
+      "message": "5 input and 6 output bits constrained"
+    },
+    {
+      "id": "synthesis.constraints.loads",
+      "status": "PASS",
+      "message": "every board load is within its pad limit"
+    },
+    {
+      "id": "synthesis.constraints.pad_delay",
+      "status": "WARN",
+      "message": "pad propagation delays are not extracted; board delays pass through unchanged"
+    }
+  ],
+  "ideal_pad_cases": 7,
+  "signoff_ready": false,
+  "physical_implementation": "NOT RUN",
+  "limitations": [
+    "No SCL PDK, pad timing, mapping, routing or signoff.",
+    "Site capacity excludes routing and occupancy margins.",
+    "SCL-C1D-RCX-001 requires extraction correlation."
+  ]
+}

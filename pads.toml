@@ -1,0 +1,76 @@
+# Signal slots only. Dedicated supply positions 13..16 come from the profile.
+schema_version = 1
+frame = "scl-c1d-2mm"
+profile_version = "0.1.0"
+
+[[slot]]
+slot = 1
+port = "tx"
+pad_cell = "OPAD04"
+driver = "INVR04"
+
+[[slot]]
+slot = 2
+port = "rx"
+pad_cell = "IPAD2D"
+driver = "none"
+
+[[slot]]
+slot = 3
+port = "phase[0]"
+pad_cell = "OPAD04"
+driver = "INVR04"
+
+[[slot]]
+slot = 4
+port = "clk"
+pad_cell = "IPAD30"
+driver = "none"
+
+[[slot]]
+slot = 5
+port = "phase[1]"
+pad_cell = "OPAD04"
+driver = "INVR04"
+
+[[slot]]
+slot = 6
+port = "reset"
+pad_cell = "IPAD3D"
+driver = "none"
+
+[[slot]]
+slot = 7
+port = "phase[2]"
+pad_cell = "OPAD04"
+driver = "INVR04"
+
+[[slot]]
+slot = 8
+port = "diag_capture"
+pad_cell = "IPAD2D"
+driver = "none"
+
+[[slot]]
+slot = 9
+port = "diag_out"
+pad_cell = "OPAD04"
+driver = "INVR04"
+
+[[slot]]
+slot = 10
+port = "diag_shift"
+pad_cell = "IPAD2D"
+driver = "none"
+
+[[slot]]
+slot = 11
+port = "halted"
+pad_cell = "OPAD04"
+driver = "INVR04"
+
+[[slot]]
+slot = 12
+port = "diag_in"
+pad_cell = "IPAD2D"
+driver = "none"

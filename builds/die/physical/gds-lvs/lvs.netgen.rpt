@@ -1,0 +1,2221 @@
+
+Circuit 1 cell rppd and Circuit 2 cell rppd are black boxes.
+
+Subcircuit pins:
+Circuit 1: rppd                            |Circuit 2: rppd                            
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes rppd and rppd are equivalent.
+
+Circuit 1 cell dantenna and Circuit 2 cell dantenna are black boxes.
+
+Subcircuit pins:
+Circuit 1: dantenna                        |Circuit 2: dantenna                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dantenna and dantenna are equivalent.
+
+Circuit 1 cell dpantenna and Circuit 2 cell dpantenna are black boxes.
+
+Subcircuit pins:
+Circuit 1: dpantenna                       |Circuit 2: dpantenna                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dpantenna and dpantenna are equivalent.
+
+Circuit 1 cell sg13_hv_pmos and Circuit 2 cell sg13_hv_pmos are black boxes.
+
+Subcircuit pins:
+Circuit 1: sg13_hv_pmos                    |Circuit 2: sg13_hv_pmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_hv_pmos and sg13_hv_pmos are equivalent.
+
+Circuit 1 cell sg13_hv_nmos and Circuit 2 cell sg13_hv_nmos are black boxes.
+
+Subcircuit pins:
+Circuit 1: sg13_hv_nmos                    |Circuit 2: sg13_hv_nmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_hv_nmos and sg13_hv_nmos are equivalent.
+
+Circuit 1 cell sg13_lv_pmos and Circuit 2 cell sg13_lv_pmos are black boxes.
+
+Subcircuit pins:
+Circuit 1: sg13_lv_pmos                    |Circuit 2: sg13_lv_pmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_lv_pmos and sg13_lv_pmos are equivalent.
+
+Circuit 1 cell sg13_lv_nmos and Circuit 2 cell sg13_lv_nmos are black boxes.
+
+Subcircuit pins:
+Circuit 1: sg13_lv_nmos                    |Circuit 2: sg13_lv_nmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_lv_nmos and sg13_lv_nmos are equivalent.
+Flattening unmatched subcell sg13g2_GuardRing_P576W948HFF in circuit sg13g2_SecondaryProtection (1)(1 instance)
+Flattening unmatched subcell sg13g2_GuardRing_P456W948HFF in circuit sg13g2_SecondaryProtection (1)(1 instance)
+Flattening unmatched subcell sg13g2_GuardRing_N1324W456HTF in circuit sg13g2_SecondaryProtection (1)(1 instance)
+
+Subcircuit summary:
+Circuit 1: sg13g2_SecondaryProtection      |Circuit 2: sg13g2_SecondaryProtection      
+-------------------------------------------|-------------------------------------------
+rppd (1)                                   |rppd (1)                                   
+dantenna (1)                               |dantenna (1)                               
+dpantenna (1)                              |dpantenna (1)                              
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4 **Mismatch**             |Number of nets: 5 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_SecondaryProtection      |Circuit 2: sg13g2_SecondaryProtection      
+
+---------------------------------------------------------------------------------------
+Net: iovss                                 |Net: iovss                                 
+  dantenna/1 = 1                           |  dantenna/1 = 1                           
+  rppd/3 = 1                               |                                           
+                                           |                                           
+(no matching net)                          |Net: sub!                                  
+                                           |  rppd/3 = 1                               
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_SecondaryProtection sg13g2_SecondaryProtection
+
+Subcircuit summary:
+Circuit 1: sg13g2_LevelUpInv               |Circuit 2: sg13g2_LevelUpInv               
+-------------------------------------------|-------------------------------------------
+sg13_hv_pmos (3)                           |sg13_hv_pmos (3)                           
+sg13_hv_nmos (3)                           |sg13_hv_nmos (3)                           
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_LevelUpInv               |Circuit 2: sg13g2_LevelUpInv               
+-------------------------------------------|-------------------------------------------
+vdd                                        |vdd                                        
+o                                          |o                                          
+vss                                        |vss                                        
+i                                          |i                                          
+iovdd                                      |iovdd                                      
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_LevelUpInv and sg13g2_LevelUpInv are equivalent.
+Flattening unmatched subcell sg13g2_GuardRing_N7276W2716HFF in circuit sg13g2_DCNDiode (1)(1 instance)
+
+Cell sg13g2_DCNDiode (0) disconnected node: guard
+Cell sg13g2_DCNDiode (1) disconnected node: guard
+Class sg13g2_DCNDiode (1):  Merged 1 parallel devices.
+Cell sg13g2_DCNDiode (0) disconnected node: guard
+Cell sg13g2_DCNDiode (1) disconnected node: guard
+Subcircuit summary:
+Circuit 1: sg13g2_DCNDiode                 |Circuit 2: sg13g2_DCNDiode                 
+-------------------------------------------|-------------------------------------------
+dantenna (2)                               |dantenna (2->1) **Mismatch**               
+Number of devices: 2 **Mismatch**          |Number of devices: 1 **Mismatch**          
+Number of nets: 3 **Mismatch**             |Number of nets: 2 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_DCNDiode                 |Circuit 2: sg13g2_DCNDiode                 
+
+---------------------------------------------------------------------------------------
+Net: anode                                 |(no matching net)                          
+  dantenna/1 = 2                           |                                           
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: cathode                               |Net: cathode                               
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+                                           |                                           
+Net: cathode_uq0                           |Net: anode                                 
+  dantenna/2 = 1                           |  dantenna/1 = 1                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: sg13g2_DCNDiode                 |Circuit 2: sg13g2_DCNDiode                 
+
+---------------------------------------------------------------------------------------
+Instance: dantenna:0                       |Instance: dantenna:dcdiode[0]              
+  1 = 2                                    |  1 = 1                                    
+  2 = 1                                    |  2 = 1                                    
+                                           |                                           
+Instance: dantenna:1                       |(no matching instance)                     
+  1 = 2                                    |                                           
+  2 = 1                                    |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_DCNDiode sg13g2_DCNDiode
+Flattening unmatched subcell sg13g2_GuardRing_P7276W2716HFF in circuit sg13g2_DCPDiode (1)(1 instance)
+
+Cell sg13g2_DCPDiode (0) disconnected node: guard
+Cell sg13g2_DCPDiode (1) disconnected node: guard
+Class sg13g2_DCPDiode (1):  Merged 1 parallel devices.
+Cell sg13g2_DCPDiode (0) disconnected node: guard
+Cell sg13g2_DCPDiode (1) disconnected node: guard
+Subcircuit summary:
+Circuit 1: sg13g2_DCPDiode                 |Circuit 2: sg13g2_DCPDiode                 
+-------------------------------------------|-------------------------------------------
+dpantenna (2)                              |dpantenna (2->1) **Mismatch**              
+Number of devices: 2 **Mismatch**          |Number of devices: 1 **Mismatch**          
+Number of nets: 3 **Mismatch**             |Number of nets: 2 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_DCPDiode                 |Circuit 2: sg13g2_DCPDiode                 
+
+---------------------------------------------------------------------------------------
+Net: cathode                               |(no matching net)                          
+  dpantenna/2 = 2                          |                                           
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: anode_uq0                             |Net: cathode                               
+  dpantenna/1 = 1                          |  dpantenna/2 = 1                          
+                                           |                                           
+Net: anode                                 |Net: anode                                 
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: sg13g2_DCPDiode                 |Circuit 2: sg13g2_DCPDiode                 
+
+---------------------------------------------------------------------------------------
+Instance: dpantenna:0                      |Instance: dpantenna:dcdiode[0]             
+  1 = 1                                    |  1 = 1                                    
+  2 = 2                                    |  2 = 1                                    
+                                           |                                           
+Instance: dpantenna:1                      |(no matching instance)                     
+  1 = 1                                    |                                           
+  2 = 2                                    |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_DCPDiode sg13g2_DCPDiode
+
+Subcircuit summary:
+Circuit 1: sg13g2_LevelDown                |Circuit 2: sg13g2_LevelDown                
+-------------------------------------------|-------------------------------------------
+rppd (1)                                   |rppd (1)                                   
+dantenna (1)                               |dantenna (1)                               
+dpantenna (1)                              |dpantenna (1)                              
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+sg13_hv_nmos (1)                           |sg13_hv_nmos (1)                           
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+sg13_hv_pmos (1)                           |sg13_hv_pmos (1)                           
+Number of devices: 7                       |Number of devices: 7                       
+Number of nets: 7 **Mismatch**             |Number of nets: 9 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_LevelDown                |Circuit 2: sg13g2_LevelDown                
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: vss                                   
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_nmos/4 = 1                       |  sg13_hv_nmos/4 = 1                       
+  sg13_lv_nmos/(1|3) = 1                   |  sg13_lv_nmos/(1|3) = 1                   
+  sg13_lv_nmos/4 = 1                       |  sg13_lv_nmos/4 = 1                       
+  rppd/3 = 1                               |                                           
+  dantenna/1 = 1                           |                                           
+                                           |                                           
+(no matching net)                          |Net: sg13g2_SecondaryProtection:secondprot 
+                                           |  rppd/3 = 1                               
+                                           |                                           
+(no matching net)                          |Net: iovss                                 
+                                           |  dantenna/1 = 1                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_LevelDown sg13g2_LevelDown
+Flattening unmatched subcell sg13g2_GuardRing_P16000W3852HFF in circuit sg13g2_Clamp_P8N8D (1)(1 instance)
+Flattening unmatched subcell sg13g2_GuardRing_N15280W3132HTF in circuit sg13g2_Clamp_P8N8D (1)(1 instance)
+
+Cell sg13g2_Clamp_P8N8D (0) disconnected node: iovss
+Cell sg13g2_Clamp_P8N8D (1) disconnected node: iovss
+Class sg13g2_Clamp_P8N8D (0):  Merged 12 parallel devices.
+Class sg13g2_Clamp_P8N8D (1):  Merged 15 parallel devices.
+Cell sg13g2_Clamp_P8N8D (0) disconnected node: iovss
+Cell sg13g2_Clamp_P8N8D (1) disconnected node: iovss
+Subcircuit summary:
+Circuit 1: sg13g2_Clamp_P8N8D              |Circuit 2: sg13g2_Clamp_P8N8D              
+-------------------------------------------|-------------------------------------------
+sg13_hv_pmos (16->4)                       |sg13_hv_pmos (16->1) **Mismatch**          
+dpantenna (1)                              |dpantenna (1)                              
+Number of devices: 5 **Mismatch**          |Number of devices: 2 **Mismatch**          
+Number of nets: 6 **Mismatch**             |Number of nets: 3 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_Clamp_P8N8D              |Circuit 2: sg13g2_Clamp_P8N8D              
+
+---------------------------------------------------------------------------------------
+Net: pad                                   |Net: pad                                   
+  sg13_hv_pmos/(1|3) = 1                   |  sg13_hv_pmos/(1|3) = 1                   
+                                           |                                           
+Net: iovdd                                 |Net: iovdd                                 
+  sg13_hv_pmos/(1|3) = 4                   |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_pmos/4 = 4                       |  sg13_hv_pmos/4 = 1                       
+  dpantenna/2 = 1                          |  dpantenna/2 = 1                          
+                                           |                                           
+Net: gate                                  |Net: gate                                  
+  sg13_hv_pmos/2 = 4                       |  sg13_hv_pmos/2 = 1                       
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+                                           |                                           
+Net: pad_uq1                               |(no matching net)                          
+  sg13_hv_pmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq0                               |(no matching net)                          
+  sg13_hv_pmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq2                               |(no matching net)                          
+  sg13_hv_pmos/(1|3) = 1                   |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: sg13g2_Clamp_P8N8D              |Circuit 2: sg13g2_Clamp_P8N8D              
+
+---------------------------------------------------------------------------------------
+Instance: sg13_hv_pmos:0                   |Instance: sg13_hv_pmos:clamp_g0_r0         
+  (1,3) = (9,1)                            |  (1,3) = (3,1)                            
+  2 = 5                                    |  2 = 2                                    
+  4 = 9                                    |  4 = 3                                    
+                                           |                                           
+Instance: sg13_hv_pmos:2                   |(no matching instance)                     
+  (1,3) = (9,1)                            |                                           
+  2 = 5                                    |                                           
+  4 = 9                                    |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_pmos:3                   |(no matching instance)                     
+  (1,3) = (9,1)                            |                                           
+  2 = 5                                    |                                           
+  4 = 9                                    |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_pmos:5                   |(no matching instance)                     
+  (1,3) = (9,1)                            |                                           
+  2 = 5                                    |                                           
+  4 = 9                                    |                                           
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_Clamp_P8N8D sg13g2_Clamp_P8N8D
+Flattening unmatched subcell sg13g2_GuardRing_N16000W1980HFF in circuit sg13g2_Clamp_N8N8D (1)(1 instance)
+Flattening unmatched subcell sg13g2_GuardRing_P15280W1260HFF in circuit sg13g2_Clamp_N8N8D (1)(1 instance)
+
+Cell sg13g2_Clamp_N8N8D (0) disconnected node: w_n124_n124#
+Cell sg13g2_Clamp_N8N8D (1) disconnected node: iovdd
+Class sg13g2_Clamp_N8N8D (0):  Merged 4 parallel devices.
+Class sg13g2_Clamp_N8N8D (1):  Merged 7 parallel devices.
+Cell sg13g2_Clamp_N8N8D (0) disconnected node: w_n124_n124#
+Cell sg13g2_Clamp_N8N8D (1) disconnected node: iovdd
+Subcircuit summary:
+Circuit 1: sg13g2_Clamp_N8N8D              |Circuit 2: sg13g2_Clamp_N8N8D              
+-------------------------------------------|-------------------------------------------
+sg13_hv_nmos (8->4)                        |sg13_hv_nmos (8->1) **Mismatch**           
+dantenna (1)                               |dantenna (1)                               
+Number of devices: 5 **Mismatch**          |Number of devices: 2 **Mismatch**          
+Number of nets: 6 **Mismatch**             |Number of nets: 3 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_Clamp_N8N8D              |Circuit 2: sg13g2_Clamp_N8N8D              
+
+---------------------------------------------------------------------------------------
+Net: pad                                   |Net: pad                                   
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+                                           |                                           
+Net: iovss                                 |Net: iovss                                 
+  sg13_hv_nmos/(1|3) = 4                   |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_nmos/4 = 4                       |  sg13_hv_nmos/4 = 1                       
+  dantenna/1 = 1                           |  dantenna/1 = 1                           
+                                           |                                           
+Net: gate                                  |Net: gate                                  
+  sg13_hv_nmos/2 = 4                       |  sg13_hv_nmos/2 = 1                       
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+                                           |                                           
+Net: pad_uq1                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq2                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq0                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: sg13g2_Clamp_N8N8D              |Circuit 2: sg13g2_Clamp_N8N8D              
+
+---------------------------------------------------------------------------------------
+Instance: sg13_hv_nmos:0                   |Instance: sg13_hv_nmos:clamp_g0            
+  (1,3) = (9,1)                            |  (1,3) = (3,1)                            
+  2 = 5                                    |  2 = 2                                    
+  4 = 9                                    |  4 = 3                                    
+                                           |                                           
+Instance: sg13_hv_nmos:2                   |(no matching instance)                     
+  (1,3) = (9,1)                            |                                           
+  2 = 5                                    |                                           
+  4 = 9                                    |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:4                   |(no matching instance)                     
+  (1,3) = (9,1)                            |                                           
+  2 = 5                                    |                                           
+  4 = 9                                    |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:6                   |(no matching instance)                     
+  (1,3) = (9,1)                            |                                           
+  2 = 5                                    |                                           
+  4 = 9                                    |                                           
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_Clamp_N8N8D sg13g2_Clamp_N8N8D
+
+Subcircuit summary:
+Circuit 1: sg13g2_GateLevelUpInv           |Circuit 2: sg13g2_GateLevelUpInv           
+-------------------------------------------|-------------------------------------------
+sg13g2_LevelUpInv (2)                      |sg13g2_LevelUpInv (2)                      
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_GateLevelUpInv           |Circuit 2: sg13g2_GateLevelUpInv           
+-------------------------------------------|-------------------------------------------
+pgate                                      |pgate                                      
+ngate                                      |ngate                                      
+vdd                                        |vdd                                        
+iovdd                                      |iovdd                                      
+vss                                        |vss                                        
+core                                       |core                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_GateLevelUpInv and sg13g2_GateLevelUpInv are equivalent.
+Flattening unmatched subcell sg13g2_GuardRing_N16000W4884HFF in circuit sg13g2_Clamp_N43N43D4R (1)(1 instance)
+Flattening unmatched subcell sg13g2_GuardRing_P15280W4164HFF in circuit sg13g2_Clamp_N43N43D4R (1)(1 instance)
+
+Cell sg13g2_Clamp_N43N43D4R (0) disconnected node: w_n124_n124#
+Cell sg13g2_Clamp_N43N43D4R (1) disconnected node: iovdd
+Class sg13g2_Clamp_N43N43D4R (0):  Merged 150 parallel devices.
+Class sg13g2_Clamp_N43N43D4R (1):  Merged 171 parallel devices.
+Cell sg13g2_Clamp_N43N43D4R (0) disconnected node: w_n124_n124#
+Cell sg13g2_Clamp_N43N43D4R (1) disconnected node: iovdd
+Subcircuit summary:
+Circuit 1: sg13g2_Clamp_N43N43D4R          |Circuit 2: sg13g2_Clamp_N43N43D4R          
+-------------------------------------------|-------------------------------------------
+sg13_hv_nmos (172->22)                     |sg13_hv_nmos (172->1) **Mismatch**         
+dantenna (1)                               |dantenna (1)                               
+Number of devices: 23 **Mismatch**         |Number of devices: 2 **Mismatch**          
+Number of nets: 24 **Mismatch**            |Number of nets: 3 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_Clamp_N43N43D4R          |Circuit 2: sg13g2_Clamp_N43N43D4R          
+
+---------------------------------------------------------------------------------------
+Net: pad                                   |Net: pad                                   
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+                                           |                                           
+Net: iovss                                 |Net: iovss                                 
+  sg13_hv_nmos/(1|3) = 22                  |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_nmos/4 = 22                      |  sg13_hv_nmos/4 = 1                       
+  dantenna/1 = 1                           |  dantenna/1 = 1                           
+                                           |                                           
+Net: gate                                  |Net: gate                                  
+  sg13_hv_nmos/2 = 22                      |  sg13_hv_nmos/2 = 1                       
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+                                           |                                           
+Net: pad_uq13                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq19                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq1                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq15                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq17                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq0                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq12                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq5                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq16                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq3                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq6                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq18                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq14                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq20                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq10                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq8                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq11                              |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq2                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq7                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq4                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+                                           |                                           
+Net: pad_uq9                               |(no matching net)                          
+  sg13_hv_nmos/(1|3) = 1                   |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: sg13g2_Clamp_N43N43D4R          |Circuit 2: sg13g2_Clamp_N43N43D4R          
+
+---------------------------------------------------------------------------------------
+Instance: sg13_hv_nmos:0                   |Instance: sg13_hv_nmos:clamp_g0_r0         
+  (1,3) = (45,1)                           |  (1,3) = (3,1)                            
+  2 = 23                                   |  2 = 2                                    
+  4 = 45                                   |  4 = 3                                    
+                                           |                                           
+Instance: sg13_hv_nmos:1                   |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:3                   |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:4                   |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:5                   |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:6                   |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:7                   |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:10                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:11                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:12                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:13                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:14                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:15                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:16                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:18                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:20                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:22                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:24                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:27                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:29                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:31                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+                                           |                                           
+Instance: sg13_hv_nmos:38                  |(no matching instance)                     
+  (1,3) = (45,1)                           |                                           
+  2 = 23                                   |                                           
+  4 = 45                                   |                                           
+                                           |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_Clamp_N43N43D4R sg13g2_Clamp_N43N43D4R
+Flattening unmatched subcell sg13g2_GuardRing_P16000W4466HFT in circuit sg13g2_RCClampInverter (1)(1 instance)
+Flattening unmatched subcell sg13g2_GuardRing_N9472W2216HTT in circuit sg13g2_RCClampInverter (1)(1 instance)
+
+Class sg13g2_RCClampInverter (0):  Merged 73 parallel devices.
+Class sg13g2_RCClampInverter (1):  Merged 73 parallel devices.
+Subcircuit summary:
+Circuit 1: sg13g2_RCClampInverter          |Circuit 2: sg13g2_RCClampInverter          
+-------------------------------------------|-------------------------------------------
+sg13_hv_nmos (26->2)                       |sg13_hv_nmos (26->2)                       
+sg13_hv_pmos (50->1)                       |sg13_hv_pmos (50->1)                       
+Number of devices: 3                       |Number of devices: 3                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_RCClampInverter          |Circuit 2: sg13g2_RCClampInverter          
+-------------------------------------------|-------------------------------------------
+out                                        |out                                        
+supply                                     |supply                                     
+in                                         |in                                         
+iovss                                      |ground **Mismatch**                        
+---------------------------------------------------------------------------------------
+Cell pin lists for sg13g2_RCClampInverter and sg13g2_RCClampInverter altered to match.
+Device classes sg13g2_RCClampInverter and sg13g2_RCClampInverter are equivalent.
+
+Class sg13g2_RCClampResistor (0):  Merged 25 series devices.
+Class sg13g2_RCClampResistor (1):  Merged 25 series devices.
+Subcircuit summary:
+Circuit 1: sg13g2_RCClampResistor          |Circuit 2: sg13g2_RCClampResistor          
+-------------------------------------------|-------------------------------------------
+rppd (26->1)                               |rppd (26->1)                               
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 3                          |Number of nets: 3                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance rppd:17 pin sub connections are tied together (0)
+    Circuit2 instance rppd:res_fing[0] pin sub! connections are no connects (1)
+
+Subcircuit pins:
+Circuit 1: sg13g2_RCClampResistor          |Circuit 2: sg13g2_RCClampResistor          
+-------------------------------------------|-------------------------------------------
+sub                                        |(no pin, node is sub!)                     
+pin1                                       |pin1                                       
+pin2                                       |pin2                                       
+---------------------------------------------------------------------------------------
+Cell pin lists for sg13g2_RCClampResistor and sg13g2_RCClampResistor altered to match.
+Device classes sg13g2_RCClampResistor and sg13g2_RCClampResistor are equivalent.
+
+Class sg13g2_decap_8 (0):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: sg13g2_decap_8                  |Circuit 2: sg13g2_decap_8                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (2->1)                        |sg13_lv_pmos (1)                           
+sg13_lv_nmos (2->1)                        |sg13_lv_nmos (1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_decap_8                  |Circuit 2: sg13g2_decap_8                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_decap_8 and sg13g2_decap_8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_and2_1                   |Circuit 2: sg13g2_and2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_and2_1                   |Circuit 2: sg13g2_and2_1                   
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+X                                          |X                                          
+B                                          |B                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_and2_1 and sg13g2_and2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand2b_1                 |Circuit 2: sg13g2_nand2b_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand2b_1                 |Circuit 2: sg13g2_nand2b_1                 
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+A_N                                        |A_N                                        
+B                                          |B                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand2b_1 and sg13g2_nand2b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_buf_1                    |Circuit 2: sg13g2_buf_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_buf_1                    |Circuit 2: sg13g2_buf_1                    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+A                                          |A                                          
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_buf_1 and sg13g2_buf_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor3_1                   |Circuit 2: sg13g2_nor3_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor3_1                   |Circuit 2: sg13g2_nor3_1                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor3_1 and sg13g2_nor3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_inv_1                    |Circuit 2: sg13g2_inv_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_inv_1                    |Circuit 2: sg13g2_inv_1                    
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_inv_1 and sg13g2_inv_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_tiehi                    |Circuit 2: sg13g2_tiehi                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_tiehi                    |Circuit 2: sg13g2_tiehi                    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+L_HI                                       |L_HI                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_tiehi and sg13g2_tiehi are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_dlygate4sd3_1            |Circuit 2: sg13g2_dlygate4sd3_1            
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_dlygate4sd3_1            |Circuit 2: sg13g2_dlygate4sd3_1            
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_dlygate4sd3_1 and sg13g2_dlygate4sd3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor2_1                   |Circuit 2: sg13g2_nor2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor2_1                   |Circuit 2: sg13g2_nor2_1                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+B                                          |B                                          
+A                                          |A                                          
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor2_1 and sg13g2_nor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_decap_4                  |Circuit 2: sg13g2_decap_4                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_decap_4                  |Circuit 2: sg13g2_decap_4                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_decap_4 and sg13g2_decap_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_dfrbpq_1                 |Circuit 2: sg13g2_dfrbpq_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (16)                          |sg13_lv_nmos (16)                          
+sg13_lv_pmos (16)                          |sg13_lv_pmos (16)                          
+Number of devices: 32                      |Number of devices: 32                      
+Number of nets: 21                         |Number of nets: 21                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_dfrbpq_1                 |Circuit 2: sg13g2_dfrbpq_1                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+D                                          |D                                          
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+RESET_B                                    |RESET_B                                    
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_dfrbpq_1 and sg13g2_dfrbpq_1 are equivalent.
+
+Cell sg13g2_IOPadIn (0) disconnected node: sg13g2_DCNDiode_0/guard
+Class sg13g2_IOPadIn (0):  Merged 2 parallel devices.
+Cell sg13g2_IOPadIn (0) disconnected node: sg13g2_DCNDiode_0/guard
+Subcircuit summary:
+Circuit 1: sg13g2_IOPadIn                  |Circuit 2: sg13g2_IOPadIn                  
+-------------------------------------------|-------------------------------------------
+dantenna (3->2)                            |dantenna (3->2)                            
+dpantenna (3->2)                           |dpantenna (3->2)                           
+rppd (1)                                   |rppd (1)                                   
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+sg13_hv_nmos (1)                           |sg13_hv_nmos (1)                           
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+sg13_hv_pmos (1)                           |sg13_hv_pmos (1)                           
+Number of devices: 9                       |Number of devices: 9                       
+Number of nets: 7 **Mismatch**             |Number of nets: 9 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_IOPadIn                  |Circuit 2: sg13g2_IOPadIn                  
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: vss                                   
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_nmos/4 = 1                       |  sg13_hv_nmos/4 = 1                       
+  sg13_lv_nmos/(1|3) = 1                   |  sg13_lv_nmos/(1|3) = 1                   
+  sg13_lv_nmos/4 = 1                       |  sg13_lv_nmos/4 = 1                       
+  dantenna/1 = 2                           |                                           
+  rppd/3 = 1                               |                                           
+                                           |                                           
+(no matching net)                          |Net: iovss                                 
+                                           |  dantenna/1 = 2                           
+                                           |                                           
+(no matching net)                          |Net: sg13g2_LevelDown:leveldown/sg13g2_Sec 
+                                           |  rppd/3 = 1                               
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_IOPadIn sg13g2_IOPadIn
+
+Cell sg13g2_IOPadOut16mA (0) disconnected node: iovss
+Cell sg13g2_IOPadOut16mA (0) disconnected node: sg13g2_DCNDiode_0/guard
+Class sg13g2_IOPadOut16mA (0):  Merged 8 parallel devices.
+Cell sg13g2_IOPadOut16mA (0) disconnected node: iovss
+Cell sg13g2_IOPadOut16mA (0) disconnected node: sg13g2_DCNDiode_0/guard
+Subcircuit summary:
+Circuit 1: sg13g2_IOPadOut16mA             |Circuit 2: sg13g2_IOPadOut16mA             
+-------------------------------------------|-------------------------------------------
+dantenna (3->2)                            |dantenna (3->2)                            
+sg13_hv_pmos (16->1)                       |sg13_hv_pmos (16->1)                       
+dpantenna (3->2)                           |dpantenna (3->2)                           
+sg13_hv_nmos (8->1)                        |sg13_hv_nmos (8->1)                        
+sg13g2_GateLevelUpInv (1)                  |sg13g2_GateLevelUpInv (1)                  
+Number of devices: 7                       |Number of devices: 7                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_IOPadOut16mA             |Circuit 2: sg13g2_IOPadOut16mA             
+
+---------------------------------------------------------------------------------------
+Net: c2p                                   |Net: c2p                                   
+  sg13g2_GateLevelUpInv/core = 1           |  sg13g2_GateLevelUpInv/core = 1           
+                                           |                                           
+Net: iovdd                                 |Net: vss                                   
+  sg13g2_GateLevelUpInv/iovdd = 1          |  sg13g2_GateLevelUpInv/vss = 1            
+                                           |                                           
+Net: vdd                                   |Net: vdd                                   
+  sg13g2_GateLevelUpInv/vdd = 1            |  sg13g2_GateLevelUpInv/vdd = 1            
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: sg13g2_Clamp_N8N8D_0/gate             |Net: pgate                                 
+  sg13_hv_nmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dantenna/2 = 1                           |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/ngate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: sg13g2_Clamp_P8N8D_0/gate             |Net: ngate                                 
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/ngate = 1          
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: pad                                   |Net: pad                                   
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+  sg13_hv_pmos/(1|3) = 1                   |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+                                           |                                           
+Net: iovdd_uq0                             |Net: iovss                                 
+  sg13_hv_pmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_pmos/4 = 1                       |  sg13_hv_nmos/4 = 1                       
+  dpantenna/2 = 2                          |  dantenna/1 = 2                           
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: iovdd                                 
+  dantenna/1 = 2                           |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_pmos/4 = 1                       
+  sg13_hv_nmos/4 = 1                       |  dpantenna/2 = 2                          
+  sg13g2_GateLevelUpInv/vss = 1            |  sg13g2_GateLevelUpInv/iovdd = 1          
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: sg13g2_IOPadOut16mA             |Circuit 2: sg13g2_IOPadOut16mA             
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_GateLevelUpInv_0          |Instance: sg13g2_GateLevelUpInv:gatelu     
+  iovdd = 1                                |  iovdd = 5                                
+  pgate = 3                                |  pgate = 3                                
+  ngate = 3                                |  ngate = 3                                
+  core = 1                                 |  core = 1                                 
+  vdd = 1                                  |  vdd = 1                                  
+  vss = 5                                  |  vss = 1                                  
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_Clamp_N8N8D_0/sg13_hv_nmo |Instance: sg13g2_Clamp_N8N8D:nclamp/sg13_h 
+  (1,3) = (5,4)                            |  (1,3) = (4,4)                            
+  2 = 3                                    |  2 = 3                                    
+  4 = 5                                    |  4 = 4                                    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_DCPDiode_0/dpantenna:0    |Instance: sg13g2_DCPDiode:dcpdiode/dpanten 
+  1 = 4                                    |  1 = 4                                    
+  2 = 4                                    |  2 = 5                                    
+                                           |                                           
+Instance: sg13g2_Clamp_P8N8D_0/dpantenna:7 |Instance: sg13g2_Clamp_P8N8D:pclamp/dpante 
+  1 = 3                                    |  1 = 3                                    
+  2 = 4                                    |  2 = 5                                    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_Clamp_P8N8D_0/sg13_hv_pmo |Instance: sg13g2_Clamp_P8N8D:pclamp/sg13_h 
+  (1,3) = (4,4)                            |  (1,3) = (5,4)                            
+  2 = 3                                    |  2 = 3                                    
+  4 = 4                                    |  4 = 5                                    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_Clamp_N8N8D_0/dantenna:1  |Instance: sg13g2_DCNDiode:dcndiode/dantenn 
+  1 = 5                                    |  1 = 4                                    
+  2 = 3                                    |  2 = 4                                    
+                                           |                                           
+Instance: sg13g2_DCNDiode_0/dantenna:0     |Instance: sg13g2_Clamp_N8N8D:nclamp/danten 
+  1 = 5                                    |  1 = 4                                    
+  2 = 4                                    |  2 = 3                                    
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_IOPadOut16mA sg13g2_IOPadOut16mA
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand4_1                  |Circuit 2: sg13g2_nand4_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand4_1                  |Circuit 2: sg13g2_nand4_1                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+A                                          |A                                          
+D                                          |D                                          
+B                                          |B                                          
+C                                          |C                                          
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand4_1 and sg13g2_nand4_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_xnor2_1                  |Circuit 2: sg13g2_xnor2_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (5)                           |sg13_lv_pmos (5)                           
+sg13_lv_nmos (5)                           |sg13_lv_nmos (5)                           
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_xnor2_1                  |Circuit 2: sg13g2_xnor2_1                  
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+B                                          |B                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_xnor2_1 and sg13g2_xnor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a221oi_1                 |Circuit 2: sg13g2_a221oi_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (5)                           |sg13_lv_nmos (5)                           
+sg13_lv_pmos (5)                           |sg13_lv_pmos (5)                           
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a221oi_1                 |Circuit 2: sg13g2_a221oi_1                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+Y                                          |Y                                          
+C1                                         |C1                                         
+B2                                         |B2                                         
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a221oi_1 and sg13g2_a221oi_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a21o_1                   |Circuit 2: sg13g2_a21o_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a21o_1                   |Circuit 2: sg13g2_a21o_1                   
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+X                                          |X                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a21o_1 and sg13g2_a21o_1 are equivalent.
+
+Class sg13g2_buf_16 (0):  Merged 40 parallel devices.
+Subcircuit summary:
+Circuit 1: sg13g2_buf_16                   |Circuit 2: sg13g2_buf_16                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (22->2)                       |sg13_lv_nmos (2)                           
+sg13_lv_pmos (22->2)                       |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_buf_16                   |Circuit 2: sg13g2_buf_16                   
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_buf_16 and sg13g2_buf_16 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_or3_1                    |Circuit 2: sg13g2_or3_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_or3_1                    |Circuit 2: sg13g2_or3_1                    
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+X                                          |X                                          
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_or3_1 and sg13g2_or3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a21oi_1                  |Circuit 2: sg13g2_a21oi_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a21oi_1                  |Circuit 2: sg13g2_a21oi_1                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a21oi_1 and sg13g2_a21oi_1 are equivalent.
+
+Cell sg13g2_IOPadIOVss (0) disconnected node: vdd
+Cell sg13g2_IOPadIOVss (0) disconnected node: sg13g2_DCNDiode_0/guard
+Cell sg13g2_IOPadIOVss (1) disconnected node: vss
+Cell sg13g2_IOPadIOVss (1) disconnected node: vdd
+Class sg13g2_IOPadIOVss (0):  Merged 2 parallel devices.
+Cell sg13g2_IOPadIOVss (0) disconnected node: vdd
+Cell sg13g2_IOPadIOVss (0) disconnected node: sg13g2_DCNDiode_0/guard
+Cell sg13g2_IOPadIOVss (1) disconnected node: vss
+Cell sg13g2_IOPadIOVss (1) disconnected node: vdd
+Subcircuit summary:
+Circuit 1: sg13g2_IOPadIOVss               |Circuit 2: sg13g2_IOPadIOVss               
+-------------------------------------------|-------------------------------------------
+dantenna (2->1)                            |dantenna (2->1)                            
+dpantenna (2->1)                           |dpantenna (2->1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_IOPadIOVss               |Circuit 2: sg13g2_IOPadIOVss               
+-------------------------------------------|-------------------------------------------
+iovdd                                      |iovdd                                      
+vss                                        |iovss **Mismatch**                         
+vdd                                        |vdd                                        
+(no matching pin)                          |vss                                        
+sg13g2_DCNDiode_0/guard                    |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for sg13g2_IOPadIOVss and sg13g2_IOPadIOVss altered to match.
+Device classes sg13g2_IOPadIOVss and sg13g2_IOPadIOVss are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_o21ai_1                  |Circuit 2: sg13g2_o21ai_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_o21ai_1                  |Circuit 2: sg13g2_o21ai_1                  
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_o21ai_1 and sg13g2_o21ai_1 are equivalent.
+Flattening unmatched subcell sg13g2_GuardRing_N16000W6624HFF in circuit sg13g2_IOPadIOVdd (1)(1 instance)
+
+Cell sg13g2_IOPadIOVdd (0) disconnected node: vdd
+Cell sg13g2_IOPadIOVdd (0) disconnected node: iovss
+Cell sg13g2_IOPadIOVdd (1) disconnected node: vss
+Cell sg13g2_IOPadIOVdd (1) disconnected node: vdd
+Class sg13g2_IOPadIOVdd (0):  Merged 21 parallel devices.
+Cell sg13g2_IOPadIOVdd (0) disconnected node: vdd
+Cell sg13g2_IOPadIOVdd (0) disconnected node: iovss
+Cell sg13g2_IOPadIOVdd (1) disconnected node: vss
+Cell sg13g2_IOPadIOVdd (1) disconnected node: vdd
+Subcircuit summary:
+Circuit 1: sg13g2_IOPadIOVdd               |Circuit 2: sg13g2_IOPadIOVdd               
+-------------------------------------------|-------------------------------------------
+sg13_hv_nmos (172->1)                      |sg13_hv_nmos (172->1)                      
+dantenna (1)                               |dantenna (1)                               
+sg13g2_RCClampInverter (1)                 |sg13g2_RCClampInverter (1)                 
+sg13g2_RCClampResistor (1)                 |sg13g2_RCClampResistor (1)                 
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4 **Mismatch**             |Number of nets: 5 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_IOPadIOVdd               |Circuit 2: sg13g2_IOPadIOVdd               
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: iovss                                 
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_nmos/4 = 1                       |  sg13_hv_nmos/4 = 1                       
+  dantenna/1 = 1                           |  dantenna/1 = 1                           
+  sg13g2_RCClampInverter/iovss = 1         |  sg13g2_RCClampInverter/ground = 1        
+  sg13g2_RCClampResistor/sub = 1           |                                           
+                                           |                                           
+(no matching net)                          |Net: dummy_5                               
+                                           |  sg13g2_RCClampResistor/proxysub = 1      
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_IOPadIOVdd sg13g2_IOPadIOVdd
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor4_1                   |Circuit 2: sg13g2_nor4_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor4_1                   |Circuit 2: sg13g2_nor4_1                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+Y                                          |Y                                          
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+D                                          |D                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor4_1 and sg13g2_nor4_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand3_1                  |Circuit 2: sg13g2_nand3_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand3_1                  |Circuit 2: sg13g2_nand3_1                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+B                                          |B                                          
+A                                          |A                                          
+C                                          |C                                          
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand3_1 and sg13g2_nand3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_or2_1                    |Circuit 2: sg13g2_or2_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_or2_1                    |Circuit 2: sg13g2_or2_1                    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+A                                          |A                                          
+B                                          |B                                          
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_or2_1 and sg13g2_or2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a22oi_1                  |Circuit 2: sg13g2_a22oi_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a22oi_1                  |Circuit 2: sg13g2_a22oi_1                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+B1                                         |B1                                         
+B2                                         |B2                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a22oi_1 and sg13g2_a22oi_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand2_1                  |Circuit 2: sg13g2_nand2_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand2_1                  |Circuit 2: sg13g2_nand2_1                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+A                                          |A                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand2_1 and sg13g2_nand2_1 are equivalent.
+
+Cell sg13g2_IOPadVss (0) disconnected node: vdd
+Cell sg13g2_IOPadVss (0) disconnected node: sg13g2_DCNDiode_0/guard
+Cell sg13g2_IOPadVss (1) disconnected node: vdd
+Class sg13g2_IOPadVss (0):  Merged 2 parallel devices.
+Cell sg13g2_IOPadVss (0) disconnected node: vdd
+Cell sg13g2_IOPadVss (0) disconnected node: sg13g2_DCNDiode_0/guard
+Cell sg13g2_IOPadVss (1) disconnected node: vdd
+Subcircuit summary:
+Circuit 1: sg13g2_IOPadVss                 |Circuit 2: sg13g2_IOPadVss                 
+-------------------------------------------|-------------------------------------------
+dantenna (2->1)                            |dantenna (2->1)                            
+dpantenna (2->1)                           |dpantenna (2->1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2 **Mismatch**             |Number of nets: 3 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_IOPadVss                 |Circuit 2: sg13g2_IOPadVss                 
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: vss                                   
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+  dantenna/1 = 1                           |                                           
+                                           |                                           
+(no matching net)                          |Net: iovss                                 
+                                           |  dantenna/1 = 1                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_IOPadVss sg13g2_IOPadVss
+
+Subcircuit summary:
+Circuit 1: sg13g2_and3_1                   |Circuit 2: sg13g2_and3_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_and3_1                   |Circuit 2: sg13g2_and3_1                   
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+X                                          |X                                          
+C                                          |C                                          
+A                                          |A                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_and3_1 and sg13g2_and3_1 are equivalent.
+Flattening unmatched subcell sg13g2_GuardRing_N16000W6624HFF in circuit sg13g2_IOPadVdd (1)(1 instance)
+
+Cell sg13g2_IOPadVdd (0) disconnected node: iovdd
+Cell sg13g2_IOPadVdd (0) disconnected node: iovss
+Cell sg13g2_IOPadVdd (0) disconnected node: iovdd_uq0
+Cell sg13g2_IOPadVdd (0) disconnected node: w_n124_1076#
+Cell sg13g2_IOPadVdd (1) disconnected node: vss
+Cell sg13g2_IOPadVdd (1) disconnected node: iovdd
+Class sg13g2_IOPadVdd (0):  Merged 21 parallel devices.
+Cell sg13g2_IOPadVdd (0) disconnected node: iovdd
+Cell sg13g2_IOPadVdd (0) disconnected node: iovss
+Cell sg13g2_IOPadVdd (0) disconnected node: iovdd_uq0
+Cell sg13g2_IOPadVdd (0) disconnected node: w_n124_1076#
+Cell sg13g2_IOPadVdd (1) disconnected node: vss
+Cell sg13g2_IOPadVdd (1) disconnected node: iovdd
+Subcircuit summary:
+Circuit 1: sg13g2_IOPadVdd                 |Circuit 2: sg13g2_IOPadVdd                 
+-------------------------------------------|-------------------------------------------
+sg13_hv_nmos (172->1)                      |sg13_hv_nmos (172->1)                      
+dantenna (1)                               |dantenna (1)                               
+sg13g2_RCClampInverter (1)                 |sg13g2_RCClampInverter (1)                 
+sg13g2_RCClampResistor (1)                 |sg13g2_RCClampResistor (1)                 
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 4 **Mismatch**             |Number of nets: 5 **Mismatch**             
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: sg13g2_IOPadVdd                 |Circuit 2: sg13g2_IOPadVdd                 
+
+---------------------------------------------------------------------------------------
+Net: vss                                   |Net: iovss                                 
+  sg13_hv_nmos/(1|3) = 1                   |  sg13_hv_nmos/(1|3) = 1                   
+  sg13_hv_nmos/4 = 1                       |  sg13_hv_nmos/4 = 1                       
+  dantenna/1 = 1                           |  dantenna/1 = 1                           
+  sg13g2_RCClampInverter/iovss = 1         |  sg13g2_RCClampInverter/ground = 1        
+  sg13g2_RCClampResistor/sub = 1           |                                           
+                                           |                                           
+(no matching net)                          |Net: dummy_6                               
+                                           |  sg13g2_RCClampResistor/proxysub = 1      
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits sg13g2_IOPadVdd sg13g2_IOPadVdd
+
+Subcircuit summary:
+Circuit 1: sg13g2_mux2_1                   |Circuit 2: sg13g2_mux2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (6)                           |sg13_lv_pmos (6)                           
+sg13_lv_nmos (6)                           |sg13_lv_nmos (6)                           
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_mux2_1                   |Circuit 2: sg13g2_mux2_1                   
+-------------------------------------------|-------------------------------------------
+S                                          |S                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+X                                          |X                                          
+A1                                         |A1                                         
+A0                                         |A0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_mux2_1 and sg13g2_mux2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_xor2_1                   |Circuit 2: sg13g2_xor2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (5)                           |sg13_lv_nmos (5)                           
+sg13_lv_pmos (5)                           |sg13_lv_pmos (5)                           
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_xor2_1                   |Circuit 2: sg13g2_xor2_1                   
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+X                                          |X                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_xor2_1 and sg13g2_xor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor2b_1                  |Circuit 2: sg13g2_nor2b_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor2b_1                  |Circuit 2: sg13g2_nor2b_1                  
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+B_N                                        |B_N                                        
+A                                          |A                                          
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor2b_1 and sg13g2_nor2b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand3b_1                 |Circuit 2: sg13g2_nand3b_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand3b_1                 |Circuit 2: sg13g2_nand3b_1                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+A_N                                        |A_N                                        
+B                                          |B                                          
+C                                          |C                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand3b_1 and sg13g2_nand3b_1 are equivalent.
+Flattening unmatched subcell sg13g2_fill_2 in circuit reed8_die (1)(438 instances)
+Flattening unmatched subcell sg13g2_fill_1 in circuit reed8_die (1)(159 instances)
+Flattening unmatched subcell sg13g2_Corner in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_Filler10000 in circuit reed8_die (1)(72 instances)
+Flattening unmatched subcell sg13g2_Filler2000 in circuit reed8_die (1)(24 instances)
+
+Class reed8_die (0):  Merged 126186 parallel devices.
+Class reed8_die (1):  Merged 126186 parallel devices.
+Subcircuit summary:
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+-------------------------------------------|-------------------------------------------
+sg13g2_decap_8 (125760->1)                 |sg13g2_decap_8 (125760->1)                 
+sg13g2_and2_1 (7)                          |sg13g2_and2_1 (7)                          
+sg13g2_nand2b_1 (1)                        |sg13g2_nand2b_1 (1)                        
+sg13g2_buf_1 (18)                          |sg13g2_buf_1 (18)                          
+sg13g2_nor3_1 (16)                         |sg13g2_nor3_1 (16)                         
+sg13g2_inv_1 (29)                          |sg13g2_inv_1 (29)                          
+sg13g2_tiehi (42)                          |sg13g2_tiehi (42)                          
+sg13g2_dlygate4sd3_1 (48)                  |sg13g2_dlygate4sd3_1 (48)                  
+sg13g2_nor2_1 (10)                         |sg13g2_nor2_1 (10)                         
+sg13g2_decap_4 (426->1)                    |sg13g2_decap_4 (426->1)                    
+sg13g2_dfrbpq_1 (42)                       |sg13g2_dfrbpq_1 (42)                       
+dantenna (44->29)                          |dantenna (44->29)                          
+dpantenna (40->25)                         |dpantenna (40->25)                         
+rppd (6)                                   |rppd (6)                                   
+sg13_lv_pmos (6)                           |sg13_lv_pmos (6)                           
+sg13_hv_nmos (742->16)                     |sg13_hv_nmos (742->16)                     
+sg13_lv_nmos (6)                           |sg13_lv_nmos (6)                           
+sg13_hv_pmos (102->12)                     |sg13_hv_pmos (102->12)                     
+sg13g2_GateLevelUpInv (6)                  |sg13g2_GateLevelUpInv (6)                  
+sg13g2_nand4_1 (2)                         |sg13g2_nand4_1 (2)                         
+sg13g2_xnor2_1 (1)                         |sg13g2_xnor2_1 (1)                         
+sg13g2_a221oi_1 (1)                        |sg13g2_a221oi_1 (1)                        
+sg13g2_a21o_1 (5)                          |sg13g2_a21o_1 (5)                          
+sg13g2_buf_16 (9)                          |sg13g2_buf_16 (9)                          
+sg13g2_or3_1 (1)                           |sg13g2_or3_1 (1)                           
+sg13g2_a21oi_1 (42)                        |sg13g2_a21oi_1 (42)                        
+sg13g2_IOPadIOVss (2)                      |sg13g2_IOPadIOVss (2)                      
+sg13g2_o21ai_1 (36)                        |sg13g2_o21ai_1 (36)                        
+sg13g2_RCClampInverter (4)                 |sg13g2_RCClampInverter (4)                 
+sg13g2_RCClampResistor (4)                 |sg13g2_RCClampResistor (4)                 
+sg13g2_nor4_1 (4)                          |sg13g2_nor4_1 (4)                          
+sg13g2_nand3_1 (6)                         |sg13g2_nand3_1 (6)                         
+sg13g2_or2_1 (1)                           |sg13g2_or2_1 (1)                           
+sg13g2_a22oi_1 (7)                         |sg13g2_a22oi_1 (7)                         
+sg13g2_nand2_1 (14)                        |sg13g2_nand2_1 (14)                        
+sg13g2_and3_1 (2)                          |sg13g2_and3_1 (2)                          
+sg13g2_mux2_1 (2)                          |sg13g2_mux2_1 (2)                          
+sg13g2_xor2_1 (2)                          |sg13g2_xor2_1 (2)                          
+sg13g2_nor2b_1 (10)                        |sg13g2_nor2b_1 (10)                        
+sg13g2_nand3b_1 (3)                        |sg13g2_nand3b_1 (3)                        
+(no matching element)                      |bondpad_70x70_novias (20)                  
+Number of devices: 479 **Mismatch**        |Number of devices: 499 **Mismatch**        
+Number of nets: 414 **Mismatch**           |Number of nets: 425 **Mismatch**           
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+
+---------------------------------------------------------------------------------------
+Net: VDD                                   |Net: VDD                                   
+  sg13g2_decap_8/VDD = 1                   |  sg13g2_decap_8/VDD = 1                   
+  sg13g2_and2_1/VDD = 7                    |  sg13g2_and2_1/VDD = 7                    
+  sg13g2_nand2b_1/VDD = 1                  |  sg13g2_nand2b_1/VDD = 1                  
+  sg13g2_buf_1/VDD = 18                    |  sg13g2_buf_1/VDD = 18                    
+  sg13g2_nor3_1/VDD = 16                   |  sg13g2_nor3_1/VDD = 16                   
+  sg13g2_inv_1/VDD = 29                    |  sg13g2_inv_1/VDD = 29                    
+  sg13g2_tiehi/VDD = 42                    |  sg13g2_tiehi/VDD = 42                    
+  sg13g2_dlygate4sd3_1/VDD = 48            |  sg13g2_dlygate4sd3_1/VDD = 48            
+  sg13g2_nor2_1/VDD = 10                   |  sg13g2_nor2_1/VDD = 10                   
+  sg13g2_decap_4/VDD = 1                   |  sg13g2_decap_4/VDD = 1                   
+  sg13g2_dfrbpq_1/VDD = 42                 |  sg13g2_dfrbpq_1/VDD = 42                 
+  sg13_lv_pmos/(1|3) = 6                   |  sg13_lv_pmos/(1|3) = 6                   
+  sg13_lv_pmos/4 = 6                       |  sg13_lv_pmos/4 = 6                       
+  sg13_hv_pmos/(1|3) = 6                   |  sg13_hv_pmos/(1|3) = 6                   
+  sg13_hv_pmos/4 = 6                       |  sg13_hv_pmos/4 = 6                       
+  sg13g2_GateLevelUpInv/vdd = 6            |  sg13g2_GateLevelUpInv/vdd = 6            
+  sg13g2_nand4_1/VDD = 2                   |  sg13g2_nand4_1/VDD = 2                   
+  sg13g2_xnor2_1/VDD = 1                   |  sg13g2_xnor2_1/VDD = 1                   
+  sg13g2_a221oi_1/VDD = 1                  |  sg13g2_a221oi_1/VDD = 1                  
+  sg13g2_a21o_1/VDD = 5                    |  sg13g2_a21o_1/VDD = 5                    
+  sg13g2_buf_16/VDD = 9                    |  sg13g2_buf_16/VDD = 9                    
+  sg13g2_or3_1/VDD = 1                     |  sg13g2_or3_1/VDD = 1                     
+  sg13g2_a21oi_1/VDD = 42                  |  sg13g2_a21oi_1/VDD = 42                  
+  sg13g2_IOPadIOVss/vdd = 2                |  sg13g2_IOPadIOVss/vdd = 2                
+  sg13g2_o21ai_1/VDD = 36                  |  sg13g2_o21ai_1/VDD = 36                  
+  sg13g2_nor4_1/VDD = 4                    |  sg13g2_nor4_1/VDD = 4                    
+  sg13g2_nand3_1/VDD = 6                   |  sg13g2_nand3_1/VDD = 6                   
+  sg13g2_or2_1/VDD = 1                     |  sg13g2_or2_1/VDD = 1                     
+  sg13g2_a22oi_1/VDD = 7                   |  sg13g2_a22oi_1/VDD = 7                   
+  sg13g2_nand2_1/VDD = 14                  |  sg13g2_nand2_1/VDD = 14                  
+  sg13g2_and3_1/VDD = 2                    |  sg13g2_and3_1/VDD = 2                    
+  sg13_hv_nmos/(1|3) = 2                   |  sg13_hv_nmos/(1|3) = 2                   
+  sg13g2_RCClampInverter/supply = 2        |  sg13g2_RCClampInverter/supply = 2        
+  sg13g2_RCClampResistor/pin1 = 2          |  sg13g2_RCClampResistor/pin1 = 2          
+  sg13g2_mux2_1/VDD = 2                    |  sg13g2_mux2_1/VDD = 2                    
+  sg13g2_xor2_1/VDD = 2                    |  sg13g2_xor2_1/VDD = 2                    
+  sg13g2_nor2b_1/VDD = 10                  |  sg13g2_nor2b_1/VDD = 10                  
+  sg13g2_nand3b_1/VDD = 3                  |  sg13g2_nand3b_1/VDD = 3                  
+                                           |  bondpad_70x70_novias/pad = 2             
+                                           |                                           
+Net: VSS                                   |Net: VSS                                   
+  sg13g2_decap_8/VSS = 1                   |  sg13g2_decap_8/VSS = 1                   
+  sg13g2_decap_4/VSS = 1                   |  sg13g2_decap_4/VSS = 1                   
+  sg13g2_RCClampResistor/sub = 4           |  bondpad_70x70_novias/pad = 2             
+  sg13g2_inv_1/VSS = 29                    |  sg13g2_inv_1/VSS = 29                    
+  sg13g2_o21ai_1/VSS = 36                  |  sg13g2_o21ai_1/VSS = 36                  
+  sg13g2_a21oi_1/VSS = 42                  |  sg13g2_a21oi_1/VSS = 42                  
+  sg13g2_nand2_1/VSS = 14                  |  sg13g2_nand2_1/VSS = 14                  
+  sg13g2_nor2_1/VSS = 10                   |  sg13g2_nor2_1/VSS = 10                   
+  sg13g2_nor2b_1/VSS = 10                  |  sg13g2_nor2b_1/VSS = 10                  
+  sg13g2_and2_1/VSS = 7                    |  sg13g2_and2_1/VSS = 7                    
+  sg13g2_nor3_1/VSS = 16                   |  sg13g2_nor3_1/VSS = 16                   
+  sg13g2_nor4_1/VSS = 4                    |  sg13g2_nor4_1/VSS = 4                    
+  sg13g2_mux2_1/VSS = 2                    |  sg13g2_mux2_1/VSS = 2                    
+  sg13g2_nand4_1/VSS = 2                   |  sg13g2_nand4_1/VSS = 2                   
+  sg13g2_a21o_1/VSS = 5                    |  sg13g2_a21o_1/VSS = 5                    
+  sg13g2_or2_1/VSS = 1                     |  sg13g2_or2_1/VSS = 1                     
+  sg13g2_nand3_1/VSS = 6                   |  sg13g2_nand3_1/VSS = 6                   
+  sg13g2_xor2_1/VSS = 2                    |  sg13g2_xor2_1/VSS = 2                    
+  sg13g2_a22oi_1/VSS = 7                   |  sg13g2_a22oi_1/VSS = 7                   
+  sg13g2_and3_1/VSS = 2                    |  sg13g2_and3_1/VSS = 2                    
+  sg13g2_nand3b_1/VSS = 3                  |  sg13g2_nand3b_1/VSS = 3                  
+  sg13g2_nand2b_1/VSS = 1                  |  sg13g2_nand2b_1/VSS = 1                  
+  sg13g2_a221oi_1/VSS = 1                  |  sg13g2_a221oi_1/VSS = 1                  
+  sg13g2_or3_1/VSS = 1                     |  sg13g2_or3_1/VSS = 1                     
+  sg13g2_xnor2_1/VSS = 1                   |  sg13g2_xnor2_1/VSS = 1                   
+  sg13g2_dfrbpq_1/VSS = 42                 |  sg13g2_dfrbpq_1/VSS = 42                 
+  sg13g2_tiehi/VSS = 42                    |  sg13g2_tiehi/VSS = 42                    
+  sg13_hv_nmos/(1|3) = 16                  |  sg13_hv_nmos/(1|3) = 6                   
+  sg13_hv_nmos/4 = 16                      |  sg13_hv_nmos/4 = 6                       
+  sg13_lv_nmos/(1|3) = 6                   |  sg13_lv_nmos/(1|3) = 6                   
+  sg13_lv_nmos/4 = 6                       |  sg13_lv_nmos/4 = 6                       
+  sg13g2_buf_16/VSS = 9                    |  sg13g2_buf_16/VSS = 9                    
+  sg13g2_buf_1/VSS = 18                    |  sg13g2_buf_1/VSS = 18                    
+  sg13g2_GateLevelUpInv/vss = 6            |  sg13g2_GateLevelUpInv/vss = 6            
+  sg13g2_dlygate4sd3_1/VSS = 48            |  sg13g2_dlygate4sd3_1/VSS = 48            
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+  rppd/3 = 6                               |                                           
+  sg13g2_IOPadIOVss/vss = 2                |                                           
+  sg13g2_RCClampInverter/iovss = 4         |                                           
+  dantenna/1 = 29                          |                                           
+                                           |                                           
+Net: /sg13g2_IOPadIn_5//sg13g2_LevelDown_0 |Net: phase[0]                              
+  rppd/(1|2) = 1                           |  bondpad_70x70_novias/pad = 1             
+  dantenna/2 = 1                           |  sg13_hv_nmos/(1|3) = 1                   
+  dpantenna/1 = 1                          |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_nmos/2 = 1                       |  dantenna/2 = 1                           
+  sg13_hv_pmos/2 = 1                       |  dpantenna/1 = 1                          
+                                           |                                           
+Net: /sg13g2_IOPadIn_0//sg13g2_LevelDown_0 |Net: phase[1]                              
+  rppd/(1|2) = 1                           |  bondpad_70x70_novias/pad = 1             
+  dantenna/2 = 1                           |  sg13_hv_nmos/(1|3) = 1                   
+  dpantenna/1 = 1                          |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_nmos/2 = 1                       |  dantenna/2 = 1                           
+  sg13_hv_pmos/2 = 1                       |  dpantenna/1 = 1                          
+                                           |                                           
+Net: /sg13g2_IOPadIn_2//sg13g2_LevelDown_0 |Net: phase[2]                              
+  rppd/(1|2) = 1                           |  bondpad_70x70_novias/pad = 1             
+  dantenna/2 = 1                           |  sg13_hv_nmos/(1|3) = 1                   
+  dpantenna/1 = 1                          |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_nmos/2 = 1                       |  dantenna/2 = 1                           
+  sg13_hv_pmos/2 = 1                       |  dpantenna/1 = 1                          
+                                           |                                           
+Net: /sg13g2_IOPadIn_3//sg13g2_LevelDown_0 |Net: tx                                    
+  rppd/(1|2) = 1                           |  bondpad_70x70_novias/pad = 1             
+  dantenna/2 = 1                           |  sg13_hv_nmos/(1|3) = 1                   
+  dpantenna/1 = 1                          |  sg13_hv_pmos/(1|3) = 1                   
+  sg13_hv_nmos/2 = 1                       |  dantenna/2 = 1                           
+  sg13_hv_pmos/2 = 1                       |  dpantenna/1 = 1                          
+                                           |                                           
+Net: /sg13g2_IOPadIn_1//sg13g2_LevelDown_0 |Net: capture_pad/sg13g2_LevelDown:leveldow 
+  rppd/(1|2) = 1                           |  sg13_hv_nmos/2 = 1                       
+  dantenna/2 = 1                           |  sg13_hv_pmos/2 = 1                       
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+  sg13_hv_nmos/2 = 1                       |  dantenna/2 = 1                           
+  sg13_hv_pmos/2 = 1                       |  dpantenna/1 = 1                          
+                                           |                                           
+Net: /sg13g2_IOPadIn_4//sg13g2_LevelDown_0 |Net: clk_pad/sg13g2_LevelDown:leveldown/pa 
+  rppd/(1|2) = 1                           |  sg13_hv_nmos/2 = 1                       
+  dantenna/2 = 1                           |  sg13_hv_pmos/2 = 1                       
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+  sg13_hv_nmos/2 = 1                       |  dantenna/2 = 1                           
+  sg13_hv_pmos/2 = 1                       |  dpantenna/1 = 1                          
+                                           |                                           
+Net: reset                                 |Net: in_pad/sg13g2_LevelDown:leveldown/pad 
+  dantenna/2 = 1                           |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  sg13_hv_pmos/2 = 1                       
+  rppd/(1|2) = 1                           |  rppd/(1|2) = 1                           
+                                           |  dantenna/2 = 1                           
+                                           |  dpantenna/1 = 1                          
+                                           |                                           
+Net: clk                                   |Net: reset_pad/sg13g2_LevelDown:leveldown/ 
+  dantenna/2 = 1                           |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  sg13_hv_pmos/2 = 1                       
+  rppd/(1|2) = 1                           |  rppd/(1|2) = 1                           
+                                           |  dantenna/2 = 1                           
+                                           |  dpantenna/1 = 1                          
+                                           |                                           
+Net: rx                                    |Net: shift_pad/sg13g2_LevelDown:leveldown/ 
+  dantenna/2 = 1                           |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  sg13_hv_pmos/2 = 1                       
+  rppd/(1|2) = 1                           |  rppd/(1|2) = 1                           
+                                           |  dantenna/2 = 1                           
+                                           |  dpantenna/1 = 1                          
+                                           |                                           
+Net: diag_shift                            |Net: rx_pad/sg13g2_LevelDown:leveldown/pad 
+  dantenna/2 = 1                           |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  sg13_hv_pmos/2 = 1                       
+  rppd/(1|2) = 1                           |  rppd/(1|2) = 1                           
+                                           |  dantenna/2 = 1                           
+                                           |  dpantenna/1 = 1                          
+                                           |                                           
+Net: diag_in                               |Net: halt_pad/ngate                        
+  dantenna/2 = 1                           |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  rppd/(1|2) = 1                           |  sg13g2_GateLevelUpInv/ngate = 1          
+                                           |                                           
+Net: diag_capture                          |Net: out_pad/ngate                         
+  dantenna/2 = 1                           |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  rppd/(1|2) = 1                           |  sg13g2_GateLevelUpInv/ngate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_2/sg13g2_Clamp_P |Net: p0_pad/ngate                          
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/ngate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_3/sg13g2_Clamp_P |Net: p2_pad/ngate                          
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/ngate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_0/sg13g2_Clamp_P |Net: p1_pad/ngate                          
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/ngate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_4/sg13g2_Clamp_P |Net: tx_pad/ngate                          
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_nmos/2 = 1                       
+  dpantenna/1 = 1                          |  dantenna/2 = 1                           
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/ngate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_5/sg13g2_Clamp_P |Net: halt_pad/pgate                        
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_1/sg13g2_Clamp_P |Net: out_pad/pgate                         
+  sg13_hv_pmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/pgate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_2/sg13g2_Clamp_N |Net: p0_pad/pgate                          
+  sg13_hv_nmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dantenna/2 = 1                           |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/ngate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_3/sg13g2_Clamp_N |Net: p2_pad/pgate                          
+  sg13_hv_nmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dantenna/2 = 1                           |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/ngate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_0/sg13g2_Clamp_N |Net: p1_pad/pgate                          
+  sg13_hv_nmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dantenna/2 = 1                           |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/ngate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_4/sg13g2_Clamp_N |Net: tx_pad/pgate                          
+  sg13_hv_nmos/2 = 1                       |  sg13_hv_pmos/2 = 1                       
+  dantenna/2 = 1                           |  dpantenna/1 = 1                          
+  sg13g2_GateLevelUpInv/ngate = 1          |  sg13g2_GateLevelUpInv/pgate = 1          
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_5/sg13g2_Clamp_N |Net: capture_pad/sg13g2_LevelDown:leveldow 
+  sg13_hv_nmos/2 = 1                       |  rppd/3 = 1                               
+  dantenna/2 = 1                           |                                           
+  sg13g2_GateLevelUpInv/ngate = 1          |                                           
+                                           |                                           
+Net: /sg13g2_IOPadOut16mA_1/sg13g2_Clamp_N |Net: clk_pad/sg13g2_LevelDown:leveldown/sg 
+  sg13_hv_nmos/2 = 1                       |  rppd/3 = 1                               
+  dantenna/2 = 1                           |                                           
+  sg13g2_GateLevelUpInv/ngate = 1          |                                           
+                                           |                                           
+Net: IOVDD                                 |Net: IOVDD                                 
+  dpantenna/2 = 25                         |  dpantenna/2 = 25                         
+  sg13_hv_pmos/(1|3) = 6                   |  sg13_hv_pmos/(1|3) = 6                   
+  sg13_hv_pmos/4 = 6                       |  sg13_hv_pmos/4 = 6                       
+  sg13g2_GateLevelUpInv/iovdd = 6          |  sg13g2_GateLevelUpInv/iovdd = 6          
+  sg13g2_IOPadIOVss/iovdd = 2              |  sg13g2_IOPadIOVss/iovdd = 2              
+  sg13_hv_nmos/(1|3) = 2                   |  sg13_hv_nmos/(1|3) = 2                   
+  sg13g2_RCClampInverter/supply = 2        |  sg13g2_RCClampInverter/supply = 2        
+  sg13g2_RCClampResistor/pin1 = 2          |  sg13g2_RCClampResistor/pin1 = 2          
+                                           |  bondpad_70x70_novias/pad = 2             
+                                           |                                           
+(no matching net)                          |Net: reset_pad/sg13g2_LevelDown:leveldown/ 
+                                           |  rppd/3 = 1                               
+                                           |                                           
+(no matching net)                          |Net: rx_pad/sg13g2_LevelDown:leveldown/sg1 
+                                           |  rppd/3 = 1                               
+                                           |                                           
+(no matching net)                          |Net: shift_pad/sg13g2_LevelDown:leveldown/ 
+                                           |  rppd/3 = 1                               
+                                           |                                           
+(no matching net)                          |Net: east_iovdd/dummy_5                    
+                                           |  sg13g2_RCClampResistor/proxysub = 1      
+                                           |                                           
+(no matching net)                          |Net: west_iovdd/dummy_5                    
+                                           |  sg13g2_RCClampResistor/proxysub = 1      
+                                           |                                           
+(no matching net)                          |Net: north_vdd/dummy_6                     
+                                           |  sg13g2_RCClampResistor/proxysub = 1      
+                                           |                                           
+(no matching net)                          |Net: south_vdd/dummy_6                     
+                                           |  sg13g2_RCClampResistor/proxysub = 1      
+                                           |                                           
+(no matching net)                          |Net: halted                                
+                                           |  bondpad_70x70_novias/pad = 1             
+                                           |  sg13_hv_nmos/(1|3) = 1                   
+                                           |  sg13_hv_pmos/(1|3) = 1                   
+                                           |  dantenna/2 = 1                           
+                                           |  dpantenna/1 = 1                          
+                                           |                                           
+(no matching net)                          |Net: diag_out                              
+                                           |  bondpad_70x70_novias/pad = 1             
+                                           |  sg13_hv_nmos/(1|3) = 1                   
+                                           |  sg13_hv_pmos/(1|3) = 1                   
+                                           |  dantenna/2 = 1                           
+                                           |  dpantenna/1 = 1                          
+                                           |                                           
+(no matching net)                          |Net: in_pad/sg13g2_LevelDown:leveldown/sg1 
+                                           |  rppd/3 = 1                               
+                                           |                                           
+(no matching net)                          |Net: IOVSS                                 
+                                           |  bondpad_70x70_novias/pad = 2             
+                                           |  dantenna/1 = 29                          
+                                           |  sg13_hv_nmos/(1|3) = 10                  
+                                           |  sg13_hv_nmos/4 = 10                      
+                                           |  sg13g2_RCClampInverter/ground = 4        
+                                           |  sg13g2_IOPadIOVss/iovss = 2              
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: halted                                |Net: diag_shift                            
+  dantenna/2 = 1                           |  bondpad_70x70_novias/pad = 1             
+  sg13_hv_pmos/(1|3) = 1                   |  dantenna/2 = 1                           
+  sg13_hv_nmos/(1|3) = 1                   |  dpantenna/1 = 1                          
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+                                           |                                           
+Net: phase[0]                              |Net: rx                                    
+  dantenna/2 = 1                           |  bondpad_70x70_novias/pad = 1             
+  sg13_hv_pmos/(1|3) = 1                   |  dantenna/2 = 1                           
+  sg13_hv_nmos/(1|3) = 1                   |  dpantenna/1 = 1                          
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+                                           |                                           
+Net: diag_out                              |Net: reset                                 
+  dantenna/2 = 1                           |  bondpad_70x70_novias/pad = 1             
+  sg13_hv_pmos/(1|3) = 1                   |  dantenna/2 = 1                           
+  sg13_hv_nmos/(1|3) = 1                   |  dpantenna/1 = 1                          
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+                                           |                                           
+Net: phase[1]                              |Net: diag_in                               
+  dantenna/2 = 1                           |  bondpad_70x70_novias/pad = 1             
+  sg13_hv_pmos/(1|3) = 1                   |  dantenna/2 = 1                           
+  sg13_hv_nmos/(1|3) = 1                   |  dpantenna/1 = 1                          
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+                                           |                                           
+Net: phase[2]                              |Net: clk                                   
+  dantenna/2 = 1                           |  bondpad_70x70_novias/pad = 1             
+  sg13_hv_pmos/(1|3) = 1                   |  dantenna/2 = 1                           
+  sg13_hv_nmos/(1|3) = 1                   |  dpantenna/1 = 1                          
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+                                           |                                           
+Net: tx                                    |Net: diag_capture                          
+  dantenna/2 = 1                           |  bondpad_70x70_novias/pad = 1             
+  sg13_hv_pmos/(1|3) = 1                   |  dantenna/2 = 1                           
+  sg13_hv_nmos/(1|3) = 1                   |  dpantenna/1 = 1                          
+  dpantenna/1 = 1                          |  rppd/(1|2) = 1                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+
+---------------------------------------------------------------------------------------
+(no matching instance)                     |Instance: IO_BOND_capture_pad              
+                                           |  pad = 4                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_clk_pad                  
+                                           |  pad = 4                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_in_pad                   
+                                           |  pad = 4                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_reset_pad                
+                                           |  pad = 4                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_rx_pad                   
+                                           |  pad = 4                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_shift_pad                
+                                           |  pad = 4                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_east_iovdd               
+                                           |  pad = 53                                 
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_east_iovss               
+                                           |  pad = 57                                 
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_halt_pad                 
+                                           |  pad = 5                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_north_vdd                
+                                           |  pad = 403                                
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_north_vss                
+                                           |  pad = 397                                
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_out_pad                  
+                                           |  pad = 5                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_p0_pad                   
+                                           |  pad = 5                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_p1_pad                   
+                                           |  pad = 5                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_p2_pad                   
+                                           |  pad = 5                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_south_vdd                
+                                           |  pad = 403                                
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_south_vss                
+                                           |  pad = 397                                
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_tx_pad                   
+                                           |  pad = 5                                  
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_west_iovdd               
+                                           |  pad = 53                                 
+                                           |                                           
+(no matching instance)                     |Instance: IO_BOND_west_iovss               
+                                           |  pad = 57                                 
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_IOPadOut16mA_1//sg13g2_Cl |Instance: tx_pad/sg13g2_Clamp_P8N8D:pclamp 
+  (1,3) = (51,4)                           |  (1,3) = (53,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 51                                   |  4 = 53                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_0//sg13g2_Cl |Instance: p2_pad/sg13g2_Clamp_P8N8D:pclamp 
+  (1,3) = (51,4)                           |  (1,3) = (53,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 51                                   |  4 = 53                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_5//sg13g2_Cl |Instance: p1_pad/sg13g2_Clamp_P8N8D:pclamp 
+  (1,3) = (51,4)                           |  (1,3) = (53,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 51                                   |  4 = 53                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_4//sg13g2_Cl |Instance: p0_pad/sg13g2_Clamp_P8N8D:pclamp 
+  (1,3) = (51,4)                           |  (1,3) = (53,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 51                                   |  4 = 53                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_3//sg13g2_Cl |Instance: out_pad/sg13g2_Clamp_P8N8D:pclam 
+  (1,3) = (51,4)                           |  (1,3) = (53,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 51                                   |  4 = 53                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_2//sg13g2_Cl |Instance: halt_pad/sg13g2_Clamp_P8N8D:pcla 
+  (1,3) = (51,4)                           |  (1,3) = (53,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 51                                   |  4 = 53                                   
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_IOPadOut16mA_1//sg13g2_Cl |Instance: tx_pad/sg13g2_Clamp_N8N8D:nclamp 
+  (1,3) = (460,4)                          |  (1,3) = (57,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 460                                  |  4 = 57                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_0//sg13g2_Cl |Instance: p2_pad/sg13g2_Clamp_N8N8D:nclamp 
+  (1,3) = (460,4)                          |  (1,3) = (57,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 460                                  |  4 = 57                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_5//sg13g2_Cl |Instance: p1_pad/sg13g2_Clamp_N8N8D:nclamp 
+  (1,3) = (460,4)                          |  (1,3) = (57,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 460                                  |  4 = 57                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_4//sg13g2_Cl |Instance: p0_pad/sg13g2_Clamp_N8N8D:nclamp 
+  (1,3) = (460,4)                          |  (1,3) = (57,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 460                                  |  4 = 57                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_3//sg13g2_Cl |Instance: out_pad/sg13g2_Clamp_N8N8D:nclam 
+  (1,3) = (460,4)                          |  (1,3) = (57,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 460                                  |  4 = 57                                   
+                                           |                                           
+Instance: sg13g2_IOPadOut16mA_2//sg13g2_Cl |Instance: halt_pad/sg13g2_Clamp_N8N8D:ncla 
+  (1,3) = (460,4)                          |  (1,3) = (57,5)                           
+  2 = 3                                    |  2 = 3                                    
+  4 = 460                                  |  4 = 57                                   
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_IOPadIn_4//sg13g2_LevelDo |Instance: shift_pad/sg13g2_LevelDown:level 
+  (1,2) = (5,3)                            |  (1,2) = (5,4)                            
+  3 = 460                                  |  3 = 1                                    
+                                           |                                           
+Instance: sg13g2_IOPadIn_3//sg13g2_LevelDo |Instance: rx_pad/sg13g2_LevelDown:leveldow 
+  (1,2) = (5,3)                            |  (1,2) = (5,4)                            
+  3 = 460                                  |  3 = 1                                    
+                                           |                                           
+Instance: sg13g2_IOPadIn_2//sg13g2_LevelDo |Instance: reset_pad/sg13g2_LevelDown:level 
+  (1,2) = (5,3)                            |  (1,2) = (5,4)                            
+  3 = 460                                  |  3 = 1                                    
+                                           |                                           
+Instance: sg13g2_IOPadIn_1//sg13g2_LevelDo |Instance: in_pad/sg13g2_LevelDown:leveldow 
+  (1,2) = (5,3)                            |  (1,2) = (5,4)                            
+  3 = 460                                  |  3 = 1                                    
+                                           |                                           
+Instance: sg13g2_IOPadIn_0//sg13g2_LevelDo |Instance: clk_pad/sg13g2_LevelDown:leveldo 
+  (1,2) = (5,3)                            |  (1,2) = (5,4)                            
+  3 = 460                                  |  3 = 1                                    
+                                           |                                           
+Instance: sg13g2_IOPadIn_5//sg13g2_LevelDo |Instance: capture_pad/sg13g2_LevelDown:lev 
+  (1,2) = (5,3)                            |  (1,2) = (5,4)                            
+  3 = 460                                  |  3 = 1                                    
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+-------------------------------------------|-------------------------------------------
+VDD                                        |halted **Mismatch**                        
+VSS                                        |diag_out **Mismatch**                      
+reset                                      |(no pin, node is in_pad/sg13g2_LevelDown:l 
+clk                                        |(no pin, node is reset_pad/sg13g2_LevelDow 
+rx                                         |(no pin, node is shift_pad/sg13g2_LevelDow 
+diag_shift                                 |(no pin, node is rx_pad/sg13g2_LevelDown:l 
+diag_in                                    |(no pin, node is halt_pad/ngate)           
+diag_capture                               |(no pin, node is out_pad/ngate)            
+IOVDD                                      |(no pin, node is in_pad/sg13g2_LevelDown:l 
+halted                                     |diag_shift **Mismatch**                    
+phase[0]                                   |rx **Mismatch**                            
+diag_out                                   |reset **Mismatch**                         
+phase[1]                                   |diag_in **Mismatch**                       
+phase[2]                                   |clk **Mismatch**                           
+tx                                         |diag_capture **Mismatch**                  
+(no pin, node is IOVDD)                    |tx                                         
+(no pin, node is IOVDD)                    |VSS                                        
+(no pin, node is IOVDD)                    |VDD                                        
+(no pin, node is IOVDD)                    |IOVSS                                      
+(no pin, node is IOVDD)                    |IOVDD                                      
+(no pin, node is IOVDD)                    |phase[2]                                   
+(no pin, node is IOVDD)                    |phase[1]                                   
+(no pin, node is IOVDD)                    |phase[0]                                   
+---------------------------------------------------------------------------------------
+Cell pin lists for reed8_die and reed8_die altered to match.
+
+Final result: Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+The following cells had property errors:
+ sg13g2_RCClampResistor

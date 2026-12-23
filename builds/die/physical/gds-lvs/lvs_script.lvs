@@ -1,0 +1,9 @@
+set circuit1 [readnet spice /tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/gds_devices/01-magic-spiceextraction/reed8_die.spice]
+set circuit2 [readnet verilog /dev/null]
+puts "Reading SPICE netlist file '/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_stdcell/spice/sg13g2_stdcell.spice'..."
+readnet spice /tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_stdcell/spice/sg13g2_stdcell.spice $circuit2
+puts "Reading SPICE netlist file '/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_io/spice/sg13g2_io.spi'..."
+readnet spice /tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_io/spice/sg13g2_io.spi $circuit2
+puts "Reading Verilog netlist file '/tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/die/51-openroad-fillinsertion/reed8_die.pnl.v'..."
+readnet verilog /tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/die/51-openroad-fillinsertion/reed8_die.pnl.v $circuit2
+lvs "$circuit1 reed8_die" "$circuit2 reed8_die" /tmp/reed8-043c29a/open/venv/lib/python3.14/site-packages/librelane/scripts/netgen/setup.tcl /tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/gds_devices/03-netgen-lvs/reports/lvs.netgen.rpt -blackbox -json

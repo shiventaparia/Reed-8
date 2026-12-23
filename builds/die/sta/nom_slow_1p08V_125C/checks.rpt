@@ -1,0 +1,136 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+Startpoint: _458_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: tx (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock source latency
+     2    0.244025    0.000000    0.000000    0.000000 ^ clk (inout)
+                                                         clk (net)
+                      0.000000    0.000000    0.000000 ^ clk_pad/pad (sg13g2_IOPadIn)
+     1    0.075806    0.211979    0.174833    0.174833 ^ clk_pad/p2c (sg13g2_IOPadIn)
+                                                         c_clk (net)
+                      0.162751    0.017874    0.192707 ^ clkbuf_0_c_clk/A (sg13g2_buf_16)
+     8    0.167139    0.088424    0.200051    0.392758 ^ clkbuf_0_c_clk/X (sg13g2_buf_16)
+                                                         clknet_0_c_clk (net)
+                      0.091446    0.012750    0.405509 ^ clkbuf_3_1__f_c_clk/A (sg13g2_buf_16)
+     6    0.039438    0.038504    0.135620    0.541128 ^ clkbuf_3_1__f_c_clk/X (sg13g2_buf_16)
+                                                         clknet_3_1__leaf_c_clk (net)
+                      0.038519    0.001563    0.542692 ^ _458_/CLK (sg13g2_dfrbpq_1)
+     2    0.178603    1.122795    0.982779    1.525470 ^ _458_/Q (sg13g2_dfrbpq_1)
+                                                         c_phase[2] (net)
+                      1.122811    0.003785    1.529255 ^ fanout6/A (sg13g2_buf_1)
+     4    0.036525    0.245210    0.489197    2.018452 ^ fanout6/X (sg13g2_buf_1)
+                                                         net6 (net)
+                      0.245217    0.001759    2.020211 ^ fanout5/A (sg13g2_buf_1)
+     8    0.049554    0.319208    0.379887    2.400098 ^ fanout5/X (sg13g2_buf_1)
+                                                         net5 (net)
+                      0.319208    0.000125    2.400223 ^ _366_/A (sg13g2_inv_1)
+     6    0.025118    0.190924    0.278085    2.678308 v _366_/Y (sg13g2_inv_1)
+                                                         _190_ (net)
+                      0.190934    0.001624    2.679932 v _361_/C (sg13g2_nor3_1)
+     3    0.022214    0.483365    0.449698    3.129629 ^ _361_/Y (sg13g2_nor3_1)
+                                                         _068_ (net)
+                      0.483486    0.001094    3.130724 ^ _365_/A2 (sg13g2_a22oi_1)
+     1    0.004005    0.153273    0.244632    3.375356 v _365_/Y (sg13g2_a22oi_1)
+                                                         _072_ (net)
+                      0.153273    0.000155    3.375510 v _367_/B (sg13g2_nand2_1)
+     2    0.152786    0.968551    0.732316    4.107826 ^ _367_/Y (sg13g2_nand2_1)
+                                                         c_tx (net)
+                      1.304069    0.077677    4.185502 ^ tx_pad/c2p (sg13g2_IOPadOut16mA)
+     2    2.000000    1.099216    3.416399    7.601902 ^ tx_pad/pad (sg13g2_IOPadOut16mA)
+                                                         tx (net)
+                      0.824412    0.000000    7.601902 ^ tx (inout)
+                                              7.601902   data arrival time
+
+                               1000.000000 1000.000000   clock clk (rise edge)
+                                  0.000000 1000.000000   clock network delay (propagated)
+                                 -0.250000  999.750000   clock uncertainty
+                                  0.000000  999.750000   clock reconvergence pessimism
+                               -750.000000  249.750031   output external delay
+                                            249.750031   data required time
+---------------------------------------------------------------------------------------------
+                                            249.750031   data required time
+                                             -7.601902   data arrival time
+---------------------------------------------------------------------------------------------
+                                            242.148132   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= nom_slow_1p08V_125C Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 24 unannotated drivers.
+ clk
+ diag_capture
+ diag_in
+ diag_out
+ diag_shift
+ halted
+ phase[0]
+ phase[1]
+ phase[2]
+ reset
+ rx
+ tx
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ clkload3/Y
+ clkload4/Y
+ clkload5/Y
+ halt_pad/pad
+ out_pad/pad
+ p0_pad/pad
+ p1_pad/pad
+ p2_pad/pad
+ tx_pad/pad
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================
+Warning: There are 6 input ports missing set_input_delay.
+  diag_out
+  halted
+  phase[0]
+  phase[1]
+  phase[2]
+  tx
+Warning: There are 6 unconstrained endpoints.
+  clk
+  diag_capture
+  diag_in
+  diag_shift
+  reset
+  rx

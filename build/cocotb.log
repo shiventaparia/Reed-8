@@ -1,0 +1,27 @@
+rm -f results.xml
+mkdir -p sim_build/rtl
+/tmp/reed8-043c29a/open/tools/bin/iverilog -o sim_build/rtl/sim.vvp -s tb -g2012 -I/tmp/reed8-043c29a/tile.RS6A0hY6/test/../src -f sim_build/rtl/cmds.f  /tmp/reed8-043c29a/tile.RS6A0hY6/test/../src/project.v /tmp/reed8-043c29a/tile.RS6A0hY6/test/tb.v
+rm -f results.xml
+COCOTB_TEST_MODULES=test COCOTB_TESTCASE=  COCOTB_TOPLEVEL=tb TOPLEVEL_LANG=verilog       \
+	 /tmp/reed8-043c29a/open/tools/bin/vvp -m /tmp/reed8-043c29a/tttest/lib/python3.14/site-packages/cocotb/libs/libcocotbvpi_icarus.so   sim_build/rtl/sim.vvp -fst   
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:242  in gpi_load_users                  Loaded entry library: '/nix/store/phzh0ymkfypfmmcgcdmj6rhd73iypiax-python3-3.14.10/lib/libpython3.14.so.1.0'
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:233  in gpi_load_users                  Running entry func 'initialize' from loaded library '/tmp/reed8-043c29a/tttest/lib/python3.14/site-packages/cocotb/simulator.cpython-314-x86_64-linux-gnu.so'
+     -.--ns INFO     pygpi                              ..ib/pygpi/embed.cpp:114  in initialize                      Using Python 3.14.0 interpreter at /tmp/reed8-043c29a/tttest/bin/python
+     -.--ns INFO     gpi                                ../gpi/GpiCommon.cpp:74   in gpi_print_registered_impl       GPI: VPI support registered
+     0.00ns INFO     cocotb.initialize                  Seeding Python random module with 1798061521
+     0.00ns INFO     cocotb.initialize                  Initialized cocotb v2.1.0 from /tmp/reed8-043c29a/tttest/lib/python3.14/site-packages/cocotb
+     0.00ns INFO     cocotb.initialize                  Running on Icarus Verilog version 13.0 (stable)
+     0.00ns INFO     cocotb.regression                  Running tests
+     0.00ns INFO     cocotb.regression                  running test.run_sum (1/1)
+222800.00ns INFO     cocotb.tb                          N=0 result=0 clocks=220
+1585800.00ns INFO     cocotb.tb                          N=5 result=15 clocks=1360
+7052800.00ns INFO     cocotb.tb                          N=23 result=20 clocks=5464
+7053000.00ns INFO     cocotb.regression                  test.run_sum passed
+7053000.00ns INFO     cocotb.regression                  **************************************************************************************
+                                                        ** TEST                          STATUS  SIM TIME (ns)  REAL TIME (s)  RATIO (ns/s) **
+                                                        **************************************************************************************
+                                                        ** test.run_sum                   PASS     7053000.00           0.31   22602650.21  **
+                                                        **************************************************************************************
+                                                        ** TESTS=1 PASS=1 FAIL=0 SKIP=0            7053000.00           0.31   22428359.18  **
+                                                        **************************************************************************************
+FST info: dumpfile tb.fst opened for output.

@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Preserve byte-exact simulation, timing, layout and archive evidence.
+build/** -text linguist-generated
+builds/** -text linguist-generated
+*.gds binary
+*.zip binary
+*.gz binary
+*.png binary
+*.patch -text
+EdgeWeave/** linguist-vendored

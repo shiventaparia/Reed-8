@@ -1,0 +1,7 @@
+sum(0) -> 0
+sum(1) -> 1
+sum(5) -> 15
+sum(23) -> 20
+sum(255) -> 128
+64 seeded programs, 503 input/output pairs, 6 branch outcomes
+17272 completed instructions, all opcodes, seed 813

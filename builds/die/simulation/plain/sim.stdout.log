@@ -1,0 +1,9 @@
+PASS: reset, flags and initial store
+PASS: carry, ADC and borrow
+PASS: logic, JNZ and NOP
+PASS: external read, ADDM and store
+PASS: PC wrap and stable HALT
+PASS: abort and restart
+PASS: observation register, priorities and halt flag
+./tests/pins_tb.v:131: $finish called at 970000000 (1ps)
+CHIPFLOW_PROBE changes=336 min_delay_ps=0

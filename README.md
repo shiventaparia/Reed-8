@@ -1,17 +1,50 @@
-# Reed-8 | Bit-serial CPU lab
+# Reed-8 | Bit-serial CPU
 
-An original 8-bit accumulator machine targeting a future 2 × 2 mm **whole die**.
-This is verified generic logic. Physical fit, timing, signoff, fabrication and
-silicon performance remain open. See [SCL port notes](SCL.md).
+An 8-bit accumulator CPU with one serial adder, 16 instructions and a synchronous
+memory interface. The original CPU RTL from commit `2074172` is unchanged. The
+chip top adds five observation bits, bringing the total to 42 state bits. A
+separate synthesizable FPGA host supplies program and data memory.
+
+**Development hardware only.** No submission, fabrication, signoff or measured
+silicon. The primary 2 × 2 mm SCL C1D target has passed public profile checks.
+The actual routed layout uses a different process, IHP SG13G2. Never submit the
+IHP streams to SCL.
+
+**Fabrication hold.** The direct transistor-level comparison reports
+60 LVS errors, including unresolved ground warnings. See the
+[verification findings](RESULTS.md#checks-and-discrepancies) before using
+the physical files.
+
+[Download the development package](https://github.com/shiventaparia/Reed-8/raw/refs/heads/main/Reed-8-development.zip) ·
+[Archive checksums](https://github.com/shiventaparia/Reed-8/blob/main/ARCHIVES.sha256) ·
+[EdgeWeave companion revision](https://github.com/shiventaparia/EdgeWeave/commit/e36573539b071a85dcea81899abe9b72f68bee27)
+
+![Reed-8 routed IHP layout before seal ring and metal fill](builds/die/reed8_die.png)
+
+| Start here | Contents |
+|---|---|
+| [Run it and find a shuttle](SUBMIT.md) | Python demo, SCL registration help, Tiny Tapeout and IHP application links |
+| [EdgeWeave and Reed-8](bridge/README.md) | Two separate chips running one transaction across eight pins |
+| [Jane Street entry](EdgeWeave/PARALLEL.md) | Concurrent SPI and UART on the existing EdgeWeave layout |
+| [Engineering results](RESULTS.md) | What ran, evidence, operating assumptions and remaining issues |
+| [SCL target](SCL.md) | 16-slot frame, constraints, authorized build and submission gates |
+| [Build guide](BUILD.md) | Reproduce verification, open macro and full die |
+| [External host and first test](BRINGUP.md) | ROM loading, RAM, pin timing and diagnostics |
+| [Die pad positions](builds/die/io-audit/bonds.csv) | IHP pad centers from the physical DEF |
+| [IHP layout](builds/die/reed8_die.png) | KLayout render after routing, before seal and metal fill |
 
 ## First run
+
+Run `python run_reed8.py --input 5` on Windows or Linux for the instruction
+model. Expect output 15 after 1,360 clocks excluding reset. Add `--trace`
+to follow registers. For full bit-serial simulation follow the steps below.
 
 Use GNU Make, Python 3.10+, Icarus Verilog with vvp, and Yosys with ABC.
 On Debian with the packages installed (make, python3, iverilog, yosys) run
 from the unpacked project directory.
 
     make demo INPUT=5 TRACE=+trace
-    make all
+    make all formal
 
 Expect output 15 after 1360 rising edges excluding reset. Open build/demo.vcd
 in GTKWave and inspect phase, dut.bitno, dut.a, dut.ripple and dut.c.
@@ -50,7 +83,7 @@ interrupt controller or external wait-state input.
 
 ## Wire protocol
 
-Seven logical signals including the clock. Host drives clk, synchronous
+The bare CPU has seven logical signals including the clock. Host drives clk, synchronous
 active-high reset and rx. CPU drives tx and phase[2:0]. Sample on rising
 edges. Assert reset across at least one rising edge, discard partial host
 transactions and start the first fetch on the first released edge.
@@ -140,7 +173,8 @@ values, for 503 pairs. Coverage requires both outcomes of JC, JZ and JNZ.
 The checker holds HALT for 16 clocks before a new reset. Reset sweeps
 interrupt a RAM sequence at 128 offsets and port transfers at 72 offsets.
 Each case restarts the external model with fresh memory. The suite does
-not test external data retention during a CPU reset.
+not test external data retention during a CPU reset. The additional
+`make host` test checks retention and an interrupted store on the FPGA host.
 
 For a failure at zero-based cycle N, inspect line N+1 of build/pins.txt.
 Columns give reset, phase, RX, TX, retirement marker, A, PC, C and Z.

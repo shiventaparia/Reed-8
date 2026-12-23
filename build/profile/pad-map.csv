@@ -1,0 +1,17 @@
+slot,side,port_or_net,direction,cell,driver
+1,bottom,tx,output,OPAD04,INVR04
+2,bottom,rx,input,IPAD2D,none
+3,bottom,phase[0],output,OPAD04,INVR04
+4,bottom,clk,input,IPAD30,none
+5,right,phase[1],output,OPAD04,INVR04
+6,right,reset,input,IPAD3D,none
+7,top,phase[2],output,OPAD04,INVR04
+8,top,diag_capture,input,IPAD2D,none
+9,top,diag_out,output,OPAD04,INVR04
+10,top,diag_shift,input,IPAD2D,none
+11,left,halted,output,OPAD04,INVR04
+12,left,diag_in,input,IPAD2D,none
+13,left,VDD,power,PVDD01,
+14,left,VSS,power,PVSS01,
+15,right,VDD,power,PVDD01,
+16,right,VSS,power,PVSS01,

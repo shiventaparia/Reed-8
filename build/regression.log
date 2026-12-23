@@ -1,0 +1,70 @@
+mkdir -p build
+mkdir -p build
+python3 reed.py examples/sum.asm > build/sum.hex
+yosys -s synth.ys > build/synth.log
+mkdir -p build
+iverilog  -g2012 -s arithmetic -o build/arith rtl/reed8.v tests/arithmetic.sv
+vvp build/arith
+python3 -m tests.vectors > build/model.log
+grep -E ' cells$|Longest topological path' build/synth.log
+      184 cells
+      184 cells
+Longest topological path in reed8 (length=11):
+mkdir -p build
+yosys -s formal/reed8.ys > build/formal.log
+cat build/model.log
+sum(0) -> 0
+sum(1) -> 1
+sum(5) -> 15
+sum(23) -> 20
+sum(255) -> 128
+64 seeded programs, 503 input/output pairs, 6 branch outcomes
+17272 completed instructions, all opcodes, seed 813
+iverilog  -g2012 -s pins_tb -o build/pins_rtl rtl/reed8.v rtl/reed8_chip.v tests/pins_tb.v
+vvp build/pins_rtl
+PASS: reset, flags and initial store
+PASS: carry, ADC and borrow
+PASS: logic, JNZ and NOP
+PASS: external read, ADDM and store
+PASS: PC wrap and stable HALT
+PASS: abort and restart
+PASS: observation register, priorities and halt flag
+tests/pins_tb.v:131: $finish called at 970000000 (1ps)
+yosys -p 'read_verilog rtl/reed8.v rtl/reed8_chip.v; synth -flatten -top reed8_chip; check -assert; write_verilog -noattr build/chip_gates.v' > build/chip_synth.log
+iverilog  -g2012 -s pins_tb -o build/pins_gates build/chip_gates.v tests/pins_tb.v
+vvp build/pins_gates
+PASS: reset, flags and initial store
+PASS: carry, ADC and borrow
+PASS: logic, JNZ and NOP
+PASS: external read, ADDM and store
+PASS: PC wrap and stable HALT
+PASS: abort and restart
+PASS: observation register, priorities and halt flag
+tests/pins_tb.v:131: $finish called at 970000000 (1ps)
+iverilog  -g2012 -s host_tb -o build/host rtl/reed8.v rtl/reed8_chip.v host/reed8_host.v tests/host_tb.sv
+vvp build/host
+grep 'SAT proof finished' build/formal.log
+SAT proof finished - no model found: SUCCESS!
+SAT proof finished - no model found: SUCCESS!
+iverilog  -g2012 -s demo -o build/demo rtl/reed8.v tests/demo.sv
+vvp build/demo +input=5 +trace
+VCD info: dumpfile build/demo.vcd opened for output.
+PASS input=5 sum mod 256=15 clocks=1360
+tests/demo.sv:51: $finish called at 13610000 (1ps)
+iverilog  -g2012 -Wall -s check -o build/test rtl/reed8.v tests/check.sv
+vvp build/test
+PASS 540027 clock edges
+tests/check.sv:35: $finish called at 5400270000 (1ps)
+iverilog  -g2012 -s check -o build/gate build/gates.v tests/check.sv
+vvp build/gate
+PASS 262144 ADD, ADC0, ADC1, SUB executions
+tests/arithmetic.sv:35: $finish called at 4194304000 (1ps)
+PASS 540027 clock edges
+tests/check.sv:35: $finish called at 5400270000 (1ps)
+PASS: external host and CPU, all 256 sum inputs and exact clock counts
+PASS: cancelled write and retained external memory
+PASS: changing input is sampled once per byte
+tests/host_tb.sv:71: $finish called at 7498618600000 (1ps)
+yosys -p 'read_verilog host/reed8_host.v; hierarchy -check -top reed8_host; proc; memory -nomap; check -assert; stat' > build/host_synth.log
+PASS input=255 sum mod 256=128 clocks=58360
+tests/demo.sv:51: $finish called at 583610000 (1ps)

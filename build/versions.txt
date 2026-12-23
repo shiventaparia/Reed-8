@@ -1,0 +1,4 @@
+Python 3.14.10
+Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+Icarus Verilog version 13.0 (stable) (v13_0)
+0.2.0.dev4

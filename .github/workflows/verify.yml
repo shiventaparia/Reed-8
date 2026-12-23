@@ -5,7 +5,7 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
         with:
@@ -22,5 +22,10 @@ jobs:
           python3 --version
           iverilog -V
           yowasp-yosys -V
-          make all YOSYS=yowasp-yosys
-          git diff --exit-code
+          # Regenerate logs, vectors and the tile ZIP outside the frozen reports.
+          mkdir "$RUNNER_TEMP/reed8-ci"
+          git archive HEAD -- Makefile synth.ys reed.py rtl tests formal host examples scripts tiny bridge EdgeWeave | tar -x -C "$RUNNER_TEMP/reed8-ci"
+          cd "$RUNNER_TEMP/reed8-ci"
+          make all formal tile YOSYS=yowasp-yosys
+          python3 bridge/paired.py
+          python3 EdgeWeave/verify.py --parallel

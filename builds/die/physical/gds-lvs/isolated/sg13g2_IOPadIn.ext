@@ -1,0 +1,75 @@
+timestamp 1716362977
+version 8.3
+tech ihp-sg13g2
+style ngspice()
+scale 1000 1 0.5
+resistclasses 3000000 67000 110 88 88 88 88 18 11 7000 260000 1360000
+use sg13g2_DCNDiode sg13g2_DCNDiode_0 0 -1 2384 1 0 1532
+use sg13g2_DCPDiode sg13g2_DCPDiode_0 0 -1 2384 1 0 13332
+use sg13g2_LevelDown sg13g2_LevelDown_0 1 0 7949 0 1 29700
+port "iovss" 14 0 7200 16000 11700 m7
+port "iovss" 14 0 1700 16000 6200 m7
+port "iovss" 14 0 1400 16000 6500 m6
+port "iovss" 14 0 6900 16000 12000 m6
+port "iovss" 14 0 1400 16000 6500 m5
+port "iovss" 14 0 6900 16000 12000 m5
+port "iovss" 14 0 6900 16000 12000 m4
+port "iovss" 14 0 1400 16000 6500 m4
+port "iovss" 14 0 6900 16000 12000 m3
+port "iovss" 14 0 1400 16000 6500 m3
+port "pad" 4 1000 0 15000 600 m7
+port "pad" 4 1000 0 15000 600 m6
+port "pad" 4 1000 0 15000 600 m5
+port "pad" 4 1000 0 15000 600 m4
+port "pad" 4 1000 0 15000 600 m3
+port "pad" 4 1000 0 15000 600 m2
+port "p2c" 3 7945 35942 8045 36000 m3
+port "p2c" 3 7966 31562 8024 36000 m2
+port "iovdd" 15 0 19000 16000 23500 m7
+port "iovdd" 15 0 13500 16000 18000 m7
+port "iovdd" 15 0 18700 16000 23800 m6
+port "iovdd" 15 0 13200 16000 18300 m6
+port "iovdd" 15 0 18700 16000 23800 m5
+port "iovdd" 15 0 13200 16000 18300 m5
+port "iovdd" 15 0 13200 16000 18300 m4
+port "iovdd" 15 0 18700 16000 23800 m4
+port "iovdd" 15 0 18700 16000 23800 m3
+port "iovdd" 15 0 13200 16000 18300 m3
+port "vdd" 17 0 28000 16000 31600 m6
+port "vdd" 17 0 28000 16000 31600 m5
+port "vdd" 17 0 28000 16000 31160 m4
+port "vdd" 17 0 32000 16000 35600 m3
+port "iovss" 14 0 25500 16000 26500 m7
+port "iovss" 14 0 25200 16000 26800 m6
+port "vss" 16 0 32000 16000 35600 m6
+port "iovss" 14 0 25200 16000 26800 m5
+port "vss" 16 0 32000 16000 35600 m5
+port "iovss" 14 0 25200 16000 26800 m4
+port "vss" 16 0 32440 16000 35600 m4
+port "vss" 16 0 28000 16000 31600 m3
+port "iovss" 14 0 25200 16000 26800 m3
+node "iovss" 19 0 0 1400 m3 0 0 0 0 4998672 41184 4998672 41184 163502400 85288 163200000 84400 163200000 84400 163200000 84400 144000000 82000 0 0 0 0 0 0
+node "pad" 29 0 1000 0 m2 0 0 0 0 5600448 46464 48237684 159106 8400000 29200 8400000 29200 8400000 29200 8400000 29200 8400000 29200 0 0 0 0 0 0
+node "p2c" 12 0 7966 31562 m2 0 0 0 0 73164 3568 259840 9076 5800 316 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "w_n124_1076#" 1 0 -124 1076 nw 0 0 0 0 153820816 95056 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+node "iovdd" 40 0 0 13200 m3 0 0 0 0 5513896 73300 5729086 53402 163502400 85288 163200000 84400 163200000 84400 163200000 84400 144000000 82000 0 0 0 0 0 0
+node "vdd" 55 0 0 32000 m3 0 0 0 0 544032 32168 71224 2688 57600000 39200 57248000 40080 57600000 39200 57600000 39200 0 0 0 0 0 0 0 0
+substrate "iovss" 8 0 0 25200 m3 0 0 0 0 215721648 167564 1888824 8160 83200000 74400 82848000 75280 83200000 74400 83200000 74400 16000000 34000 0 0 0 0 0 0
+equiv "iovss" "vss"
+merge "sg13g2_LevelDown_0/vdd" "vdd" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sg13g2_LevelDown_0/iovss" "sg13g2_LevelDown_0/vss" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sg13g2_LevelDown_0/vss" "sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/iovss"
+merge "sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/iovss" "sg13g2_DCPDiode_0/guard"
+merge "sg13g2_DCPDiode_0/guard" "sg13g2_DCNDiode_0/anode"
+merge "sg13g2_DCNDiode_0/anode" "iovss"
+merge "sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/pad" "sg13g2_LevelDown_0/pad" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sg13g2_LevelDown_0/pad" "sg13g2_DCPDiode_0/anode_uq0"
+merge "sg13g2_DCPDiode_0/anode_uq0" "sg13g2_DCPDiode_0/anode"
+merge "sg13g2_DCPDiode_0/anode" "sg13g2_DCNDiode_0/cathode_uq0"
+merge "sg13g2_DCNDiode_0/cathode_uq0" "sg13g2_DCNDiode_0/cathode"
+merge "sg13g2_DCNDiode_0/cathode" "pad"
+merge "sg13g2_DCNDiode_0/guard" "w_n124_1076#" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sg13g2_LevelDown_0/iovdd" "sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/iovdd" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+merge "sg13g2_LevelDown_0/sg13g2_SecondaryProtection_0/iovdd" "sg13g2_DCPDiode_0/cathode"
+merge "sg13g2_DCPDiode_0/cathode" "iovdd"
+merge "sg13g2_LevelDown_0/core" "p2c" 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0

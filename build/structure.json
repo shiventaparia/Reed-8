@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "kind": "structural-validation",
+  "structure": "PASS",
+  "project": {
+    "path": ".\\chip.toml",
+    "directory": ".",
+    "schema_version": 1,
+    "name": "reed8-scl",
+    "top": "reed8_chip",
+    "sources": [
+      ".\\rtl\\reed8.v",
+      ".\\rtl\\reed8_chip.v"
+    ],
+    "include_dirs": [],
+    "defines": [],
+    "parameters": {},
+    "extra_files": [],
+    "technology": "scl_c1d",
+    "frame": "scl-c1d-2mm",
+    "profile_version": "0.1.0",
+    "top_cell": "OS0000",
+    "mode": "development",
+    "development_identifiers": true,
+    "clock": {
+      "port": "clk",
+      "period_ns": 1000.0,
+      "waveform_ns": [
+        0.0,
+        500.0
+      ],
+      "transition_ns": 2.5,
+      "uncertainty_ns": 1.0,
+      "derived_outputs": []
+    },
+    "reset": {
+      "port": "reset",
+      "kind": "synchronous",
+      "active": "high"
+    },
+    "io": {
+      "corners": [
+        "min",
+        "typ",
+        "max"
+      ],
+      "inputs": [
+        {
+          "port": "reset",
+          "min_ns": 450.0,
+          "max_ns": 550.0,
+          "load_pf": null
+        },
+        {
+          "port": "rx",
+          "min_ns": 450.0,
+          "max_ns": 550.0,
+          "load_pf": null
+        },
+        {
+          "port": "diag_capture",
+          "min_ns": 450.0,
+          "max_ns": 550.0,
+          "load_pf": null
+        },
+        {
+          "port": "diag_shift",
+          "min_ns": 450.0,
+          "max_ns": 550.0,
+          "load_pf": null
+        },
+        {
+          "port": "diag_in",
+          "min_ns": 450.0,
+          "max_ns": 550.0,
+          "load_pf": null
+        }
+      ],
+      "outputs": [
+        {
+          "port": "tx",
+          "min_ns": 650.0,
+          "max_ns": 750.0,
+          "load_pf": 20.0
+        },
+        {
+          "port": "phase[0]",
+          "min_ns": 650.0,
+          "max_ns": 750.0,
+          "load_pf": 20.0
+        },
+        {
+          "port": "phase[1]",
+          "min_ns": 650.0,
+          "max_ns": 750.0,
+          "load_pf": 20.0
+        },
+        {
+          "port": "phase[2]",
+          "min_ns": 650.0,
+          "max_ns": 750.0,
+          "load_pf": 20.0
+        },
+        {
+          "port": "diag_out",
+          "min_ns": 650.0,
+          "max_ns": 750.0,
+          "load_pf": 20.0
+        },
+        {
+          "port": "halted",
+          "min_ns": 650.0,
+          "max_ns": 750.0,
+          "load_pf": 20.0
+        }
+      ]
+    },
+    "pads": ".\\pads.toml",
+    "build_root": ".\\builds\\scl",
+    "resources": {
+      "seed": 42,
+      "threads": 4,
+      "timeout_seconds": 600.0
+    },
+    "verification": {
+      "required_checks": [
+        "configuration",
+        "toolchain",
+        "elaboration",
+        "mapped_netlist",
+        "routing",
+        "routing_overlap",
+        "assembly",
+        "drc",
+        "lvs",
+        "presubmit",
+        "power_connectivity",
+        "parasitic_artifact",
+        "parasitic_units",
+        "parasitic_coverage",
+        "parasitic_validation",
+        "timing_coverage",
+        "timing_setup",
+        "timing_hold",
+        "timing_limits",
+        "rtl_tests",
+        "routed_tests",
+        "sdf_min",
+        "sdf_typ",
+        "sdf_max",
+        "sdf_annotation_probe"
+      ],
+      "optional_checks": [],
+      "manual_items": [
+        "Obtain the eligible kit, frame, silicon identifier and current shuttle checklist. OS0000 is a placeholder.",
+        "Qualify the bond map, ESD, power and the external host with package and board loads.",
+        "Verify full-chip pad, clock and hold timing and correlate RC extraction. Core timing alone is insufficient.",
+        "Resolve all physical checks and authorize release only against the accepted foundry checklist."
+      ],
+      "data": [],
+      "rtl_tests": [
+        {
+          "path": ".\\tests\\pins_tb.v",
+          "expected_passes": 7,
+          "instance": "pins_tb.dut"
+        }
+      ]
+    },
+    "dependencies": [
+      ".\\chip.toml",
+      ".\\rtl\\reed8.v",
+      ".\\rtl\\reed8_chip.v",
+      ".\\pads.toml",
+      ".\\tests\\pins_tb.v"
+    ],
+    "physical": {
+      "route_attempts": 6,
+      "density": "uniform",
+      "slew_margin": 10.0,
+      "cap_margin": 5.0,
+      "clock_buffer_distance_um": 200.0,
+      "detailed_route_iterations": 40,
+      "buffer_inputs": true,
+      "synthesis_timeout_seconds": 900.0,
+      "pnr_timeout_seconds": 3600.0
+    },
+    "hooks": {
+      "cts_clock_gate_isolation": false
+    },
+    "remaining_checks": [
+      "RTL elaboration and supported state/clock structure",
+      "port, timing and pad-map coverage against elaborated RTL",
+      "pad allowlist, complete frame slots and unused-slot policy qualification",
+      "technology/model qualification and external fingerprints"
+    ]
+  },
+  "remaining_checks": [
+    "RTL elaboration and supported state/clock structure",
+    "port, timing and pad-map coverage against elaborated RTL",
+    "pad allowlist, complete frame slots and unused-slot policy qualification",
+    "technology/model qualification and external fingerprints"
+  ],
+  "full_validation": "NOT RUN",
+  "toolchain_loaded": false,
+  "exit_code": 0,
+  "signoff_ready": false
+}

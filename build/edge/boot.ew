@@ -1,0 +1,252 @@
+# EdgeWeave as Reed-8 boot host, input 5, open-drain mask 0
+drive 7,2
+delay 5
+drive 7,3
+delay 5
+# phase 0, RX 0, 8 bit(s)
+count 8
+b0:
+drive 7,0
+jpin 4,1,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b0
+# phase 1, RX 0, 1 bit(s)
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 7
+# phase 1, RX 1, 2 bit(s)
+count 2
+b2:
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,5
+delay 6
+loop b2
+# phase 1, RX 0, 1 bit(s)
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 7
+# phase 2, RX 1, 8 bit(s)
+count 8
+b4:
+drive 7,4
+jpin 4,1,bad
+jpin 5,0,bad
+jpin 6,1,bad
+drive 7,5
+delay 6
+loop b4
+# phase 4, RX 0, 8 bit(s)
+count 8
+b5:
+drive 7,0
+jpin 4,1,bad
+jpin 5,1,bad
+jpin 6,0,bad
+drive 7,1
+delay 6
+loop b5
+# phase 5, RX 1, 1 bit(s)
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,0,bad
+drive 7,5
+delay 7
+# phase 5, RX 0, 1 bit(s)
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,0,bad
+drive 7,1
+delay 7
+# phase 5, RX 1, 1 bit(s)
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,0,bad
+drive 7,5
+delay 7
+# phase 5, RX 0, 5 bit(s)
+count 5
+b9:
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,0,bad
+drive 7,1
+delay 6
+loop b9
+# phase 0, RX 0, 8 bit(s)
+count 8
+b10:
+drive 7,0
+jpin 4,1,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b10
+# phase 1, RX 1, 1 bit(s)
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,5
+delay 7
+# phase 1, RX 0, 3 bit(s)
+count 3
+b12:
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b12
+# phase 2, RX 1, 1 bit(s)
+drive 7,4
+jpin 4,1,bad
+jpin 5,0,bad
+jpin 6,1,bad
+drive 7,5
+delay 7
+# phase 2, RX 0, 7 bit(s)
+count 7
+b14:
+drive 7,0
+jpin 4,1,bad
+jpin 5,0,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b14
+# phase 3, RX 0, 8 bit(s)
+count 8
+b15:
+drive 7,0
+jpin 4,0,bad
+jpin 5,0,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b15
+# phase 0, RX 0, 8 bit(s)
+count 8
+b16:
+drive 7,0
+jpin 4,1,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b16
+# phase 1, RX 1, 3 bit(s)
+count 3
+b17:
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,5
+delay 6
+loop b17
+# phase 1, RX 0, 1 bit(s)
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 7
+# phase 2, RX 1, 8 bit(s)
+count 8
+b19:
+drive 7,4
+jpin 4,1,bad
+jpin 5,0,bad
+jpin 6,1,bad
+drive 7,5
+delay 6
+loop b19
+# phase 4, RX 0, 8 bit(s)
+count 8
+b20:
+drive 7,0
+jpin 4,1,bad
+jpin 5,1,bad
+jpin 6,0,bad
+drive 7,1
+delay 6
+loop b20
+# phase 6, RX 0, 8 bit(s)
+count 8
+b21:
+drive 7,0
+jpin 4,1,bad
+jpin 5,0,bad
+jpin 6,0,bad
+sample 3
+drive 7,1
+delay 5
+loop b21
+# phase 0, RX 0, 8 bit(s)
+count 8
+b22:
+drive 7,0
+jpin 4,1,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b22
+# phase 1, RX 1, 2 bit(s)
+count 2
+b23:
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,5
+delay 6
+loop b23
+# phase 1, RX 0, 1 bit(s)
+drive 7,0
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,1
+delay 7
+# phase 1, RX 1, 1 bit(s)
+drive 7,4
+jpin 4,0,bad
+jpin 5,1,bad
+jpin 6,1,bad
+drive 7,5
+delay 7
+# phase 2, RX 0, 8 bit(s)
+count 8
+b26:
+drive 7,0
+jpin 4,1,bad
+jpin 5,0,bad
+jpin 6,1,bad
+drive 7,1
+delay 6
+loop b26
+jpin 7,0,bad
+drive 7,0
+delay 5
+halt
+bad:
+halt 1

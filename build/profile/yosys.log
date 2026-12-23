@@ -1,0 +1,152 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+
+-- Running command `read_verilog rtl/reed8.v rtl/reed8_chip.v; hierarchy -check -top reed8_chip; proc; flatten; memory; opt_clean; check -assert; write_json build/profile/elab.json' --
+
+1. Executing Verilog-2005 frontend: rtl/reed8.v
+Parsing Verilog input from `rtl/reed8.v' to AST representation.
+Generating RTLIL representation for module `\reed8'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rtl/reed8_chip.v
+Parsing Verilog input from `rtl/reed8_chip.v' to AST representation.
+Generating RTLIL representation for module `\reed8_chip'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \reed8_chip
+Used module:     \reed8
+
+3.2. Analyzing design hierarchy..
+Top module:  \reed8_chip
+Used module:     \reed8
+Removed 0 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $rtl/reed8_chip.v:15$proc$81 in module reed8_chip.
+Marked 4 switch rules as full_case in process $rtl/reed8.v:36$proc$58 in module reed8.
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 0 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~16 debug messages>
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\reed8_chip.$rtl/reed8_chip.v:15$proc$81'.
+     1/1: $0\snapshot[4:0]
+Creating decoders for process `\reed8.$rtl/reed8.v:36$proc$58'.
+     1/9: $0\bitno[2:0]
+     2/9: $0\ripple[0:0]
+     3/9: $0\op[3:0]
+     4/9: $0\arg[7:0]
+     5/9: $0\pc[7:0]
+     6/9: $0\phase[2:0]
+     7/9: $0\z[0:0]
+     8/9: $0\c[0:0]
+     9/9: $0\a[7:0]
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\reed8_chip.\snapshot' using process `\reed8_chip.$rtl/reed8_chip.v:15$proc$81'.
+  created $dff cell `$procdff$191' with positive edge clock.
+Creating register for signal `\reed8.\a' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$192' with positive edge clock.
+Creating register for signal `\reed8.\c' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$193' with positive edge clock.
+Creating register for signal `\reed8.\z' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$194' with positive edge clock.
+Creating register for signal `\reed8.\phase' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$195' with positive edge clock.
+Creating register for signal `\reed8.\pc' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$196' with positive edge clock.
+Creating register for signal `\reed8.\arg' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$197' with positive edge clock.
+Creating register for signal `\reed8.\op' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$198' with positive edge clock.
+Creating register for signal `\reed8.\bitno' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$199' with positive edge clock.
+Creating register for signal `\reed8.\ripple' using process `\reed8.$rtl/reed8.v:36$proc$58'.
+  created $dff cell `$procdff$200' with positive edge clock.
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\reed8_chip.$rtl/reed8_chip.v:15$proc$81'.
+Removing empty process `reed8_chip.$rtl/reed8_chip.v:15$proc$81'.
+Found and cleaned up 13 empty switches in `\reed8.$rtl/reed8.v:36$proc$58'.
+Removing empty process `reed8.$rtl/reed8.v:36$proc$58'.
+Cleaned up 16 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module reed8_chip.
+Optimizing module reed8.
+<suppressed ~9 debug messages>
+
+5. Executing FLATTEN pass (flatten design).
+Deleting now unused module reed8.
+<suppressed ~1 debug messages>
+
+6. Executing MEMORY pass.
+
+6.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+6.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+6.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+6.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+6.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+6.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8_chip..
+Removed 0 unused cells and 49 unused wires.
+<suppressed ~1 debug messages>
+
+6.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+6.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+6.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8_chip..
+
+6.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.11. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \reed8_chip..
+
+8. Executing CHECK pass (checking for obvious problems).
+Checking module reed8_chip...
+Found and reported 0 problems.
+
+9. Executing JSON backend.
+
+End of script. Logfile hash: c5e363f5d5, time: 0.02s, user: 0.02s, system: 0.00s, MEM: 29.93 MB peak
+Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)
+Time spent: 41% 3x read_verilog (0 sec), 14% 3x opt_clean (0 sec), ...

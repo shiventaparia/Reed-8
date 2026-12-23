@@ -1,0 +1,3 @@
+Words per image 188 to 228
+PASS EdgeWeave -> Reed-8 on 8 pins, 6 inputs, phase and HALT faults, clean retry
+./bridge/tb_paired.v:81: $finish called at 464222000 (1ps)

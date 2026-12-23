@@ -1,0 +1,225 @@
+# 12 MHz, push-pull outputs, mask 0. One stream drives both buses.
+# TX 55, SPI D69A0071C3, expect A53C00FF then a reply byte.
+drive 0x1d,0x18  # t=0
+delay 103
+drive 0x1d,0x01  # t=104
+delay 11
+drive 0x1d,0x05  # t=116
+jpin 1,0,bad  # t=117
+delay 10
+drive 0x1d,0x01  # t=128
+delay 11
+drive 0x1d,0x05  # t=140
+jpin 1,1,bad  # t=141
+delay 10
+drive 0x1d,0x00  # t=152
+delay 11
+drive 0x1d,0x04  # t=164
+jpin 1,0,bad  # t=165
+delay 10
+drive 0x1d,0x01  # t=176
+delay 11
+drive 0x1d,0x05  # t=188
+jpin 1,1,bad  # t=189
+delay 10
+drive 0x1d,0x00  # t=200
+delay 7
+drive 0x1d,0x10  # t=208
+delay 3
+drive 0x1d,0x14  # t=212
+jpin 1,1,bad  # t=213
+delay 10
+drive 0x1d,0x11  # t=224
+delay 11
+drive 0x1d,0x15  # t=236
+jpin 1,0,bad  # t=237
+delay 10
+drive 0x1d,0x11  # t=248
+delay 11
+drive 0x1d,0x15  # t=260
+jpin 1,1,bad  # t=261
+delay 10
+drive 0x1d,0x10  # t=272
+delay 11
+drive 0x1d,0x14  # t=284
+jpin 1,0,bad  # t=285
+delay 10
+drive 0x1d,0x11  # t=296
+delay 11
+drive 0x1d,0x15  # t=308
+jpin 1,1,bad  # t=309
+delay 2
+drive 0x1d,0x05  # t=312
+delay 7
+drive 0x1d,0x00  # t=320
+delay 11
+drive 0x1d,0x04  # t=332
+jpin 1,1,bad  # t=333
+delay 10
+drive 0x1d,0x00  # t=344
+delay 11
+drive 0x1d,0x04  # t=356
+jpin 1,0,bad  # t=357
+delay 10
+drive 0x1d,0x01  # t=368
+delay 11
+drive 0x1d,0x05  # t=380
+jpin 1,0,bad  # t=381
+delay 10
+drive 0x1d,0x01  # t=392
+delay 11
+drive 0x1d,0x05  # t=404
+jpin 1,0,bad  # t=405
+delay 10
+drive 0x1d,0x10  # t=416
+delay 11
+drive 0x1d,0x14  # t=428
+jpin 1,0,bad  # t=429
+delay 10
+drive 0x1d,0x11  # t=440
+delay 11
+drive 0x1d,0x15  # t=452
+jpin 1,1,bad  # t=453
+delay 10
+drive 0x1d,0x10  # t=464
+delay 11
+drive 0x1d,0x14  # t=476
+jpin 1,1,bad  # t=477
+delay 10
+drive 0x1d,0x10  # t=488
+delay 11
+drive 0x1d,0x14  # t=500
+jpin 1,1,bad  # t=501
+delay 10
+drive 0x1d,0x10  # t=512
+delay 7
+drive 0x1d,0x00  # t=520
+delay 3
+drive 0x1d,0x04  # t=524
+jpin 1,1,bad  # t=525
+delay 10
+drive 0x1d,0x00  # t=536
+delay 11
+drive 0x1d,0x04  # t=548
+jpin 1,1,bad  # t=549
+delay 10
+drive 0x1d,0x00  # t=560
+delay 11
+drive 0x1d,0x04  # t=572
+jpin 1,1,bad  # t=573
+delay 10
+drive 0x1d,0x00  # t=584
+delay 11
+drive 0x1d,0x04  # t=596
+jpin 1,1,bad  # t=597
+delay 10
+drive 0x1d,0x00  # t=608
+delay 11
+drive 0x1d,0x04  # t=620
+jpin 1,1,bad  # t=621
+delay 2
+drive 0x1d,0x14  # t=624
+delay 7
+drive 0x1d,0x10  # t=632
+delay 11
+drive 0x1d,0x14  # t=644
+jpin 1,1,bad  # t=645
+delay 10
+drive 0x1d,0x10  # t=656
+delay 11
+drive 0x1d,0x14  # t=668
+jpin 1,1,bad  # t=669
+delay 10
+drive 0x1d,0x10  # t=680
+delay 11
+drive 0x1d,0x14  # t=692
+jpin 1,0,bad  # t=693
+delay 10
+drive 0x1d,0x11  # t=704
+delay 11
+drive 0x1d,0x15  # t=716
+jpin 1,0,bad  # t=717
+delay 10
+drive 0x1d,0x01  # t=728
+delay 11
+drive 0x1d,0x05  # t=740
+jpin 1,0,bad  # t=741
+delay 10
+drive 0x1d,0x01  # t=752
+delay 11
+drive 0x1d,0x05  # t=764
+jpin 1,0,bad  # t=765
+delay 10
+drive 0x1d,0x00  # t=776
+delay 11
+drive 0x1d,0x04  # t=788
+jpin 1,0,bad  # t=789
+delay 10
+drive 0x1d,0x00  # t=800
+delay 11
+drive 0x1d,0x04  # t=812
+jpin 1,0,bad  # t=813
+delay 10
+drive 0x1d,0x00  # t=824
+delay 7
+drive 0x1d,0x10  # t=832
+delay 3
+drive 0x1d,0x14  # t=836
+jpin 1,0,bad  # t=837
+delay 10
+drive 0x1d,0x11  # t=848
+delay 11
+drive 0x1d,0x15  # t=860
+jpin 1,0,bad  # t=861
+delay 10
+drive 0x1d,0x11  # t=872
+delay 11
+drive 0x1d,0x15  # t=884
+sample 1  # t=885
+delay 10
+drive 0x1d,0x11  # t=896
+delay 11
+drive 0x1d,0x15  # t=908
+sample 1  # t=909
+delay 10
+drive 0x1d,0x10  # t=920
+delay 11
+drive 0x1d,0x14  # t=932
+sample 1  # t=933
+delay 2
+drive 0x1d,0x04  # t=936
+delay 7
+drive 0x1d,0x00  # t=944
+delay 11
+drive 0x1d,0x04  # t=956
+sample 1  # t=957
+delay 10
+drive 0x1d,0x00  # t=968
+delay 11
+drive 0x1d,0x04  # t=980
+sample 1  # t=981
+delay 10
+drive 0x1d,0x00  # t=992
+delay 11
+drive 0x1d,0x04  # t=1004
+sample 1  # t=1005
+delay 10
+drive 0x1d,0x01  # t=1016
+delay 11
+drive 0x1d,0x05  # t=1028
+sample 1  # t=1029
+delay 10
+drive 0x1d,0x11  # t=1040
+delay 11
+drive 0x1d,0x15  # t=1052
+sample 1  # t=1053
+delay 10
+drive 0x1d,0x11  # t=1064
+delay 11
+drive 0x1d,0x18  # t=1076
+delay 171
+halt  # t=1248
+bad:
+drive 0x1d,0x18
+delay 24
+halt 1

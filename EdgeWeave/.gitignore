@@ -1,0 +1,13 @@
+__pycache__/
+edgeweave-trace.html
+build_pynq*/
+.Xil/
+*.jou
+*.log
+*.str
+*.vcd
+*.vvp
+sim/*.hex
+sim/*-results.txt
+asic/*-stat.txt
+asic/*-mapped-wrapper.txt

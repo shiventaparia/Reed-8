@@ -1,0 +1,22 @@
+[
+  {
+    "original": "/tmp/reed8-043c29a/physical/ihp.toml",
+    "snapshot": "inputs/project/ihp.toml",
+    "sha256": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab"
+  },
+  {
+    "original": "/tmp/reed8-043c29a/physical/rtl/reed8.v",
+    "snapshot": "inputs/project/rtl/reed8.v",
+    "sha256": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f"
+  },
+  {
+    "original": "/tmp/reed8-043c29a/physical/rtl/reed8_chip.v",
+    "snapshot": "inputs/project/rtl/reed8_chip.v",
+    "sha256": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+  },
+  {
+    "original": "/tmp/reed8-043c29a/physical/tests/pins_tb.v",
+    "snapshot": "inputs/project/tests/pins_tb.v",
+    "sha256": "ae1363bc214e90ca60cde93f9b87096c60727d903164ad8c08b68e5c52b86d6e"
+  }
+]

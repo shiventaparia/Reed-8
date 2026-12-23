@@ -1,0 +1,14 @@
+read_verilog rtl/reed8.v
+proc
+expose reed8/w:a reed8/w:pc reed8/w:c reed8/w:z reed8/w:bitno
+design -save exposed
+# Reset from any state, checked immediately after one active edge.
+prep -top reed8
+sat -verify -seq 2 -set-at 1 reset 1 -prove-skip 1 -prove phase 0 -prove bitno 0 -prove a 0 -prove pc 0 -prove c 0 -prove z 1 -prove tx 0
+design -load exposed
+read_verilog -sv -formal formal/instruction.sv
+prep -flatten -top instruction
+chformal -lower
+# At step 1 the DUT is about to consume the first FETCH bit.
+# At step 37 it has completed even the longest instruction.
+sat -verify -seq 37 -set-assumes -prove-asserts -dump_vcd build/counterexample.vcd -show-ports -show-regs

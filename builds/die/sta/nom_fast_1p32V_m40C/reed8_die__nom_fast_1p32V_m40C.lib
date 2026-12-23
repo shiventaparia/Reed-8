@@ -1,0 +1,94 @@
+library (reed8_die) {
+  comment                        : "";
+  delay_model                    : table_lookup;
+  simulation                     : false;
+  capacitive_load_unit (1,pF);
+  leakage_power_unit             : 1pW;
+  current_unit                   : "1uA";
+  pulling_resistance_unit        : "1kohm";
+  time_unit                      : "1ns";
+  voltage_unit                   : "1v";
+  library_features(report_delay_calculation);
+
+  input_threshold_pct_rise : 50;
+  input_threshold_pct_fall : 50;
+  output_threshold_pct_rise : 50;
+  output_threshold_pct_fall : 50;
+  slew_lower_threshold_pct_rise : 20;
+  slew_lower_threshold_pct_fall : 20;
+  slew_upper_threshold_pct_rise : 80;
+  slew_upper_threshold_pct_fall : 80;
+  slew_derate_from_library : 1.0;
+
+
+  nom_process                    : 1.0;
+  nom_temperature                : -40.0;
+  nom_voltage                    : 1.32;
+
+  type ("phase") {
+    base_type : array;
+    data_type : bit;
+    bit_width : 3;
+    bit_from : 2;
+    bit_to : 0;
+  }
+
+  cell ("reed8_die") {
+    area : 1897048.125 
+    is_macro_cell : true;
+    pin("clk") {
+      direction : inout;
+      capacitance : 0.2399;
+    }
+    pin("diag_capture") {
+      direction : inout;
+      capacitance : 0.2399;
+    }
+    pin("diag_in") {
+      direction : inout;
+      capacitance : 0.2399;
+    }
+    pin("diag_out") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("diag_shift") {
+      direction : inout;
+      capacitance : 0.2399;
+    }
+    pin("halted") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("reset") {
+      direction : inout;
+      capacitance : 0.2399;
+    }
+    pin("rx") {
+      direction : inout;
+      capacitance : 0.2399;
+    }
+    pin("tx") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    bus("phase") {
+      bus_type : phase;
+      direction : inout;
+      capacitance : 0.0000;
+    pin("phase[2]") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("phase[1]") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    pin("phase[0]") {
+      direction : inout;
+      capacitance : 0.0000;
+    }
+    }
+  }
+
+}

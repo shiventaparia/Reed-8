@@ -1,0 +1,706 @@
+Warning 198: io-audit/directional.v line 127167, module bondpad_70x70_novias not found. Creating black box for IO_BOND_capture_pad.
+Warning 198: io-audit/directional.v line 127187, module sg13g2_Corner not found. Creating black box for IO_CORNER_NORTH_EAST_INST.
+Warning 198: io-audit/directional.v line 127191, module sg13g2_Filler10000 not found. Creating black box for IO_FILL_IO_EAST_0_0.
+Warning 198: io-audit/directional.v line 127193, module sg13g2_Filler2000 not found. Creating black box for IO_FILL_IO_EAST_0_150.
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                    1000.00        0.00    500.00
+worst slack max 245.065826
+worst slack min 0.337265
+Found 18 unannotated drivers.
+ clk
+ diag_capture
+ diag_in
+ diag_shift
+ reset
+ rx
+ clkload0/Y
+ clkload1/Y
+ clkload2/Y
+ clkload3/Y
+ clkload4/Y
+ clkload5/Y
+ halt_pad/pad
+ out_pad/pad
+ p0_pad/pad
+ p1_pad/pad
+ p2_pad/pad
+ tx_pad/pad
+Found 0 partially unannotated drivers.
+Startpoint: reset (input port clocked by clk)
+Endpoint: _473_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 450.0000  450.0000 ^ input external delay
+   0.0000  450.0000 ^ reset (in)
+   0.1172  450.1172 ^ reset_pad/p2c (sg13g2_IOPadIn)
+   0.2898  450.4070 ^ fanout18/X (sg13g2_buf_1)
+   0.1164  450.5234 v _402_/Y (sg13g2_nor4_1)
+   0.0002  450.5236 v _473_/D (sg13g2_dfrbpq_1)
+           450.5236   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.3586    0.3586   clock network delay (propagated)
+   0.2500    0.6086   clock uncertainty
+   0.0000    0.6086   clock reconvergence pessimism
+             0.6086 ^ _473_/CLK (sg13g2_dfrbpq_1)
+  -0.0365    0.5722   library hold time
+             0.5722   data required time
+-------------------------------------------------------------
+             0.5722   data required time
+          -450.5236   data arrival time
+-------------------------------------------------------------
+           449.9514   slack (MET)
+
+
+Startpoint: reset (input port clocked by clk)
+Endpoint: _449_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 550.0000  550.0000 v input external delay
+   0.0000  550.0000 v reset (in)
+   0.7439  550.7439 v reset_pad/p2c (sg13g2_IOPadIn)
+   0.2678  551.0118 v fanout18/X (sg13g2_buf_1)
+   0.1526  551.1644 ^ _344_/Y (sg13g2_inv_1)
+   0.1626  551.3270 ^ fanout16/X (sg13g2_buf_1)
+   0.2460  551.5729 ^ fanout14/X (sg13g2_buf_1)
+   0.1038  551.6767 v _422_/Y (sg13g2_o21ai_1)
+   0.0784  551.7551 ^ _423_/Y (sg13g2_a21oi_1)
+   0.3704  552.1255 ^ hold74/X (sg13g2_dlygate4sd3_1)
+   0.0001  552.1256 ^ _449_/D (sg13g2_dfrbpq_1)
+           552.1256   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.3584 1000.3585   clock network delay (propagated)
+  -0.2500 1000.1085   clock uncertainty
+   0.0000 1000.1085   clock reconvergence pessimism
+          1000.1085 ^ _449_/CLK (sg13g2_dfrbpq_1)
+  -0.1151  999.9933   library setup time
+           999.9933   data required time
+-------------------------------------------------------------
+           999.9933   data required time
+          -552.1256   data arrival time
+-------------------------------------------------------------
+           447.8677   slack (MET)
+
+
+Startpoint: rx (input port clocked by clk)
+Endpoint: _439_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 450.0000  450.0000 ^ input external delay
+   0.0000  450.0000 ^ rx (in)
+   0.1310  450.1310 ^ rx_pad/p2c (sg13g2_IOPadIn)
+   0.1448  450.2758 v _426_/Y (sg13g2_o21ai_1)
+   0.0434  450.3192 ^ _427_/Y (sg13g2_a21oi_1)
+   0.0002  450.3194 ^ _439_/D (sg13g2_dfrbpq_1)
+           450.3194   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.3625    0.3625   clock network delay (propagated)
+   0.2500    0.6125   clock uncertainty
+   0.0000    0.6125   clock reconvergence pessimism
+             0.6125 ^ _439_/CLK (sg13g2_dfrbpq_1)
+  -0.0624    0.5501   library hold time
+             0.5501   data required time
+-------------------------------------------------------------
+             0.5501   data required time
+          -450.3194   data arrival time
+-------------------------------------------------------------
+           449.7693   slack (MET)
+
+
+Startpoint: rx (input port clocked by clk)
+Endpoint: _468_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 550.0000  550.0000 v input external delay
+   0.0000  550.0000 v rx (in)
+   0.7620  550.7620 v rx_pad/p2c (sg13g2_IOPadIn)
+   0.2508  551.0128 v _268_/X (sg13g2_mux2_1)
+   0.1286  551.1414 ^ _280_/X (sg13g2_xor2_1)
+   0.1494  551.2908 v _281_/Y (sg13g2_nand3_1)
+   0.1273  551.4182 v _290_/X (sg13g2_and3_1)
+   0.1251  551.5433 ^ _291_/Y (sg13g2_o21ai_1)
+   0.1421  551.6854 v _292_/Y (sg13g2_nand3b_1)
+   0.0837  551.7691 ^ _296_/Y (sg13g2_a21oi_1)
+   0.3696  552.1387 ^ hold102/X (sg13g2_dlygate4sd3_1)
+   0.0002  552.1389 ^ _468_/D (sg13g2_dfrbpq_1)
+           552.1389   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.3586 1000.3586   clock network delay (propagated)
+  -0.2500 1000.1086   clock uncertainty
+   0.0000 1000.1086   clock reconvergence pessimism
+          1000.1086 ^ _468_/CLK (sg13g2_dfrbpq_1)
+  -0.1163  999.9923   library setup time
+           999.9923   data required time
+-------------------------------------------------------------
+           999.9923   data required time
+          -552.1389   data arrival time
+-------------------------------------------------------------
+           447.8535   slack (MET)
+
+
+Startpoint: diag_in (input port clocked by clk)
+Endpoint: _473_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 450.0000  450.0000 ^ input external delay
+   0.0000  450.0000 ^ diag_in (in)
+   0.1348  450.1348 ^ in_pad/p2c (sg13g2_IOPadIn)
+   0.1222  450.2570 v _401_/Y (sg13g2_nor2b_1)
+   0.0994  450.3564 ^ _402_/Y (sg13g2_nor4_1)
+   0.0002  450.3566 ^ _473_/D (sg13g2_dfrbpq_1)
+           450.3566   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.3586    0.3586   clock network delay (propagated)
+   0.2500    0.6086   clock uncertainty
+   0.0000    0.6086   clock reconvergence pessimism
+             0.6086 ^ _473_/CLK (sg13g2_dfrbpq_1)
+  -0.0836    0.5250   library hold time
+             0.5250   data required time
+-------------------------------------------------------------
+             0.5250   data required time
+          -450.3566   data arrival time
+-------------------------------------------------------------
+           449.8316   slack (MET)
+
+
+Startpoint: diag_in (input port clocked by clk)
+Endpoint: _473_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 550.0000  550.0000 v input external delay
+   0.0000  550.0000 v diag_in (in)
+   0.7664  550.7664 v in_pad/p2c (sg13g2_IOPadIn)
+   0.1564  550.9227 ^ _401_/Y (sg13g2_nor2b_1)
+   0.0563  550.9791 v _402_/Y (sg13g2_nor4_1)
+   0.0002  550.9792 v _473_/D (sg13g2_dfrbpq_1)
+           550.9792   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.3586 1000.3587   clock network delay (propagated)
+  -0.2500 1000.1087   clock uncertainty
+   0.0000 1000.1087   clock reconvergence pessimism
+          1000.1087 ^ _473_/CLK (sg13g2_dfrbpq_1)
+  -0.1314  999.9773   library setup time
+           999.9773   data required time
+-------------------------------------------------------------
+           999.9773   data required time
+          -550.9792   data arrival time
+-------------------------------------------------------------
+           448.9980   slack (MET)
+
+
+Startpoint: diag_shift (input port clocked by clk)
+Endpoint: _469_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 450.0000  450.0000 ^ input external delay
+   0.0000  450.0000 ^ diag_shift (in)
+   0.1202  450.1202 ^ shift_pad/p2c (sg13g2_IOPadIn)
+   0.1505  450.2707 v _369_/Y (sg13g2_nor2_1)
+   0.0705  450.3411 ^ _297_/Y (sg13g2_nand2_1)
+   0.0601  450.4012 v _299_/Y (sg13g2_a21oi_1)
+   0.0002  450.4014 v _469_/D (sg13g2_dfrbpq_1)
+           450.4014   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.3581    0.3581   clock network delay (propagated)
+   0.2500    0.6081   clock uncertainty
+   0.0000    0.6081   clock reconvergence pessimism
+             0.6081 ^ _469_/CLK (sg13g2_dfrbpq_1)
+  -0.0409    0.5672   library hold time
+             0.5672   data required time
+-------------------------------------------------------------
+             0.5672   data required time
+          -450.4014   data arrival time
+-------------------------------------------------------------
+           449.8342   slack (MET)
+
+
+Startpoint: diag_shift (input port clocked by clk)
+Endpoint: _472_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 550.0000  550.0000 v input external delay
+   0.0000  550.0000 v diag_shift (in)
+   0.7473  550.7473 v shift_pad/p2c (sg13g2_IOPadIn)
+   0.2426  550.9899 ^ _369_/Y (sg13g2_nor2_1)
+   0.1156  551.1055 v _371_/Y (sg13g2_a22oi_1)
+   0.3998  551.5052 v hold99/X (sg13g2_dlygate4sd3_1)
+   0.0683  551.5735 ^ _372_/Y (sg13g2_a21oi_1)
+   0.0001  551.5736 ^ _472_/D (sg13g2_dfrbpq_1)
+           551.5736   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.3587 1000.3587   clock network delay (propagated)
+  -0.2500 1000.1087   clock uncertainty
+   0.0000 1000.1087   clock reconvergence pessimism
+          1000.1087 ^ _472_/CLK (sg13g2_dfrbpq_1)
+  -0.1267  999.9821   library setup time
+           999.9821   data required time
+-------------------------------------------------------------
+           999.9821   data required time
+          -551.5736   data arrival time
+-------------------------------------------------------------
+           448.4085   slack (MET)
+
+
+Startpoint: diag_capture (input port clocked by clk)
+Endpoint: _472_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 450.0000  450.0000 ^ input external delay
+   0.0000  450.0000 ^ diag_capture (in)
+   0.1380  450.1380 ^ capture_pad/p2c (sg13g2_IOPadIn)
+   0.1255  450.2635 v _368_/Y (sg13g2_nand2_1)
+   0.0676  450.3311 ^ _372_/Y (sg13g2_a21oi_1)
+   0.0001  450.3312 ^ _472_/D (sg13g2_dfrbpq_1)
+           450.3312   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.3587    0.3587   clock network delay (propagated)
+   0.2500    0.6087   clock uncertainty
+   0.0000    0.6087   clock reconvergence pessimism
+             0.6087 ^ _472_/CLK (sg13g2_dfrbpq_1)
+  -0.0638    0.5449   library hold time
+             0.5449   data required time
+-------------------------------------------------------------
+             0.5449   data required time
+          -450.3312   data arrival time
+-------------------------------------------------------------
+           449.7863   slack (MET)
+
+
+Startpoint: diag_capture (input port clocked by clk)
+Endpoint: _472_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+ 550.0000  550.0000 v input external delay
+   0.0000  550.0000 v diag_capture (in)
+   0.7690  550.7690 v capture_pad/p2c (sg13g2_IOPadIn)
+   0.3068  551.0758 ^ _370_/Y (sg13g2_nor2b_1)
+   0.1010  551.1768 v _371_/Y (sg13g2_a22oi_1)
+   0.3998  551.5765 v hold99/X (sg13g2_dlygate4sd3_1)
+   0.0683  551.6448 ^ _372_/Y (sg13g2_a21oi_1)
+   0.0001  551.6449 ^ _472_/D (sg13g2_dfrbpq_1)
+           551.6449   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.3587 1000.3587   clock network delay (propagated)
+  -0.2500 1000.1087   clock uncertainty
+   0.0000 1000.1087   clock reconvergence pessimism
+          1000.1087 ^ _472_/CLK (sg13g2_dfrbpq_1)
+  -0.1267  999.9821   library setup time
+           999.9821   data required time
+-------------------------------------------------------------
+           999.9821   data required time
+          -551.6449   data arrival time
+-------------------------------------------------------------
+           448.3372   slack (MET)
+
+
+Startpoint: _440_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: tx (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3576    0.3576   clock network delay (propagated)
+   0.0000    0.3576 ^ _440_/CLK (sg13g2_dfrbpq_1)
+   0.1873    0.5449 v _440_/Q (sg13g2_dfrbpq_1)
+   0.0864    0.6312 ^ _365_/Y (sg13g2_a22oi_1)
+   0.6195    1.2508 v _367_/Y (sg13g2_nand2_1)
+   1.5774    2.8281 v tx_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.8281 v tx (out)
+             2.8281   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.2500    0.2500   clock uncertainty
+   0.0000    0.2500   clock reconvergence pessimism
+-650.0000 -649.7500   output external delay
+          -649.7500   data required time
+-------------------------------------------------------------
+          -649.7500   data required time
+            -2.8281   data arrival time
+-------------------------------------------------------------
+           652.5782   slack (MET)
+
+
+Startpoint: _458_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: tx (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3609    0.3609   clock network delay (propagated)
+   0.0000    0.3609 ^ _458_/CLK (sg13g2_dfrbpq_1)
+   0.6143    0.9751 ^ _458_/Q (sg13g2_dfrbpq_1)
+   0.2997    1.2749 ^ fanout6/X (sg13g2_buf_1)
+   0.2422    1.5170 ^ fanout5/X (sg13g2_buf_1)
+   0.1724    1.6894 v _366_/Y (sg13g2_inv_1)
+   0.2911    1.9805 ^ _361_/Y (sg13g2_nor3_1)
+   0.1463    2.1268 v _365_/Y (sg13g2_a22oi_1)
+   0.4553    2.5821 ^ _367_/Y (sg13g2_nand2_1)
+   2.1021    4.6842 ^ tx_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    4.6842 ^ tx (out)
+             4.6842   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.0000 1000.0000   clock network delay (propagated)
+  -0.2500  999.7500   clock uncertainty
+   0.0000  999.7500   clock reconvergence pessimism
+-750.0000  249.7500   output external delay
+           249.7500   data required time
+-------------------------------------------------------------
+           249.7500   data required time
+            -4.6842   data arrival time
+-------------------------------------------------------------
+           245.0658   slack (MET)
+
+
+Startpoint: _458_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: halted (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3609    0.3609   clock network delay (propagated)
+   0.0000    0.3609 ^ _458_/CLK (sg13g2_dfrbpq_1)
+   0.5018    0.8626 v _458_/Q (sg13g2_dfrbpq_1)
+   0.2564    1.1191 v fanout6/X (sg13g2_buf_1)
+   0.0982    1.2172 ^ _380_/Y (sg13g2_nand3_1)
+   0.3091    1.5263 v _381_/Y (sg13g2_inv_1)
+   1.5164    3.0427 v halt_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    3.0427 v halted (out)
+             3.0427   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.2500    0.2500   clock uncertainty
+   0.0000    0.2500   clock reconvergence pessimism
+-650.0000 -649.7500   output external delay
+          -649.7500   data required time
+-------------------------------------------------------------
+          -649.7500   data required time
+            -3.0427   data arrival time
+-------------------------------------------------------------
+           652.7927   slack (MET)
+
+
+Startpoint: _457_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: halted (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3612    0.3612   clock network delay (propagated)
+   0.0000    0.3612 ^ _457_/CLK (sg13g2_dfrbpq_1)
+   0.4937    0.8549 ^ _457_/Q (sg13g2_dfrbpq_1)
+   0.3096    1.1645 ^ fanout8/X (sg13g2_buf_1)
+   0.2667    1.4313 ^ fanout7/X (sg13g2_buf_1)
+   0.1586    1.5899 v _380_/Y (sg13g2_nand3_1)
+   0.4192    2.0090 ^ _381_/Y (sg13g2_inv_1)
+   2.0067    4.0158 ^ halt_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    4.0158 ^ halted (out)
+             4.0158   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.0000 1000.0000   clock network delay (propagated)
+  -0.2500  999.7500   clock uncertainty
+   0.0000  999.7500   clock reconvergence pessimism
+-750.0000  249.7500   output external delay
+           249.7500   data required time
+-------------------------------------------------------------
+           249.7500   data required time
+            -4.0158   data arrival time
+-------------------------------------------------------------
+           245.7343   slack (MET)
+
+
+Startpoint: _469_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: diag_out (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3581    0.3581   clock network delay (propagated)
+   0.0000    0.3581 ^ _469_/CLK (sg13g2_dfrbpq_1)
+   0.4356    0.7937 v _469_/Q (sg13g2_dfrbpq_1)
+   1.5287    2.3224 v out_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.3224 v diag_out (out)
+             2.3224   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.2500    0.2500   clock uncertainty
+   0.0000    0.2500   clock reconvergence pessimism
+-650.0000 -649.7500   output external delay
+          -649.7500   data required time
+-------------------------------------------------------------
+          -649.7500   data required time
+            -2.3224   data arrival time
+-------------------------------------------------------------
+           652.0724   slack (MET)
+
+
+Startpoint: _469_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: diag_out (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3581    0.3581   clock network delay (propagated)
+   0.0000    0.3581 ^ _469_/CLK (sg13g2_dfrbpq_1)
+   0.5267    0.8849 ^ _469_/Q (sg13g2_dfrbpq_1)
+   2.0468    2.9316 ^ out_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.9316 ^ diag_out (out)
+             2.9316   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.0000 1000.0000   clock network delay (propagated)
+  -0.2500  999.7500   clock uncertainty
+   0.0000  999.7500   clock reconvergence pessimism
+-750.0000  249.7500   output external delay
+           249.7500   data required time
+-------------------------------------------------------------
+           249.7500   data required time
+            -2.9316   data arrival time
+-------------------------------------------------------------
+           246.8184   slack (MET)
+
+
+Startpoint: _456_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: phase[0] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3613    0.3613   clock network delay (propagated)
+   0.0000    0.3613 ^ _456_/CLK (sg13g2_dfrbpq_1)
+   0.3695    0.7308 v _456_/Q (sg13g2_dfrbpq_1)
+   1.4942    2.2251 v p0_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.2251 v phase[0] (out)
+             2.2251   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.2500    0.2500   clock uncertainty
+   0.0000    0.2500   clock reconvergence pessimism
+-650.0000 -649.7500   output external delay
+          -649.7500   data required time
+-------------------------------------------------------------
+          -649.7500   data required time
+            -2.2251   data arrival time
+-------------------------------------------------------------
+           651.9751   slack (MET)
+
+
+Startpoint: _456_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: phase[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3613    0.3613   clock network delay (propagated)
+   0.0000    0.3613 ^ _456_/CLK (sg13g2_dfrbpq_1)
+   0.4400    0.8013 ^ _456_/Q (sg13g2_dfrbpq_1)
+   1.9278    2.7292 ^ p0_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.7292 ^ phase[0] (out)
+             2.7292   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.0000 1000.0000   clock network delay (propagated)
+  -0.2500  999.7500   clock uncertainty
+   0.0000  999.7500   clock reconvergence pessimism
+-750.0000  249.7500   output external delay
+           249.7500   data required time
+-------------------------------------------------------------
+           249.7500   data required time
+            -2.7292   data arrival time
+-------------------------------------------------------------
+           247.0209   slack (MET)
+
+
+Startpoint: _457_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: phase[1] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3612    0.3612   clock network delay (propagated)
+   0.0000    0.3612 ^ _457_/CLK (sg13g2_dfrbpq_1)
+   0.4110    0.7722 v _457_/Q (sg13g2_dfrbpq_1)
+   1.5133    2.2855 v p1_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.2855 v phase[1] (out)
+             2.2855   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.2500    0.2500   clock uncertainty
+   0.0000    0.2500   clock reconvergence pessimism
+-650.0000 -649.7500   output external delay
+          -649.7500   data required time
+-------------------------------------------------------------
+          -649.7500   data required time
+            -2.2855   data arrival time
+-------------------------------------------------------------
+           652.0355   slack (MET)
+
+
+Startpoint: _457_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: phase[1] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3612    0.3612   clock network delay (propagated)
+   0.0000    0.3612 ^ _457_/CLK (sg13g2_dfrbpq_1)
+   0.4937    0.8549 ^ _457_/Q (sg13g2_dfrbpq_1)
+   1.9972    2.8522 ^ p1_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.8522 ^ phase[1] (out)
+             2.8522   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.0000 1000.0000   clock network delay (propagated)
+  -0.2500  999.7500   clock uncertainty
+   0.0000  999.7500   clock reconvergence pessimism
+-750.0000  249.7500   output external delay
+           249.7500   data required time
+-------------------------------------------------------------
+           249.7500   data required time
+            -2.8522   data arrival time
+-------------------------------------------------------------
+           246.8979   slack (MET)
+
+
+Startpoint: _458_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: phase[2] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3609    0.3609   clock network delay (propagated)
+   0.0000    0.3609 ^ _458_/CLK (sg13g2_dfrbpq_1)
+   0.5018    0.8626 v _458_/Q (sg13g2_dfrbpq_1)
+   1.5675    2.4302 v p2_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    2.4302 v phase[2] (out)
+             2.4302   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   0.2500    0.2500   clock uncertainty
+   0.0000    0.2500   clock reconvergence pessimism
+-650.0000 -649.7500   output external delay
+          -649.7500   data required time
+-------------------------------------------------------------
+          -649.7500   data required time
+            -2.4302   data arrival time
+-------------------------------------------------------------
+           652.1802   slack (MET)
+
+
+Startpoint: _458_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: phase[2] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.3609    0.3609   clock network delay (propagated)
+   0.0000    0.3609 ^ _458_/CLK (sg13g2_dfrbpq_1)
+   0.6143    0.9751 ^ _458_/Q (sg13g2_dfrbpq_1)
+   2.1785    3.1536 ^ p2_pad/pad (sg13g2_IOPadOut16mA)
+   0.0000    3.1536 ^ phase[2] (out)
+             3.1536   data arrival time
+
+1000.0000 1000.0000   clock clk (rise edge)
+   0.0000 1000.0000   clock network delay (propagated)
+  -0.2500  999.7500   clock uncertainty
+   0.0000  999.7500   clock reconvergence pessimism
+-750.0000  249.7500   output external delay
+           249.7500   data required time
+-------------------------------------------------------------
+           249.7500   data required time
+            -3.1536   data arrival time
+-------------------------------------------------------------
+           246.5964   slack (MET)
+
+

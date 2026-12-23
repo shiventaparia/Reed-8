@@ -1,0 +1,198 @@
+VERSION 5.7 ;
+  NOWIREEXTENSIONATPIN ON ;
+  DIVIDERCHAR "/" ;
+  BUSBITCHARS "[]" ;
+MACRO reed8_chip
+  CLASS BLOCK ;
+  FOREIGN reed8_chip ;
+  ORIGIN 0.000 0.000 ;
+  SIZE 150.000 BY 150.000 ;
+  PIN VGND
+    DIRECTION INOUT ;
+    USE GROUND ;
+    PORT
+      LAYER TopMetal1 ;
+        RECT 24.460 14.490 26.660 132.520 ;
+    END
+    PORT
+      LAYER TopMetal1 ;
+        RECT 100.060 14.490 102.260 132.520 ;
+    END
+    PORT
+      LAYER TopMetal2 ;
+        RECT 5.760 33.820 144.000 36.020 ;
+    END
+    PORT
+      LAYER TopMetal2 ;
+        RECT 5.760 109.420 144.000 111.620 ;
+    END
+  END VGND
+  PIN VPWR
+    DIRECTION INOUT ;
+    USE POWER ;
+    PORT
+      LAYER TopMetal1 ;
+        RECT 18.260 14.900 20.460 132.930 ;
+    END
+    PORT
+      LAYER TopMetal1 ;
+        RECT 93.860 14.900 96.060 132.930 ;
+    END
+    PORT
+      LAYER TopMetal2 ;
+        RECT 5.760 27.620 144.000 29.820 ;
+    END
+    PORT
+      LAYER TopMetal2 ;
+        RECT 5.760 103.220 144.000 105.420 ;
+    END
+  END VPWR
+  PIN clk
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 1.450800 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 38.020 150.000 38.420 ;
+    END
+  END clk
+  PIN diag_capture
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 87.580 150.000 87.980 ;
+    END
+  END diag_capture
+  PIN diag_in
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 95.140 150.000 95.540 ;
+    END
+  END diag_in
+  PIN diag_out
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 90.100 150.000 90.500 ;
+    END
+  END diag_out
+  PIN diag_shift
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 90.940 150.000 91.340 ;
+    END
+  END diag_shift
+  PIN halted
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 64.900 150.000 65.300 ;
+    END
+  END halted
+  PIN phase[0]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 69.940 150.000 70.340 ;
+    END
+  END phase[0]
+  PIN phase[1]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 71.620 150.000 72.020 ;
+    END
+  END phase[1]
+  PIN phase[2]
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 69.100 150.000 69.500 ;
+    END
+  END phase[2]
+  PIN reset
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 59.020 150.000 59.420 ;
+    END
+  END reset
+  PIN rx
+    DIRECTION INPUT ;
+    USE SIGNAL ;
+    ANTENNAGATEAREA 0.180700 ;
+    PORT
+      LAYER Metal2 ;
+        RECT 79.000 149.600 79.400 150.000 ;
+    END
+  END rx
+  PIN tx
+    DIRECTION OUTPUT ;
+    USE SIGNAL ;
+    ANTENNADIFFAREA 0.708600 ;
+    PORT
+      LAYER Metal3 ;
+        RECT 149.600 76.660 150.000 77.060 ;
+    END
+  END tx
+  OBS
+      LAYER GatPoly ;
+        RECT 5.760 14.970 144.000 132.450 ;
+      LAYER Metal1 ;
+        RECT 5.760 14.900 144.000 132.520 ;
+      LAYER Metal2 ;
+        RECT 18.135 149.390 78.790 149.600 ;
+        RECT 79.610 149.390 144.105 149.600 ;
+        RECT 18.135 14.975 144.105 149.390 ;
+      LAYER Metal3 ;
+        RECT 18.095 95.750 149.600 132.400 ;
+        RECT 18.095 94.930 149.390 95.750 ;
+        RECT 18.095 91.550 149.600 94.930 ;
+        RECT 18.095 90.730 149.390 91.550 ;
+        RECT 18.095 90.710 149.600 90.730 ;
+        RECT 18.095 89.890 149.390 90.710 ;
+        RECT 18.095 88.190 149.600 89.890 ;
+        RECT 18.095 87.370 149.390 88.190 ;
+        RECT 18.095 77.270 149.600 87.370 ;
+        RECT 18.095 76.450 149.390 77.270 ;
+        RECT 18.095 72.230 149.600 76.450 ;
+        RECT 18.095 71.410 149.390 72.230 ;
+        RECT 18.095 70.550 149.600 71.410 ;
+        RECT 18.095 69.730 149.390 70.550 ;
+        RECT 18.095 69.710 149.600 69.730 ;
+        RECT 18.095 68.890 149.390 69.710 ;
+        RECT 18.095 65.510 149.600 68.890 ;
+        RECT 18.095 64.690 149.390 65.510 ;
+        RECT 18.095 59.630 149.600 64.690 ;
+        RECT 18.095 58.810 149.390 59.630 ;
+        RECT 18.095 38.630 149.600 58.810 ;
+        RECT 18.095 37.810 149.390 38.630 ;
+        RECT 18.095 15.020 149.600 37.810 ;
+      LAYER Metal4 ;
+        RECT 18.440 14.975 124.900 132.445 ;
+      LAYER Metal5 ;
+        RECT 18.395 14.810 102.125 132.610 ;
+  END
+END reed8_chip
+END LIBRARY
+

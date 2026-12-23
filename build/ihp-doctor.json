@@ -1,0 +1,87 @@
+{
+  "toolchain": {
+    "path": "/tmp/reed8-043c29a/open/librelane-ihp.toml",
+    "executable": "/tmp/reed8-043c29a/open/venv/bin/librelane",
+    "version": "3.0.19",
+    "pdk_root": "/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0",
+    "pdk_commit": "c4b8b4e5e7a05f375cca3815d51b3a37721fbf5c",
+    "search_path": [
+      "/tmp/reed8-043c29a/open/venv/bin",
+      "/tmp/reed8-043c29a/open/tools/bin",
+      "/usr/bin",
+      "/bin"
+    ],
+    "library_path": [
+      "/tmp/reed8-043c29a/open/runtime-libs/lib"
+    ],
+    "python_path": [
+      "/tmp/reed8-043c29a/open/venv/lib/python3.14/site-packages"
+    ],
+    "simulators": {
+      "iverilog": "/tmp/reed8-043c29a/open/tools/bin/iverilog",
+      "vvp": "/tmp/reed8-043c29a/open/tools/bin/vvp"
+    }
+  },
+  "tools": {
+    "yosys": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/yosys",
+      "resolved": "/nix/store/1w7g8lkswsi3x70ns57fx84ji08q60jx-yosys-0.72/bin/yosys",
+      "sha256": "ea1b87e650c18fb7c9e72d2b9513f90bdfc072e6486a9d1f83f4763224ff727f",
+      "version": "Yosys 0.72+post (git sha1 v0.72, Release, GNU /nix/store/2kc8y3acq22x2s36q52haxkagvvkj8ag-gcc-wrapper-16.2.0/bin/g++ 16.2.0)"
+    },
+    "openroad": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/openroad",
+      "resolved": "/nix/store/cxl6jh250jzyhjzg74k60r2hhm9szmlm-openroad-26Q4/bin/openroad",
+      "sha256": "1052ed853fae4b51cc708aaeee14e37a33f1760b42926df1ad3519322d542a08",
+      "version": "26Q4"
+    },
+    "magic": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/magic",
+      "resolved": "/nix/store/cs6smkyz4q4bq8hapl0q9vkwkglc3xd3-magic-vlsi-8.3.711/bin/magic",
+      "sha256": "725a2838dfa9bf2a76a4a7241a777801da2b45ccd98a68831ec1f9f982825ebb",
+      "version": "8.3.711"
+    },
+    "netgen": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/netgen",
+      "resolved": "/nix/store/181mshjq71p9mxz5mm6v5wvf6y397410-netgen-1.5.336/bin/netgen",
+      "sha256": "bb45bcb29f43d3517b1aefd76d87657d68e06de50bb1fe9224ff738f03f3015c",
+      "version": "Netgen 1.5.336 compiled on Fri Dec 11 16:59:33 UTC 2026"
+    },
+    "klayout": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/klayout",
+      "resolved": "/nix/store/yhmk1d28dijh1y451a40sr9v0jf9aasz-klayout-0.30.14/bin/klayout",
+      "sha256": "27a891131c494968f7cc0e198cd98d89c74bfe4089963cc097b5b053c1b4bd6d",
+      "version": "KLayout 0.30.14"
+    },
+    "verilator": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/verilator",
+      "resolved": "/nix/store/ihw5389j8j5vnrsw2hib3krfd67m1fl6-verilator-5.054/bin/verilator",
+      "sha256": "902cb2e408bf09fb7900e68ead55e5991429646f075c243106318c1410bd8778",
+      "version": "Verilator 5.054 2026-11-01 rev v5.054"
+    },
+    "ruby": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/ruby",
+      "resolved": "/nix/store/wdfizdyz3aj4j11gp88sxgafw5jkdpgy-ruby-3.4.13/bin/ruby",
+      "sha256": "4df75c2528c076fe8cba3ab228f68333443103e0161f85cf3a664976fc85ce5b",
+      "version": "ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]"
+    },
+    "sta": {
+      "path": "/tmp/reed8-043c29a/open/tools/bin/sta",
+      "resolved": "/nix/store/cxl6jh250jzyhjzg74k60r2hhm9szmlm-openroad-26Q4/bin/sta",
+      "sha256": "163bf3f525e504ab8d63811bc60b713fa30f0babb85574d1ecd956d87fd7144e",
+      "version": "3.1.0"
+    }
+  },
+  "pdk": {
+    "root": "/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0",
+    "name": "ihp-sg13g2",
+    "head": "c4b8b4e5e7a05f375cca3815d51b3a37721fbf5c",
+    "clean": true,
+    "librelane_config_sha256": "67e9b04ace5f9ff5684fb53a13739d3752f7815341b4f74a2ad826dc2c965267"
+  },
+  "librelane": {
+    "version_output": "LibreLane v3.0.19",
+    "sha256": "b0830fb0d9a08f01f2f7d01c9f5181e14727994f9b65eb44e5faf5dd77d4da43"
+  },
+  "errors": []
+}

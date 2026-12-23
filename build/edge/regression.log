@@ -1,0 +1,101 @@
+......................
+----------------------------------------------------------------------
+Ran 22 tests in 0.198s
+
+OK
+I2C: 32768 images, 186..208 words
+edgeweave.v 4493a361d2b55aed0f58c1ad19cc7b7bcb78726bf745c9cfd0a1bdd12ccfd32a
+tt_um_edgeweave.v ef468cb1205ed0505c859e16628a18afea51b56f149e58c2f7467ec37151e8b5
+i2c_a4.ew: 64 words
+i2c_reg_read.ew: 202 words
+onewire_read.ew: 81 words
+ps2_rx.ew: 27 words
+spi_d6.ew: 55 words
+uart_a6.ew: 23 words
+uart_rx.ew: 12 words
+Running tb_selftest (timeout 120s)
+PASS board fault=0 LEDs=0111
+PASS board fault=1 LEDs=1011
+PASS board fault=0 LEDs=0111
+./EdgeWeave/sim/tb_selftest.v:22: $finish called at 195240000 (1ps)
+Running tb_store_pins (timeout 120s)
+PASS pin store: 512 sequential fetches, overflow, jump 255, reset, reload
+./EdgeWeave/sim/tb_store_pins.v:83: $finish called at 1859340000 (1ps)
+Running tb (timeout 120s)
+VCD info: dumpfile edgeweave.vcd opened for output.
+PASS atomic commit / reject partial image
+PASS same RTL reload produces distinct lanes and exact pulse widths
+PASS synchronized wait, sample, and timeout
+PASS WAIT deadline, one-cycle miss, zero budget and illegal opcode
+PASS illegal open-drain drive is rejected
+PASS running image insulation, host abort, reset invalidation
+PASS watchdog releases driven pin during long delay
+PASS last valid memory word and overflow rejection
+PASS assembled UART 8N1 frame, independently sampled at bit midpoints
+./EdgeWeave/sim/tb.v:111: $finish called at 86940000 (1ps)
+Running tb_capacity (timeout 120s)
+PASS 256-word image, 8-bit branch to word 255, overflow rejection and no PC wrap
+PASS out-of-image jump fails closed
+PASS in-image unconditional jump reaches target
+./EdgeWeave/sim/tb_capacity.v:38: $finish called at 73310000 (1ps)
+Running tb_buses (timeout 120s)
+PASS SPI mode 0: D6 sent, 256 target replies, 12 clocks per half-period
+PASS SPI mode 1: D6 sent, 256 target replies, 12 clocks per half-period
+PASS SPI mode 2: D6 sent, 256 target replies, 12 clocks per half-period
+PASS SPI mode 3: D6 sent, 256 target replies, 12 clocks per half-period
+PASS I2C address-write probe: START, A4, slave ACK, clock stretching, STOP
+PASS I2C missing target is sampled as NACK
+PASS I2C stuck SCL timeout releases outputs
+./EdgeWeave/sim/tb_buses.v:133: $finish called at 19945968000 (1ps)
+Running tb_i2c_transfer (timeout 120s)
+PASS I2C A4/19 repeated START A5/B3, final master NACK/STOP, data-phase clock stretch
+PASS same loaded image samples different read byte 4C
+PASS I2C software abort/STOP on NACK stage 0
+PASS I2C software abort/STOP on NACK stage 1
+PASS I2C software abort/STOP on NACK stage 2
+PASS I2C busy bus times out before START and releases both pins
+PASS I2C stuck clock mid-read times out and releases both pins
+./EdgeWeave/sim/tb_i2c_transfer.v:153: $finish called at 2345197000 (1ps)
+Running tb_reload (timeout 120s)
+PASS UART RX 256 bytes x 3 bit periods, bad stop and false start rejected
+PASS same instance: UART TX A6 -> UART RX -> PS/2 RX, no reset
+PASS PS/2 all 256 bytes, four phases, variable clock
+PASS PS/2 all 11 single-bit corruptions of 1C rejected
+PASS PS/2 prefixes 0..10 and stuck-low clock time out, clean retry succeeds
+./EdgeWeave/sim/tb_reload.v:142: $finish called at 37985010000 (1ps)
+Running tb_onewire (timeout 120s)
+PASS same wrapper: UART TX A6 -> 1-Wire, without reset
+PASS 1-Wire decoded CC BE and received 256 distinct byte values
+PASS no presence, bus low at start, stuck presence, then recovery
+./EdgeWeave/sim/tb_onewire.v:180: $finish called at 87717093000 (1ps)
+Running tb_onewire (timeout 120s)
+PASS negative control rejected: missed synchronizer settling
+Running tb_onewire (timeout 120s)
+PASS negative control rejected: early sample with unchanged slot length
+Concurrent UART and SPI: 222 words, 34 free
+Running tb_parallel (timeout 120s)
+PASS simultaneous UART TX and SPI mode 0, 256 replies, 32 prefix faults and clean restart
+./EdgeWeave/sim/tb_parallel.v:105: $finish called at 3449032000 (1ps)
+Running tb_parallel (timeout 120s)
+PASS detected one-tick late UART start and SPI select at tick 104
+I2C baseline (242 words)
+Running tb_i2c_transfer (timeout 120s)
+I2C loop via Tiny Tapeout wrapper
+Running tb_i2c_transfer (timeout 120s)
+PASS I2C A4/19 repeated START A5/B3, final master NACK/STOP, data-phase clock stretch
+PASS same loaded image samples different read byte 4C
+PASS I2C software abort/STOP on NACK stage 0
+PASS I2C software abort/STOP on NACK stage 1
+PASS I2C software abort/STOP on NACK stage 2
+PASS I2C busy bus times out before START and releases both pins
+PASS I2C stuck clock mid-read times out and releases both pins
+./EdgeWeave/sim/tb_i2c_transfer.v:153: $finish called at 2345203000 (1ps)
+PASS I2C 22218 matching cycles, including final releases
+Running tb_i2c_transfer (timeout 120s)
+PASS mutation detected at run-relative cycle 3719 despite matching byte 4C
+SCL original  00000111111
+SCL shifted   00000011111
+                   ^
+Running tb_wrapper (timeout 120s)
+PASS: wrapper wiring, 800-clock pulse, UART A6 at 1085 clocks per bit, same instance
+./EdgeWeave/fpga/tb_wrapper.v:53: $finish called at 114736000 (1ps)

@@ -1,0 +1,32 @@
+* NGSPICE file created from sg13g2_IOPadIn.ext - technology: ihp-sg13g2
+
+.subckt sg13g2_DCNDiode guard anode cathode cathode_uq0
+X0 anode cathode_uq0 dantenna l=1.26u w=27.78u
+X1 anode cathode dantenna l=1.26u w=27.78u
+.ends
+
+.subckt sg13g2_DCPDiode guard cathode anode anode_uq0
+X0 anode cathode dpantenna l=1.26u w=27.78u
+X1 anode_uq0 cathode dpantenna l=1.26u w=27.78u
+.ends
+
+.subckt sg13g2_SecondaryProtection iovdd iovss core pad
+X0 core pad iovss rppd l=2u w=1u
+X1 iovss core dantenna l=3.1u w=0.64u
+X2 core iovdd dpantenna l=0.64u w=4.98u
+.ends
+
+.subckt sg13g2_LevelDown pad vdd core iovdd vss
+Xsg13g2_SecondaryProtection_0 iovdd vss sg13g2_SecondaryProtection_0/core pad sg13g2_SecondaryProtection
+X0 vdd a_89_1790# core vdd sg13_lv_pmos ad=1.615p pd=10.18u as=1.615p ps=10.18u w=4.75u l=0.13u
+X1 a_89_1790# sg13g2_SecondaryProtection_0/core vss vss sg13_hv_nmos ad=0.901p pd=5.98u as=0.901p ps=5.98u w=2.65u l=0.45u
+X2 vss a_89_1790# core vss sg13_lv_nmos ad=0.935p pd=6.18u as=0.935p ps=6.18u w=2.75u l=0.13u
+X3 a_89_1790# sg13g2_SecondaryProtection_0/core vdd vdd sg13_hv_pmos ad=1.581p pd=9.98u as=1.581p ps=9.98u w=4.65u l=0.45u
+.ends
+
+.subckt sg13g2_IOPadIn p2c pad iovdd vss vdd
+Xsg13g2_DCNDiode_0 sg13g2_DCNDiode_0/guard vss pad pad sg13g2_DCNDiode
+Xsg13g2_DCPDiode_0 vss iovdd pad pad sg13g2_DCPDiode
+Xsg13g2_LevelDown_0 pad vdd p2c iovdd vss sg13g2_LevelDown
+.ends
+

@@ -1,0 +1,566 @@
+
+Magic 8.3 revision 711 - Compiled on Tue Jan  1 00:00:00 UTC 1980.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=10240]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology ihp-sg13g2 ...
+2 Magic internal units = 1 Lambda
+Input style sg13g2(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    pblock sealcont difffill nemitter hvnemitter hvisodiffres sealvia1 sealvia2 sealvia3 sealvia4 sealvia5 sealvia6 pillar solder seal glass thruvia inductor 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading ihp-sg13g2 Device Generator Menu ...
+Loading "/tmp/reed8-043c29a/open/venv/lib/python3.14/site-packages/librelane/scripts/magic/wrapper.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "sg13g2_LevelUpInv".
+Reading "sg13g2_SecondaryProtection".
+Reading "sg13g2_Clamp_P8N8D".
+CIF file read warning: CIF style sg13g2(): units rescaled by factor of 5 / 1
+Reading "sg13g2_Clamp_N8N8D".
+Reading "sg13g2_GateLevelUpInv".
+Reading "sg13g2_LevelDown".
+Reading "sg13g2_DCPDiode".
+Reading "sg13g2_DCNDiode".
+Reading "sg13g2_RCClampInverter".
+Reading "sg13g2_RCClampResistor".
+Reading "sg13g2_Clamp_N43N43D4R".
+Reading "bondpad$2".
+Reading "TM2_FILL_CELL".
+Reading "TM1_FILL_CELL".
+Reading "Met5_S_FILL_CELL".
+Reading "Met5_M_FILL_CELL".
+Reading "Met4_S_FILL_CELL".
+Reading "Met4_M_FILL_CELL".
+Reading "Met3_S_FILL_CELL".
+Reading "Met3_M_FILL_CELL".
+Reading "Met2_S_FILL_CELL".
+Reading "Met2_M_FILL_CELL".
+Reading "Met1_S_FILL_CELL".
+Reading "Met1_M_FILL_CELL".
+Reading "GatP_FILL_CELL".
+Reading "Act_FILL_CELL".
+Reading "VIA_Via4_YX".
+Reading "VIA_Via3_XY".
+Reading "VIA_Via1_XY".
+Reading "VIA_Via2_YX".
+Reading "VIA_Via1_YY".
+Reading "VIA_via1_2_2200_440_1_5_410_410".
+Reading "VIA_via2_3_2200_440_1_5_410_410".
+Reading "VIA_via3_4_2200_440_1_5_410_410".
+Reading "VIA_via4_5_2200_440_1_5_410_410".
+Reading "VIA_via5_6_2200_440_1_2_840_840".
+Reading "VIA_via6_7_2200_2200_1_1_1960_1960".
+Reading "VIA_via6_7_2200_15000_7_1_1960_1960".
+Reading "VIA_via6_7_15000_13330_6_7_1960_1960".
+Reading "VIA_via6_7_15000_2200_1_7_1960_1960".
+Reading "VIA_via6_7_15000_8330_4_7_1960_1960".
+Reading "VIA_via6_7_15000_15000_7_7_1960_1960".
+Reading "VIA_via6_7_18000_13330_6_9_1960_1960".
+Reading "VIA_via6_7_18000_8330_4_9_1960_1960".
+Reading "sg13g2_IOPadVss".
+Reading "sg13g2_IOPadVdd".
+Reading "sg13g2_dlygate4sd3_1".
+Reading "sg13g2_IOPadOut16mA".
+Reading "sg13g2_buf_1".
+Reading "sg13g2_IOPadIOVss".
+Reading "sg13g2_IOPadIOVdd".
+Reading "sg13g2_buf_16".
+Reading "sg13g2_IOPadIn".
+Reading "sg13g2_tiehi".
+Reading "sg13g2_dfrbpq_1".
+Reading "sg13g2_xnor2_1".
+Reading "sg13g2_or3_1".
+Reading "sg13g2_a221oi_1".
+Reading "sg13g2_nand2b_1".
+Reading "sg13g2_nand3b_1".
+Reading "sg13g2_and3_1".
+Reading "sg13g2_a22oi_1".
+Reading "sg13g2_xor2_1".
+Reading "sg13g2_nand3_1".
+Reading "sg13g2_or2_1".
+Reading "sg13g2_a21o_1".
+Reading "sg13g2_nand4_1".
+Reading "sg13g2_mux2_1".
+Reading "sg13g2_nor4_1".
+Reading "sg13g2_nor3_1".
+Reading "sg13g2_and2_1".
+Reading "sg13g2_nor2b_1".
+Reading "sg13g2_nor2_1".
+Reading "sg13g2_nand2_1".
+Reading "sg13g2_a21oi_1".
+Reading "sg13g2_o21ai_1".
+Reading "sg13g2_inv_1".
+Reading "sg13g2_Filler2000".
+Reading "sg13g2_Filler10000".
+Reading "sg13g2_Corner".
+Reading "bondpad_70x70_novias".
+Reading "sg13g2_fill_1".
+Reading "sg13g2_fill_2".
+Reading "sg13g2_decap_4".
+Reading "sg13g2_decap_8".
+Reading "sealring".
+Reading "reed8_die".
+    5000 uses
+    10000 uses
+    15000 uses
+    20000 uses
+    25000 uses
+    30000 uses
+    35000 uses
+    40000 uses
+    45000 uses
+    50000 uses
+    55000 uses
+    60000 uses
+    65000 uses
+    70000 uses
+    75000 uses
+    80000 uses
+    85000 uses
+    90000 uses
+    95000 uses
+    100000 uses
+    105000 uses
+    110000 uses
+    115000 uses
+    120000 uses
+    125000 uses
+    130000 uses
+    135000 uses
+    140000 uses
+    145000 uses
+    150000 uses
+    155000 uses
+    160000 uses
+    165000 uses
+    170000 uses
+    175000 uses
+    180000 uses
+    185000 uses
+    190000 uses
+    195000 uses
+> spice read /tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_stdcell/spice/sg13g2_stdcell.spice
+Annotating port orders from /tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_stdcell/spice/sg13g2_stdcell.spice
+Annotating cell sg13g2_a21o_1
+Port index 12 is already used by port "A2".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_a21o_1 port order was modified.
+Cell sg13g2_a21o_2 in netlist has not been loaded.
+Annotating cell sg13g2_a21oi_1
+Port index 12 is already used by port "Y".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_a21oi_1 port order was modified.
+Cell sg13g2_a21oi_2 in netlist has not been loaded.
+Annotating cell sg13g2_a221oi_1
+Port index 16 is already used by port "VSS".
+Use "port index 16 -force" to move ports at index 16 and above up by one.
+Cell sg13g2_a221oi_1 port order was modified.
+Annotating cell sg13g2_and2_1
+Port index 10 is already used by port "A".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_and2_1 port order was modified.
+Cell sg13g2_and2_2 in netlist has not been loaded.
+Annotating cell sg13g2_and3_1
+Port index 12 is already used by port "A".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_and3_1 port order was modified.
+Cell sg13g2_and3_2 in netlist has not been loaded.
+Cell sg13g2_and4_1 in netlist has not been loaded.
+Cell sg13g2_and4_2 in netlist has not been loaded.
+Cell sg13g2_antennanp in netlist has not been loaded.
+Annotating cell sg13g2_buf_1
+Port index 8 is already used by port "VDD".
+Use "port index 8 -force" to move ports at index 8 and above up by one.
+Cell sg13g2_buf_1 port order was modified.
+Annotating cell sg13g2_buf_16
+Port index 8 is already used by port "X".
+Use "port index 8 -force" to move ports at index 8 and above up by one.
+Cell sg13g2_buf_16 port order was modified.
+Cell sg13g2_buf_2 in netlist has not been loaded.
+Cell sg13g2_buf_4 in netlist has not been loaded.
+Cell sg13g2_buf_8 in netlist has not been loaded.
+Annotating cell sg13g2_decap_4
+Port index 4 is already used by port "VSS".
+Use "port index 4 -force" to move ports at index 4 and above up by one.
+Cell sg13g2_decap_4 port order was modified.
+Annotating cell sg13g2_decap_8
+Port index 4 is already used by port "VSS".
+Use "port index 4 -force" to move ports at index 4 and above up by one.
+Cell sg13g2_decap_8 port order was modified.
+Cell sg13g2_dfrbp_1 in netlist has not been loaded.
+Cell sg13g2_dfrbp_2 in netlist has not been loaded.
+Cell sg13g2_dlhq_1 in netlist has not been loaded.
+Cell sg13g2_dlhr_1 in netlist has not been loaded.
+Cell sg13g2_dlhrq_1 in netlist has not been loaded.
+Cell sg13g2_dllr_1 in netlist has not been loaded.
+Cell sg13g2_dllrq_1 in netlist has not been loaded.
+Cell sg13g2_dlygate4sd1_1 in netlist has not been loaded.
+Cell sg13g2_dlygate4sd2_1 in netlist has not been loaded.
+Annotating cell sg13g2_dlygate4sd3_1
+Port index 8 is already used by port "X".
+Use "port index 8 -force" to move ports at index 8 and above up by one.
+Cell sg13g2_dlygate4sd3_1 port order was modified.
+Cell sg13g2_ebufn_2 in netlist has not been loaded.
+Cell sg13g2_ebufn_4 in netlist has not been loaded.
+Cell sg13g2_ebufn_8 in netlist has not been loaded.
+Cell sg13g2_einvn_2 in netlist has not been loaded.
+Cell sg13g2_einvn_4 in netlist has not been loaded.
+Cell sg13g2_einvn_8 in netlist has not been loaded.
+Annotating cell sg13g2_inv_1
+Port index 8 is already used by port "VDD".
+Use "port index 8 -force" to move ports at index 8 and above up by one.
+Cell sg13g2_inv_1 port order was modified.
+Cell sg13g2_inv_16 in netlist has not been loaded.
+Cell sg13g2_inv_2 in netlist has not been loaded.
+Cell sg13g2_inv_4 in netlist has not been loaded.
+Cell sg13g2_inv_8 in netlist has not been loaded.
+Cell sg13g2_lgcp_1 in netlist has not been loaded.
+Annotating cell sg13g2_mux2_1
+Port index 12 is already used by port "A0".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_mux2_1 port order was modified.
+Cell sg13g2_mux2_2 in netlist has not been loaded.
+Cell sg13g2_mux4_1 in netlist has not been loaded.
+Annotating cell sg13g2_nand2_1
+Port index 10 is already used by port "B".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_nand2_1 port order was modified.
+Cell sg13g2_nand2_2 in netlist has not been loaded.
+Annotating cell sg13g2_nand2b_1
+Port index 9 is already used by port "VDD".
+Use "port index 9 -force" to move ports at index 9 and above up by one.
+Cell sg13g2_nand2b_1 port order was modified.
+Cell sg13g2_nand2b_2 in netlist has not been loaded.
+Annotating cell sg13g2_nand3_1
+Port index 12 is already used by port "VSS".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_nand3_1 port order was modified.
+Annotating cell sg13g2_nand3b_1
+Port index 12 is already used by port "C".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_nand3b_1 port order was modified.
+Annotating cell sg13g2_nand4_1
+Port index 14 is already used by port "D".
+Use "port index 14 -force" to move ports at index 14 and above up by one.
+Cell sg13g2_nand4_1 port order was modified.
+Annotating cell sg13g2_nor2_1
+Port index 10 is already used by port "B".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_nor2_1 port order was modified.
+Cell sg13g2_nor2_2 in netlist has not been loaded.
+Annotating cell sg13g2_nor2b_1
+Port index 10 is already used by port "VSS".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_nor2b_1 port order was modified.
+Cell sg13g2_nor2b_2 in netlist has not been loaded.
+Annotating cell sg13g2_nor3_1
+Port index 11 is already used by port "VSS".
+Use "port index 11 -force" to move ports at index 11 and above up by one.
+Cell sg13g2_nor3_1 port order was modified.
+Cell sg13g2_nor3_2 in netlist has not been loaded.
+Annotating cell sg13g2_nor4_1
+Port index 14 is already used by port "D".
+Use "port index 14 -force" to move ports at index 14 and above up by one.
+Cell sg13g2_nor4_1 port order was modified.
+Cell sg13g2_nor4_2 in netlist has not been loaded.
+Annotating cell sg13g2_o21ai_1
+Port index 12 is already used by port "A1".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_o21ai_1 port order was modified.
+Annotating cell sg13g2_or2_1
+Port index 10 is already used by port "VDD".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_or2_1 port order was modified.
+Cell sg13g2_or2_2 in netlist has not been loaded.
+Annotating cell sg13g2_or3_1
+Port index 12 is already used by port "X".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_or3_1 port order was modified.
+Cell sg13g2_or3_2 in netlist has not been loaded.
+Cell sg13g2_or4_1 in netlist has not been loaded.
+Cell sg13g2_or4_2 in netlist has not been loaded.
+Cell sg13g2_sdfbbp_1 in netlist has not been loaded.
+Cell sg13g2_sighold in netlist has not been loaded.
+Cell sg13g2_slgcp_1 in netlist has not been loaded.
+Annotating cell sg13g2_tiehi
+Port index 6 is already used by port "VSS".
+Use "port index 6 -force" to move ports at index 6 and above up by one.
+Cell sg13g2_tiehi port order was modified.
+Cell sg13g2_tielo in netlist has not been loaded.
+Annotating cell sg13g2_xnor2_1
+Port index 10 is already used by port "VSS".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_xnor2_1 port order was modified.
+Annotating cell sg13g2_xor2_1
+Port index 10 is already used by port "VSS".
+Use "port index 10 -force" to move ports at index 10 and above up by one.
+Cell sg13g2_xor2_1 port order was modified.
+Annotating cell sg13g2_a22oi_1
+Port index 14 is already used by port "B2".
+Use "port index 14 -force" to move ports at index 14 and above up by one.
+Cell sg13g2_a22oi_1 port order was modified.
+Cell sg13g2_sdfrbpq_2 in netlist has not been loaded.
+Cell sg13g2_sdfrbpq_1 in netlist has not been loaded.
+Cell sg13g2_sdfrbp_2 in netlist has not been loaded.
+Cell sg13g2_sdfrbp_1 in netlist has not been loaded.
+Cell sg13g2_dfrbpq_2 in netlist has not been loaded.
+Annotating cell sg13g2_dfrbpq_1
+Port index 12 is already used by port "RESET_B".
+Use "port index 12 -force" to move ports at index 12 and above up by one.
+Cell sg13g2_dfrbpq_1 port order was modified.
+Annotating cell sg13g2_fill_1
+Port index 3 is already used by port "VSS".
+Use "port index 3 -force" to move ports at index 3 and above up by one.
+Cell sg13g2_fill_1 port order was modified.
+Annotating cell sg13g2_fill_2
+Port index 3 is already used by port "VDD".
+Use "port index 3 -force" to move ports at index 3 and above up by one.
+Cell sg13g2_fill_2 port order was modified.
+Cell sg13g2_fill_4 in netlist has not been loaded.
+Cell sg13g2_fill_8 in netlist has not been loaded.
+Warning:  Extract option "do unique" disabled because "extract unique" was run.
+Processing Met5_S_FILL_CELL
+Processing Met2_S_FILL_CELL
+Processing Met3_S_FILL_CELL
+Processing Met1_S_FILL_CELL
+Processing Met4_S_FILL_CELL
+Processing TM1_FILL_CELL
+Processing GatP_FILL_CELL
+Processing Act_FILL_CELL
+Processing Met1_M_FILL_CELL
+Processing Met4_M_FILL_CELL
+Processing Met3_M_FILL_CELL
+Processing Met5_M_FILL_CELL
+Processing TM2_FILL_CELL
+Processing sg13g2_Corner
+Processing Met2_M_FILL_CELL
+Processing bondpad$2
+Processing bondpad_70x70_novias
+Processing sg13g2_Filler10000
+Processing sg13g2_Filler2000
+Processing sg13g2_Clamp_P8N8D
+Processing sg13g2_Clamp_N8N8D
+Processing sg13g2_LevelUpInv
+Processing sg13g2_GateLevelUpInv
+Processing sg13g2_DCPDiode
+Processing sg13g2_DCNDiode
+Processing sg13g2_IOPadOut16mA
+Processing sg13g2_SecondaryProtection
+Processing sg13g2_LevelDown
+Processing sg13g2_IOPadIn
+Processing sg13g2_IOPadVss
+Processing sg13g2_RCClampInverter
+Processing sg13g2_RCClampResistor
+Processing sg13g2_Clamp_N43N43D4R
+Processing sg13g2_IOPadVdd
+Processing VIA_via6_7_18000_8330_4_9_1960_1960
+Processing VIA_via6_7_18000_13330_6_9_1960_1960
+Processing VIA_via6_7_15000_2200_1_7_1960_1960
+Processing VIA_via6_7_15000_8330_4_7_1960_1960
+Processing VIA_via6_7_15000_15000_7_7_1960_1960
+Processing sg13g2_decap_8
+Processing VIA_via6_7_15000_13330_6_7_1960_1960
+Processing VIA_via6_7_2200_15000_7_1_1960_1960
+Processing VIA_via1_2_2200_440_1_5_410_410
+Processing VIA_via5_6_2200_440_1_2_840_840
+Processing VIA_via4_5_2200_440_1_5_410_410
+Processing VIA_via2_3_2200_440_1_5_410_410
+Processing VIA_via3_4_2200_440_1_5_410_410
+Processing VIA_via6_7_2200_2200_1_1_1960_1960
+Processing VIA_Via4_YX
+Processing VIA_Via3_XY
+Processing VIA_Via2_YX
+Processing sg13g2_decap_4
+Processing sg13g2_fill_2
+Processing sg13g2_IOPadIOVdd
+Processing sg13g2_nor4_1
+Processing VIA_Via1_YY
+Processing sg13g2_fill_1
+Processing sg13g2_dfrbpq_1
+Processing VIA_Via1_XY
+Processing sg13g2_tiehi
+Processing sg13g2_nor3_1
+Processing sg13g2_nor2_1
+Processing sg13g2_dlygate4sd3_1
+Processing sg13g2_and2_1
+Processing sg13g2_o21ai_1
+Processing sg13g2_a21oi_1
+Processing sg13g2_inv_1
+Processing sg13g2_nand2_1
+Processing sg13g2_nor2b_1
+Processing sg13g2_buf_16
+Processing sg13g2_nand3_1
+Processing sg13g2_buf_1
+Processing sg13g2_a22oi_1
+Processing sg13g2_nand3b_1
+Processing sg13g2_nand4_1
+Processing sg13g2_and3_1
+Processing sg13g2_or2_1
+Processing sg13g2_xor2_1
+Processing sg13g2_nand2b_1
+Processing sg13g2_a21o_1
+Processing sg13g2_a221oi_1
+Processing sg13g2_mux2_1
+Processing sg13g2_xnor2_1
+Processing sg13g2_or3_1
+Processing sg13g2_IOPadIOVss
+Processing sealring
+Processing reed8_die
+Extracting Met5_S_FILL_CELL into Met5_S_FILL_CELL.ext:
+Extracting Met2_S_FILL_CELL into Met2_S_FILL_CELL.ext:
+Extracting Met3_S_FILL_CELL into Met3_S_FILL_CELL.ext:
+Extracting Met1_S_FILL_CELL into Met1_S_FILL_CELL.ext:
+Extracting Met4_S_FILL_CELL into Met4_S_FILL_CELL.ext:
+Extracting TM1_FILL_CELL into TM1_FILL_CELL.ext:
+Extracting GatP_FILL_CELL into GatP_FILL_CELL.ext:
+Extracting Act_FILL_CELL into Act_FILL_CELL.ext:
+Extracting Met1_M_FILL_CELL into Met1_M_FILL_CELL.ext:
+Extracting Met4_M_FILL_CELL into Met4_M_FILL_CELL.ext:
+Extracting Met3_M_FILL_CELL into Met3_M_FILL_CELL.ext:
+Extracting Met5_M_FILL_CELL into Met5_M_FILL_CELL.ext:
+Extracting TM2_FILL_CELL into TM2_FILL_CELL.ext:
+Extracting sg13g2_Corner into sg13g2_Corner.ext:
+Cell sg13g2_Corner:  Port "iovdd_uq0" has more than one index (23, 24).
+Cell sg13g2_Corner:  Port "iovdd_uq1" has more than one index (25, 26).
+Cell sg13g2_Corner:  Port "iovdd_uq2" has more than one index (27, 28).
+Cell sg13g2_Corner:  Port "iovdd_uq3" has more than one index (29, 30).
+Cell sg13g2_Corner:  Port "iovdd_uq4" has more than one index (31, 32).
+Cell sg13g2_Corner:  Port "iovdd_uq5" has more than one index (33, 34).
+Cell sg13g2_Corner:  Port "iovdd_uq6" has more than one index (35, 36).
+Cell sg13g2_Corner:  Port "iovdd_uq7" has more than one index (37, 38).
+Cell sg13g2_Corner:  Port "iovdd_uq8" has more than one index (39, 40).
+Cell sg13g2_Corner:  Port "iovss_uq0" has more than one index (41, 42).
+Cell sg13g2_Corner:  Port "iovss_uq1" has more than one index (43, 44).
+Cell sg13g2_Corner:  Port "iovss_uq2" has more than one index (45, 46).
+Cell sg13g2_Corner:  Port "iovss_uq3" has more than one index (47, 48).
+Cell sg13g2_Corner:  Port "iovss_uq4" has more than one index (49, 50).
+Cell sg13g2_Corner:  Port "iovss_uq5" has more than one index (51, 52).
+Cell sg13g2_Corner:  Port "iovss_uq6" has more than one index (53, 54).
+Cell sg13g2_Corner:  Port "iovss_uq7" has more than one index (55, 56).
+Cell sg13g2_Corner:  Port "iovss_uq8" has more than one index (57, 58).
+Cell sg13g2_Corner:  Port "iovss_uq9" has more than one index (59, 60).
+Cell sg13g2_Corner:  Port "iovss_uq10" has more than one index (61, 62).
+Cell sg13g2_Corner:  Port "iovss_uq11" has more than one index (63, 64).
+Cell sg13g2_Corner:  Port "iovss_uq12" has more than one index (65, 66).
+Cell sg13g2_Corner:  Port "iovss_uq13" has more than one index (67, 68).
+Cell sg13g2_Corner:  Port "iovss_uq14" has more than one index (69, 70, 71).
+Cell sg13g2_Corner:  Port "vss_uq0" has more than one index (72, 73).
+Cell sg13g2_Corner:  Port "vss_uq1" has more than one index (74, 75).
+Cell sg13g2_Corner:  Port "vss_uq2" has more than one index (76, 77).
+Cell sg13g2_Corner:  Port "vdd_uq0" has more than one index (79, 80).
+Cell sg13g2_Corner:  Port "vdd_uq1" has more than one index (81, 82).
+Cell sg13g2_Corner:  Port "vdd_uq2" has more than one index (83, 84).
+Extracting Met2_M_FILL_CELL into Met2_M_FILL_CELL.ext:
+Extracting bondpad$2 into bondpad$2.ext:
+Extracting bondpad_70x70_novias into bondpad_70x70_novias.ext:
+Extracting sg13g2_Filler10000 into sg13g2_Filler10000.ext:
+Cell sg13g2_Filler10000:  Port "iovss_uq0" has more than one index (18, 19, 20, 21, 22).
+Cell sg13g2_Filler10000:  Port "iovss_uq1" has more than one index (23, 24, 25, 26, 27).
+Cell sg13g2_Filler10000:  Port "iovss_uq2" has more than one index (28, 29, 30).
+Cell sg13g2_Filler10000:  Port "iovdd_uq0" has more than one index (31, 32, 33, 34, 35).
+Cell sg13g2_Filler10000:  Port "iovdd_uq1" has more than one index (36, 37).
+Cell sg13g2_Filler10000:  Port "vss_uq0" has more than one index (38, 39, 40, 41).
+Extracting sg13g2_Filler2000 into sg13g2_Filler2000.ext:
+Cell sg13g2_Filler2000:  Port "iovss_uq14" has more than one index (32, 33, 34).
+Cell sg13g2_Filler2000:  Port "iovdd_uq9" has more than one index (44, 45).
+Extracting sg13g2_Clamp_P8N8D into sg13g2_Clamp_P8N8D.ext:
+Extracting sg13g2_Clamp_N8N8D into sg13g2_Clamp_N8N8D.ext:
+Extracting sg13g2_LevelUpInv into sg13g2_LevelUpInv.ext:
+Extracting sg13g2_GateLevelUpInv into sg13g2_GateLevelUpInv.ext:
+Extracting sg13g2_DCPDiode into sg13g2_DCPDiode.ext:
+Extracting sg13g2_DCNDiode into sg13g2_DCNDiode.ext:
+Extracting sg13g2_IOPadOut16mA into sg13g2_IOPadOut16mA.ext:
+Cell sg13g2_IOPadOut16mA:  Port "iovss_uq0" has more than one index (18, 19, 20, 21, 22).
+Cell sg13g2_IOPadOut16mA:  Port "iovss_uq1" has more than one index (23, 24, 25, 26, 27).
+Cell sg13g2_IOPadOut16mA:  Port "iovdd_uq0" has more than one index (28, 29, 30, 31, 32).
+Extracting sg13g2_SecondaryProtection into sg13g2_SecondaryProtection.ext:
+Extracting sg13g2_LevelDown into sg13g2_LevelDown.ext:
+Extracting sg13g2_IOPadIn into sg13g2_IOPadIn.ext:
+Cell sg13g2_IOPadIn:  Port "iovss_uq0" has more than one index (18, 19, 20, 21, 22, 23, 24, 25, 26, 27).
+Extracting sg13g2_IOPadVss into sg13g2_IOPadVss.ext:
+Cell sg13g2_IOPadVss:  Port "iovss_uq0" has more than one index (13, 14, 15, 16, 17, 18, 19, 20, 21, 22).
+Extracting sg13g2_RCClampInverter into sg13g2_RCClampInverter.ext:
+sg13g2_RCClampInverter: 14 warnings
+Extracting sg13g2_RCClampResistor into sg13g2_RCClampResistor.ext:
+Extracting sg13g2_Clamp_N43N43D4R into sg13g2_Clamp_N43N43D4R.ext:
+Extracting sg13g2_IOPadVdd into sg13g2_IOPadVdd.ext:
+Cell sg13g2_IOPadVdd:  Port "iovss_uq0" has more than one index (13, 14, 15, 16, 17, 18).
+Cell sg13g2_IOPadVdd:  Port "iovss_uq1" has more than one index (19, 20, 21, 22, 23, 24).
+Cell sg13g2_IOPadVdd:  Port "iovdd_uq0" has more than one index (25, 26, 27, 28, 29, 30).
+Extracting VIA_via6_7_18000_8330_4_9_1960_1960 into VIA_via6_7_18000_8330_4_9_1960_1960.ext:
+Extracting VIA_via6_7_18000_13330_6_9_1960_1960 into VIA_via6_7_18000_13330_6_9_1960_1960.ext:
+Extracting VIA_via6_7_15000_2200_1_7_1960_1960 into VIA_via6_7_15000_2200_1_7_1960_1960.ext:
+Extracting VIA_via6_7_15000_8330_4_7_1960_1960 into VIA_via6_7_15000_8330_4_7_1960_1960.ext:
+Extracting VIA_via6_7_15000_15000_7_7_1960_1960 into VIA_via6_7_15000_15000_7_7_1960_1960.ext:
+Extracting sg13g2_decap_8 into sg13g2_decap_8.ext:
+sg13g2_decap_8: 4 warnings
+Extracting VIA_via6_7_15000_13330_6_7_1960_1960 into VIA_via6_7_15000_13330_6_7_1960_1960.ext:
+Extracting VIA_via6_7_2200_15000_7_1_1960_1960 into VIA_via6_7_2200_15000_7_1_1960_1960.ext:
+Extracting VIA_via1_2_2200_440_1_5_410_410 into VIA_via1_2_2200_440_1_5_410_410.ext:
+Extracting VIA_via5_6_2200_440_1_2_840_840 into VIA_via5_6_2200_440_1_2_840_840.ext:
+Extracting VIA_via4_5_2200_440_1_5_410_410 into VIA_via4_5_2200_440_1_5_410_410.ext:
+Extracting VIA_via2_3_2200_440_1_5_410_410 into VIA_via2_3_2200_440_1_5_410_410.ext:
+Extracting VIA_via3_4_2200_440_1_5_410_410 into VIA_via3_4_2200_440_1_5_410_410.ext:
+Extracting VIA_via6_7_2200_2200_1_1_1960_1960 into VIA_via6_7_2200_2200_1_1_1960_1960.ext:
+Extracting VIA_Via4_YX into VIA_Via4_YX.ext:
+Extracting VIA_Via3_XY into VIA_Via3_XY.ext:
+Extracting VIA_Via2_YX into VIA_Via2_YX.ext:
+Extracting sg13g2_decap_4 into sg13g2_decap_4.ext:
+sg13g2_decap_4: 2 warnings
+Extracting sg13g2_fill_2 into sg13g2_fill_2.ext:
+Extracting sg13g2_IOPadIOVdd into sg13g2_IOPadIOVdd.ext:
+Cell sg13g2_IOPadIOVdd:  Port "iovss_uq0" has more than one index (13, 14, 15, 16, 17, 18).
+Cell sg13g2_IOPadIOVdd:  Port "iovss_uq1" has more than one index (19, 20, 21, 22, 23).
+Extracting sg13g2_nor4_1 into sg13g2_nor4_1.ext:
+Extracting VIA_Via1_YY into VIA_Via1_YY.ext:
+Extracting sg13g2_fill_1 into sg13g2_fill_1.ext:
+Extracting sg13g2_dfrbpq_1 into sg13g2_dfrbpq_1.ext:
+Extracting VIA_Via1_XY into VIA_Via1_XY.ext:
+Extracting sg13g2_tiehi into sg13g2_tiehi.ext:
+Extracting sg13g2_nor3_1 into sg13g2_nor3_1.ext:
+Extracting sg13g2_nor2_1 into sg13g2_nor2_1.ext:
+Extracting sg13g2_dlygate4sd3_1 into sg13g2_dlygate4sd3_1.ext:
+Extracting sg13g2_and2_1 into sg13g2_and2_1.ext:
+Extracting sg13g2_o21ai_1 into sg13g2_o21ai_1.ext:
+Extracting sg13g2_a21oi_1 into sg13g2_a21oi_1.ext:
+Extracting sg13g2_inv_1 into sg13g2_inv_1.ext:
+Extracting sg13g2_nand2_1 into sg13g2_nand2_1.ext:
+Extracting sg13g2_nor2b_1 into sg13g2_nor2b_1.ext:
+Extracting sg13g2_buf_16 into sg13g2_buf_16.ext:
+Extracting sg13g2_nand3_1 into sg13g2_nand3_1.ext:
+Extracting sg13g2_buf_1 into sg13g2_buf_1.ext:
+Extracting sg13g2_a22oi_1 into sg13g2_a22oi_1.ext:
+Extracting sg13g2_nand3b_1 into sg13g2_nand3b_1.ext:
+Extracting sg13g2_nand4_1 into sg13g2_nand4_1.ext:
+Extracting sg13g2_and3_1 into sg13g2_and3_1.ext:
+Extracting sg13g2_or2_1 into sg13g2_or2_1.ext:
+Extracting sg13g2_xor2_1 into sg13g2_xor2_1.ext:
+Extracting sg13g2_nand2b_1 into sg13g2_nand2b_1.ext:
+Extracting sg13g2_a21o_1 into sg13g2_a21o_1.ext:
+Extracting sg13g2_a221oi_1 into sg13g2_a221oi_1.ext:
+Extracting sg13g2_mux2_1 into sg13g2_mux2_1.ext:
+Extracting sg13g2_xnor2_1 into sg13g2_xnor2_1.ext:
+Extracting sg13g2_or3_1 into sg13g2_or3_1.ext:
+Extracting sg13g2_IOPadIOVss into sg13g2_IOPadIOVss.ext:
+Extracting sealring into sealring.ext:
+Extracting reed8_die into reed8_die.ext:
+reed8_die: 8 warnings
+Total of 28 warnings.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+Warning:  Ports "vss" and "iovss" are electrically shorted.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+Warning:  Ports "vss" and "iovss" are electrically shorted.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+Warning:  Ports "iovss" and "vss" are electrically shorted.
+exttospice finished.

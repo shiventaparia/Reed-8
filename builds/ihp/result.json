@@ -1,0 +1,1022 @@
+{
+  "stages": [
+    {
+      "id": "snapshot",
+      "status": "succeeded",
+      "checks": [],
+      "artifacts": [
+        {
+          "path": "input-manifest.json",
+          "sha256": "c3e5f8480e24d1b93e5892f5aee9d5913f9e974f502c162003678357ad6e08b0"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "toolchain",
+      "status": "succeeded",
+      "checks": [
+        {
+          "id": "toolchain",
+          "status": "PASS",
+          "message": "LibreLane 3.0.19, PDK ihp-sg13g2 @ c4b8b4e5e7a0, 10 tools fingerprinted",
+          "evidence": [
+            {
+              "path": "stages/toolchain/fingerprint.json",
+              "sha256": "e6e2f129d6863abed446cee208ccfc79a000abc4660cd0a87902606e6e7b65e6"
+            }
+          ],
+          "input_hashes": {
+            "toolchain": "7ee06ea9e09b4a5915c1b1ad40833555bfed2e1042f5f010a4dabb22f3280705"
+          },
+          "applicability_reason": null
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "stages/toolchain/fingerprint.json",
+          "sha256": "e6e2f129d6863abed446cee208ccfc79a000abc4660cd0a87902606e6e7b65e6"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "configuration",
+      "status": "succeeded",
+      "checks": [
+        {
+          "id": "configuration",
+          "status": "PASS",
+          "message": "5 input and 4 output constraints, clock clk @ 1000 ns",
+          "evidence": [
+            {
+              "path": "stages/configuration/config.json",
+              "sha256": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212"
+            },
+            {
+              "path": "stages/configuration/reed8_chip.sdc",
+              "sha256": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "stages/configuration/config.json",
+          "sha256": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212"
+        },
+        {
+          "path": "stages/configuration/reed8_chip.sdc",
+          "sha256": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "rtl_tests",
+      "status": "succeeded",
+      "checks": [
+        {
+          "id": "rtl_tests",
+          "status": "PASS",
+          "message": "7 cases pass in 1 run(s): test0",
+          "evidence": [
+            {
+              "path": "stages/rtl_tests/test0/sim.stdout.log",
+              "sha256": "a14561783b5641bdd6752efb7068c19e9d401c71777b7debb579aacbdc824bc7"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "stages/rtl_tests/test0/sim.stdout.log",
+          "sha256": "a14561783b5641bdd6752efb7068c19e9d401c71777b7debb579aacbdc824bc7"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "librelane",
+      "status": "succeeded",
+      "checks": [
+        {
+          "id": "lint",
+          "status": "PASS",
+          "message": "2 counts are 0",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "mapped_netlist",
+          "status": "PASS",
+          "message": "3 counts are 0",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "routing",
+          "status": "PASS",
+          "message": "1 counts are 0",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "layout_xor",
+          "status": "PASS",
+          "message": "1 counts are 0",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "drc",
+          "status": "PASS",
+          "message": "KLayout 173 categories, 0 markers; Magic 0 errors",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/65-klayout-drc/reports/drc.klayout.lyrdb",
+              "sha256": "782403d2d28c7f8ef5d5f37f85e8b13ed78d0b743d63189accda80ee0f1f856d"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "lvs",
+          "status": "PASS",
+          "message": "Circuits match uniquely.",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/70-netgen-lvs/reports/lvs.netgen.rpt",
+              "sha256": "d1913043bb803171be4758d73f68bfd249eb31f5eb20d586fdf05b026d497973"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "antenna",
+          "status": "PASS",
+          "message": "3 counts are 0",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "power_connectivity",
+          "status": "PASS",
+          "message": "1 counts are 0",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "flow_constraints",
+          "status": "PASS",
+          "message": "12 port bits constrained, clock clk, 3 corners, check_setup clean",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/sdc/reed8_chip.sdc",
+              "sha256": "8a661247c430968b466e24dc444200762049d821f23b3c523a168a4e0bdbe7bd"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/final/json_h/reed8_chip.h.json",
+              "sha256": "eeba03ad44f557e6accdc7e95d1cdcbf019ab389b8beed0e5648dad9c069046f"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/resolved.json",
+              "sha256": "0aacf69e7cc7f5e8bf0f8be9f9176a9c808bb7624b6ff85e91c1cf7dbbee2016"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/55-openroad-stapostpnr/nom_fast_1p32V_m40C/checks.rpt",
+              "sha256": "6ca4a5737b3d51191a1ce96f9f86a052358789ac3e1e1286aa716dd5445280ce"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/55-openroad-stapostpnr/nom_slow_1p08V_125C/checks.rpt",
+              "sha256": "66cd8329caaea6a6df6483d3c4d8057f0c965a861ae9e42a7b615e2e26da8b20"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/55-openroad-stapostpnr/nom_typ_1p20V_25C/checks.rpt",
+              "sha256": "8f0d83ca69528dffe2be40523b41ed961c9d61b6590187c1fe8bf182d50434ba"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "stages/librelane/librelane.stdout.log",
+          "sha256": "2f9a10c20ea96fd71d9d1c48a932bcf256a0b30e9d6a0bfa02f7ec3d53afdfb0"
+        },
+        {
+          "path": "stages/librelane/librelane.stderr.log",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "signoff",
+      "status": "succeeded",
+      "checks": [
+        {
+          "id": "parasitic_artifact",
+          "status": "PASS",
+          "message": "1 SPEF file(s) complete",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/spef/nom/reed8_chip.nom.spef",
+              "sha256": "8d905a658dfa62b82d5e82567cfaf6132e477f3fb81e7ca8a7f877f7c957985c"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "parasitic_units",
+          "status": "PASS",
+          "message": "T/C/R/L units declared",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/spef/nom/reed8_chip.nom.spef",
+              "sha256": "8d905a658dfa62b82d5e82567cfaf6132e477f3fb81e7ca8a7f877f7c957985c"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "parasitic_coverage",
+          "status": "PASS",
+          "message": "all 391 routed nets extracted in every SPEF",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/spef/nom/reed8_chip.nom.spef",
+              "sha256": "8d905a658dfa62b82d5e82567cfaf6132e477f3fb81e7ca8a7f877f7c957985c"
+            },
+            {
+              "path": "stages/librelane/runs/chipflow/final/def/reed8_chip.def",
+              "sha256": "d8f63b1391533dc8b580567605e2c7b4e6182fced1954b698620773678cc0a82"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "timing_coverage",
+          "status": "PASS",
+          "message": "12 port bits, clock clk, 3 corners, check_setup clean; parasitics: raw OpenRCX (nom) for all corners",
+          "evidence": [
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/summary.txt",
+              "sha256": "07ac0958ea3ca929786a2810b1c528f220fa0a1cda631f5d0e8d2e7d53a9e6fc"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/summary.txt",
+              "sha256": "f6bdbf6d36593d4aa1dcdbf3632a1220c16099f4885cbd181180322943295b69"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/summary.txt",
+              "sha256": "a0dcd82ff2021882d65b2a92235b561c6eb8ff93606b6decf052cef18f75e8db"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "timing_setup",
+          "status": "PASS",
+          "message": "worst slack fast_1p32V_m40C 248.614 ns; typ_1p20V_25C 248.042 ns; slow_1p08V_125C 247.064 ns; parasitics: raw OpenRCX (nom) for all corners",
+          "evidence": [
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/summary.txt",
+              "sha256": "07ac0958ea3ca929786a2810b1c528f220fa0a1cda631f5d0e8d2e7d53a9e6fc"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/summary.txt",
+              "sha256": "f6bdbf6d36593d4aa1dcdbf3632a1220c16099f4885cbd181180322943295b69"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/summary.txt",
+              "sha256": "a0dcd82ff2021882d65b2a92235b561c6eb8ff93606b6decf052cef18f75e8db"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "timing_hold",
+          "status": "PASS",
+          "message": "worst slack fast_1p32V_m40C 0.119 ns; typ_1p20V_25C 0.306 ns; slow_1p08V_125C 0.635 ns; parasitics: raw OpenRCX (nom) for all corners",
+          "evidence": [
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/summary.txt",
+              "sha256": "07ac0958ea3ca929786a2810b1c528f220fa0a1cda631f5d0e8d2e7d53a9e6fc"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/summary.txt",
+              "sha256": "f6bdbf6d36593d4aa1dcdbf3632a1220c16099f4885cbd181180322943295b69"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/summary.txt",
+              "sha256": "a0dcd82ff2021882d65b2a92235b561c6eb8ff93606b6decf052cef18f75e8db"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "timing_limits",
+          "status": "PASS",
+          "message": "0 slew, capacitance and fanout violations in 3 corners",
+          "evidence": [
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/summary.txt",
+              "sha256": "07ac0958ea3ca929786a2810b1c528f220fa0a1cda631f5d0e8d2e7d53a9e6fc"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/summary.txt",
+              "sha256": "f6bdbf6d36593d4aa1dcdbf3632a1220c16099f4885cbd181180322943295b69"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/typ_1p20V_25C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/summary.txt",
+              "sha256": "a0dcd82ff2021882d65b2a92235b561c6eb8ff93606b6decf052cef18f75e8db"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/check_setup.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/annotation.rpt",
+              "sha256": "13fb363d07c96debdcd71325e4fb160eef9a2069f6100e950501ef73e9bb3f82"
+            },
+            {
+              "path": "stages/signoff/slow_1p08V_125C/limits.rpt",
+              "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "sdf_min",
+          "status": "PASS",
+          "message": "fast_1p32V_m40C: 349 instances, 902 IOPATH delays, max 0.2791",
+          "evidence": [
+            {
+              "path": "stages/signoff/fast_1p32V_m40C/chip.sdf",
+              "sha256": "dd3308a668ae2314c2ff85480f5fab6c1348be1bd3cac56e7b03d92c51c3f4f1"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "sdf_typ",
+          "status": "PASS",
+          "message": "typ_1p20V_25C: 349 instances, 902 IOPATH delays, max 0.4135",
+          "evidence": [
+            {
+              "path": "stages/signoff/typ_1p20V_25C/chip.sdf",
+              "sha256": "10af3576b2e88b26db94c933f9bec0e2da067f2dfb5d7020e71862f7df4c9afe"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "sdf_max",
+          "status": "PASS",
+          "message": "slow_1p08V_125C: 349 instances, 902 IOPATH delays, max 0.6541",
+          "evidence": [
+            {
+              "path": "stages/signoff/slow_1p08V_125C/chip.sdf",
+              "sha256": "3c22ee5d0a03c86b6d3dcb835ce6746c27a2536ce826cf75bb42d795914e8a01"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "timing_crosscheck",
+          "status": "PASS",
+          "message": "6 worst slacks agree with LibreLane within 10 ps",
+          "evidence": [
+            {
+              "path": "stages/librelane/runs/chipflow/final/metrics.json",
+              "sha256": "639c10b5bbf74611119e5c0e2304da163e2870ff50ef1cf8ff1e367b9b282f8b"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "parasitic_validation",
+          "status": "MANUAL",
+          "message": "extraction uses the PDK's OpenRCX rules without independent correlation",
+          "evidence": [],
+          "input_hashes": {},
+          "applicability_reason": null
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "stages/signoff/fast_1p32V_m40C/sta.tcl",
+          "sha256": "31f7dfb29307932280c045cfcf51ab83b1ddf9a92e7a6ebc68c13a0d72113656"
+        },
+        {
+          "path": "stages/signoff/fast_1p32V_m40C/summary.txt",
+          "sha256": "07ac0958ea3ca929786a2810b1c528f220fa0a1cda631f5d0e8d2e7d53a9e6fc"
+        },
+        {
+          "path": "stages/signoff/fast_1p32V_m40C/chip.sdf",
+          "sha256": "dd3308a668ae2314c2ff85480f5fab6c1348be1bd3cac56e7b03d92c51c3f4f1"
+        },
+        {
+          "path": "stages/signoff/typ_1p20V_25C/sta.tcl",
+          "sha256": "c946207b298c1ac70612e5980ed93a04ddd7d77c8e5ac363737abec7fa52417d"
+        },
+        {
+          "path": "stages/signoff/typ_1p20V_25C/summary.txt",
+          "sha256": "f6bdbf6d36593d4aa1dcdbf3632a1220c16099f4885cbd181180322943295b69"
+        },
+        {
+          "path": "stages/signoff/typ_1p20V_25C/chip.sdf",
+          "sha256": "10af3576b2e88b26db94c933f9bec0e2da067f2dfb5d7020e71862f7df4c9afe"
+        },
+        {
+          "path": "stages/signoff/slow_1p08V_125C/sta.tcl",
+          "sha256": "229cbdca3ebd8085d6819e444c57fddca8a2663fc06fa3183d0a60e377be94ec"
+        },
+        {
+          "path": "stages/signoff/slow_1p08V_125C/summary.txt",
+          "sha256": "a0dcd82ff2021882d65b2a92235b561c6eb8ff93606b6decf052cef18f75e8db"
+        },
+        {
+          "path": "stages/signoff/slow_1p08V_125C/chip.sdf",
+          "sha256": "3c22ee5d0a03c86b6d3dcb835ce6746c27a2536ce826cf75bb42d795914e8a01"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "routed_tests",
+      "status": "succeeded",
+      "checks": [
+        {
+          "id": "routed_tests",
+          "status": "PASS",
+          "message": "7 cases pass in 4 run(s): test0-nodelay, test0-sdf-min, test0-sdf-typ, test0-sdf-max",
+          "evidence": [
+            {
+              "path": "stages/routed_tests/test0-nodelay/sim.stdout.log",
+              "sha256": "b9752bffcb72df7c5e5ed353e7a4c3ef8e1c1e9ad13e02e47ade9955af684ce8"
+            },
+            {
+              "path": "stages/routed_tests/test0-sdf-min/sim.stdout.log",
+              "sha256": "aefdb843c2d3b3e818414bce753a5a835b85e84e8860dc9cde4f32bfdc8c13cd"
+            },
+            {
+              "path": "stages/routed_tests/test0-sdf-typ/sim.stdout.log",
+              "sha256": "530d7e45e5c1071242bfe3f26f668b6f4378c49ea9aa4b59655919269ebdace8"
+            },
+            {
+              "path": "stages/routed_tests/test0-sdf-max/sim.stdout.log",
+              "sha256": "75981ca28fa65f5c42c1f2ddf8639a94388428f342e4e192f476d9775934f41c"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        },
+        {
+          "id": "sdf_annotation_probe",
+          "status": "PASS",
+          "message": "earliest output change after an edge: no SDF 0 ps, test0-sdf-min 299 ps, test0-sdf-typ 439 ps, test0-sdf-max 708 ps; 42 SDF timing checks ignored by Icarus (STA covers them)",
+          "evidence": [
+            {
+              "path": "stages/routed_tests/test0-nodelay/sim.stdout.log",
+              "sha256": "b9752bffcb72df7c5e5ed353e7a4c3ef8e1c1e9ad13e02e47ade9955af684ce8"
+            },
+            {
+              "path": "stages/routed_tests/test0-sdf-min/sim.stdout.log",
+              "sha256": "aefdb843c2d3b3e818414bce753a5a835b85e84e8860dc9cde4f32bfdc8c13cd"
+            },
+            {
+              "path": "stages/routed_tests/test0-sdf-typ/sim.stdout.log",
+              "sha256": "530d7e45e5c1071242bfe3f26f668b6f4378c49ea9aa4b59655919269ebdace8"
+            },
+            {
+              "path": "stages/routed_tests/test0-sdf-max/sim.stdout.log",
+              "sha256": "75981ca28fa65f5c42c1f2ddf8639a94388428f342e4e192f476d9775934f41c"
+            }
+          ],
+          "input_hashes": {
+            "sdc": "9a5061a0403c4c2be41dc41344a4ed0eeade7264110454c6b2700199fd42a297",
+            "config": "d2ef172748feda6cfe34ff840665c92812aaefc91befcafbbf21aae24bf20212",
+            "project": "24ea6090c51d31a24b4f3cfad7339a8f8dc56aad3b022021fe49505b7c7980ab",
+            "source0": "0553cb3d3efa20700d21ecbc8e945dd5416b2050b322d7e985fb14fa1eb3473f",
+            "source1": "7c4e5d693a233d5fcf094fd584553ba44062d18bd341b894b93c1e497d6b7b47"
+          },
+          "applicability_reason": null
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "stages/routed_tests/cell-models.json",
+          "sha256": "dc711042b2d93218991c8a92010f05d1326677167b77ecdd97168ac3fb38d153"
+        },
+        {
+          "path": "stages/routed_tests/sdf-copies.json",
+          "sha256": "0ba7a8e3e8b448b27a38b1eb5c3648a97fbe45960cf6efcd4953bc92db051e78"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    },
+    {
+      "id": "artifacts",
+      "status": "succeeded",
+      "checks": [],
+      "artifacts": [
+        {
+          "path": "artifacts/chip.gds",
+          "sha256": "03fb7123610b8e5f680029292fc29d5e6a0957a588dd8d4738adebd496613546"
+        },
+        {
+          "path": "artifacts/chip.def",
+          "sha256": "d8f63b1391533dc8b580567605e2c7b4e6182fced1954b698620773678cc0a82"
+        },
+        {
+          "path": "artifacts/chip.lef",
+          "sha256": "58325bfff9eb46394d09e72c76f16a86e01d6591b30f9f116033964b00cfce80"
+        },
+        {
+          "path": "artifacts/chip.nl.v",
+          "sha256": "b968574544833a610907f4772e9db364f90b3f43588279728ac96fbf3b01b464"
+        },
+        {
+          "path": "artifacts/chip.pnl.v",
+          "sha256": "173bd9abf5a401cf505558889a7545aebd79cbbcb3ae9647810c53c5f70efe84"
+        },
+        {
+          "path": "artifacts/chip.spice",
+          "sha256": "ed8ea443f185dcce70c02aa7e7c360a39e928a5851c7ed16e448e07d4f17b308"
+        },
+        {
+          "path": "artifacts/chip.sdc",
+          "sha256": "8a661247c430968b466e24dc444200762049d821f23b3c523a168a4e0bdbe7bd"
+        },
+        {
+          "path": "artifacts/chip.nom.spef",
+          "sha256": "8d905a658dfa62b82d5e82567cfaf6132e477f3fb81e7ca8a7f877f7c957985c"
+        },
+        {
+          "path": "artifacts/chip.fast_1p32V_m40C.sdf",
+          "sha256": "dd3308a668ae2314c2ff85480f5fab6c1348be1bd3cac56e7b03d92c51c3f4f1"
+        },
+        {
+          "path": "artifacts/chip.slow_1p08V_125C.sdf",
+          "sha256": "3c22ee5d0a03c86b6d3dcb835ce6746c27a2536ce826cf75bb42d795914e8a01"
+        },
+        {
+          "path": "artifacts/chip.typ_1p20V_25C.sdf",
+          "sha256": "10af3576b2e88b26db94c933f9bec0e2da067f2dfb5d7020e71862f7df4c9afe"
+        }
+      ],
+      "error": null,
+      "failure_kind": null,
+      "failed_ancestors": []
+    }
+  ],
+  "required_checks": [
+    "configuration",
+    "toolchain",
+    "lint",
+    "mapped_netlist",
+    "routing",
+    "layout_xor",
+    "drc",
+    "lvs",
+    "antenna",
+    "power_connectivity",
+    "flow_constraints",
+    "parasitic_artifact",
+    "parasitic_units",
+    "parasitic_coverage",
+    "timing_coverage",
+    "timing_setup",
+    "timing_hold",
+    "timing_limits",
+    "sdf_min",
+    "sdf_typ",
+    "sdf_max",
+    "rtl_tests",
+    "routed_tests",
+    "sdf_annotation_probe"
+  ],
+  "required_artifacts": [
+    "artifacts/chip.gds",
+    "artifacts/chip.def",
+    "artifacts/chip.lef",
+    "artifacts/chip.nl.v",
+    "artifacts/chip.pnl.v",
+    "artifacts/chip.spice",
+    "artifacts/chip.sdc"
+  ],
+  "cancelled": false,
+  "signoff_blockers": [
+    "parasitic_validation: OpenRCX extraction rules are the PDK's; no independent silicon or field-solver correlation",
+    "simulation: Icarus ignores SDF timing checks; setup and hold are covered by static timing only",
+    "development mode: no submission bundle, final naming or foundry precheck",
+    "IHP open-PDK core only. This run cannot qualify the SCL frame, pads or timing."
+  ],
+  "minimum_checks": [
+    "configuration",
+    "toolchain",
+    "lint",
+    "mapped_netlist",
+    "routing",
+    "layout_xor",
+    "drc",
+    "lvs",
+    "antenna",
+    "power_connectivity",
+    "flow_constraints",
+    "parasitic_artifact",
+    "parasitic_units",
+    "parasitic_coverage",
+    "timing_coverage",
+    "timing_setup",
+    "timing_hold",
+    "timing_limits",
+    "sdf_min",
+    "sdf_typ",
+    "sdf_max",
+    "rtl_tests",
+    "routed_tests",
+    "sdf_annotation_probe"
+  ],
+  "minimum_artifacts": [
+    "artifacts/chip.gds",
+    "artifacts/chip.def",
+    "artifacts/chip.lef",
+    "artifacts/chip.nl.v",
+    "artifacts/chip.pnl.v",
+    "artifacts/chip.spice",
+    "artifacts/chip.sdc"
+  ],
+  "schema_version": 1,
+  "exit_code": 0,
+  "complete": true,
+  "automated_verification": "PASS",
+  "signoff_ready": false,
+  "kind": "build",
+  "target": "librelane",
+  "pdk": "ihp-sg13g2",
+  "scl": "sg13g2_stdcell",
+  "chipflow": "0.2.0.dev4",
+  "started": "2026-12-23T19:20:18.541448+00:00",
+  "finished": "2026-12-23T19:21:37.040629+00:00",
+  "argv": [
+    "build",
+    "ihp.toml"
+  ],
+  "host": {
+    "python": "3.14.10",
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.44"
+  }
+}

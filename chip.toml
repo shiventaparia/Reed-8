@@ -1,0 +1,77 @@
+# Reed-8 primary target. Values are design budgets pending board and pad qualification.
+schema_version = 1
+
+[project]
+name = "reed8-scl"
+top = "reed8_chip"
+sources = ["rtl/reed8.v", "rtl/reed8_chip.v"]
+
+[technology]
+id = "scl_c1d"
+frame = "scl-c1d-2mm"
+profile_version = "0.1.0"
+top_cell = "OS0000"
+mode = "development"
+development_identifiers = true
+
+[clock]
+port = "clk"
+period_ns = 1000.0
+waveform_ns = [0.0, 500.0]
+transition_ns = 2.5
+uncertainty_ns = 1.0
+
+[reset]
+port = "reset"
+kind = "synchronous"
+active = "high"
+
+# Inputs change around the falling edge. Host samples 300 ns after the
+# preceding rise. Reserve +/-50 ns around sampling. See SCL.md.
+[io]
+corners = ["min", "typ", "max"]
+inputs = [
+    { port = "reset", min_ns = 450.0, max_ns = 550.0 },
+    { port = "rx",    min_ns = 450.0, max_ns = 550.0 },
+    { port = "diag_capture", min_ns = 450.0, max_ns = 550.0 },
+    { port = "diag_shift", min_ns = 450.0, max_ns = 550.0 },
+    { port = "diag_in", min_ns = 450.0, max_ns = 550.0 },
+]
+outputs = [
+    { port = "tx",       min_ns = 650.0, max_ns = 750.0, load_pf = 20.0 },
+    { port = "phase[0]", min_ns = 650.0, max_ns = 750.0, load_pf = 20.0 },
+    { port = "phase[1]", min_ns = 650.0, max_ns = 750.0, load_pf = 20.0 },
+    { port = "phase[2]", min_ns = 650.0, max_ns = 750.0, load_pf = 20.0 },
+    { port = "diag_out", min_ns = 650.0, max_ns = 750.0, load_pf = 20.0 },
+    { port = "halted",   min_ns = 650.0, max_ns = 750.0, load_pf = 20.0 },
+]
+
+[pads]
+mapping = "pads.toml"
+
+[physical]
+route_attempts = 6
+density = "uniform"
+slew_margin = 10.0
+cap_margin = 5.0
+clock_buffer_distance_um = 200.0
+detailed_route_iterations = 40
+buffer_inputs = true
+synthesis_timeout_seconds = 900.0
+pnr_timeout_seconds = 3600.0
+
+[build]
+root = "builds/scl"
+seed = 42
+threads = 4
+timeout_seconds = 600
+
+[verification]
+required_checks = ["sdf_min", "sdf_typ", "sdf_max", "sdf_annotation_probe"]
+rtl_tests = [{ testbench = "tests/pins_tb.v", expected_passes = 7, instance = "pins_tb.dut" }]
+manual_items = [
+    "Obtain the eligible kit, frame, silicon identifier and current shuttle checklist. OS0000 is a placeholder.",
+    "Qualify the bond map, ESD, power and the external host with package and board loads.",
+    "Verify full-chip pad, clock and hold timing and correlate RC extraction. Core timing alone is insufficient.",
+    "Resolve all physical checks and authorize release only against the accepted foundry checklist.",
+]

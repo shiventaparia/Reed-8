@@ -1,0 +1,52 @@
+# Separate, padless open-PDK macro. Never use for an SCL submission.
+schema_version = 1
+
+[project]
+name = "reed8-ihp"
+top = "reed8_chip"
+sources = ["rtl/reed8.v", "rtl/reed8_chip.v"]
+
+[technology]
+id = "librelane"
+pdk = "ihp-sg13g2"
+scl = "sg13g2_stdcell"
+mode = "development"
+
+[clock]
+port = "clk"
+period_ns = 1000.0
+transition_ns = 0.15
+uncertainty_ns = 0.25
+
+[reset]
+port = "reset"
+kind = "synchronous"
+active = "high"
+
+[io]
+input_transition_ns = 0.2
+inputs = [
+    { port = "reset", min_ns = 450.0, max_ns = 550.0 },
+    { port = "rx", min_ns = 450.0, max_ns = 550.0 },
+    { port = "diag_capture", min_ns = 450.0, max_ns = 550.0 },
+    { port = "diag_shift", min_ns = 450.0, max_ns = 550.0 },
+    { port = "diag_in", min_ns = 450.0, max_ns = 550.0 },
+]
+outputs = [
+    { port = "tx", min_ns = 650.0, max_ns = 750.0, load_pf = 0.020 },
+    { port = "phase", width = 3, min_ns = 650.0, max_ns = 750.0, load_pf = 0.020 },
+    { port = "diag_out", min_ns = 650.0, max_ns = 750.0, load_pf = 0.020 },
+    { port = "halted", min_ns = 650.0, max_ns = 750.0, load_pf = 0.020 },
+]
+
+[floorplan]
+die_um = [150.0, 150.0]
+target_density_pct = 50.0
+
+[verification]
+rtl_tests = [{ testbench = "tests/pins_tb.v", expected_passes = 7, instance = "pins_tb.dut" }]
+manual_items = ["IHP open-PDK core only. This run cannot qualify the SCL frame, pads or timing."]
+
+[build]
+root = "builds/ihp"
+timeout_seconds = 3600.0

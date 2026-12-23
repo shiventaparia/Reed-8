@@ -1,0 +1,378 @@
+name: Inspect IHP routing reports
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: EdgeWeave run ID (blank selects latest main build)
+        required: false
+        type: string
+  push:
+    branches: [main]
+    paths: ['.github/workflows/inspect-ihp.yml']
+permissions:
+  actions: read
+jobs:
+  inspect:
+    if: github.repository == 'shiventaparia/EdgeWeave' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    steps:
+      - name: Read archived OpenROAD metrics
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.run_id }}
+        run: |
+          if [[ -z "$RUN" ]]; then
+            RUN=$(gh api 'repos/shiventaparia/EdgeWeave/actions/workflows/edgeweave-ihp.yml/runs?branch=main&per_page=1' --jq '.workflow_runs[0].id')
+          fi
+          echo "Inspecting https://github.com/shiventaparia/EdgeWeave/actions/runs/$RUN"
+          [[ "$RUN" =~ ^[0-9]+$ ]]
+          if ! gh api "repos/shiventaparia/EdgeWeave/actions/runs/$RUN/artifacts" --jq '.artifacts[].name' | grep -Fxq GDS_logs; then
+            job=$(gh api "repos/shiventaparia/EdgeWeave/actions/runs/$RUN/jobs" --jq '.jobs[] | select(.name=="gds") | .id')
+            [[ "$job" =~ ^[0-9]+$ ]]
+            api="repos/shiventaparia/EdgeWeave/actions/jobs/$job"
+            url="https://github.com/shiventaparia/EdgeWeave/actions/runs/$RUN/job/$job"
+            printf '### [IHP layout job](%s)\n\n' "$url" >> "$GITHUB_STEP_SUMMARY"
+            code=$(curl -sSL -w '%{http_code}' -H "Authorization: Bearer $GH_TOKEN" "https://api.github.com/$api/logs" -o "$RUNNER_TEMP/gds.log")
+            if [[ "$code" == 404 ]]; then
+              state=$(gh api "$api" --jq '.status')
+              if [[ "$state" == in_progress || "$state" == queued ]]; then
+                printf 'Layout job %s. Log archive pending.\n\n' "$state" | tee -a "$GITHUB_STEP_SUMMARY"
+                gh api "$api" --jq '.steps[] | select(.status != "pending") | "- " + .name + " (" + (.conclusion // .status) + ")"' | tee -a "$GITHUB_STEP_SUMMARY"
+                exit 0
+              fi
+            fi
+            if [[ "$code" != 200 ]]; then
+              echo "::error::Could not retrieve the layout log (HTTP $code)"
+              exit 1
+            fi
+            python3 - "$RUNNER_TEMP/gds.log" <<'PY'
+          import collections, re, sys
+          with open(sys.argv[1], errors="replace") as source:
+              lines = [l[29:].strip() for l in source]
+          for i,line in enumerate(lines):
+              if re.search(r"GRT-0096|DRT-0199|##\[error\]|timed out|timeout-minutes|exceeded the maximum|[Cc]ancel(l)?ed|Number of violations =|─{4,} (Global Routing|Detailed Routing|Static Timing Analysis)",line):
+                  print("event",ascii(line[:170]).replace("::",": "))
+                  if "GRT-0096" in line or "violations = 1551" in line:
+                      for detail in lines[i+1:i+21]:
+                          print("detail",ascii(detail[:180]).replace("::",": "))
+          recent = collections.deque(maxlen=24)
+          tail = collections.deque(maxlen=10)
+          stamp = None
+          with open(sys.argv[1], errors="replace") as logs:
+              for line in logs:
+                  if re.match(r"^\d{4}-\d\d-\d\dT",line):
+                      stamp = line[:28]
+                  if re.search(r"\[(INFO|WARNING|ERROR) [A-Z]{2,5}-\d+\]|[Ee]lapsed time|[Rr]outing iteration|[Pp]eak memory",line):
+                      tail.append(line.strip()[:200])
+                  if re.search(r"─{4,} [A-Za-z]|GRT-0096|Metal[234] +[0-9]|DRT-|\[ERROR|[Vv]iolating endpoints|[Vv]iolations =|RSZ-0032|[Ss]lack [(:]",line):
+                      recent.append(line.strip())
+          import os
+          print("Archived bytes",os.path.getsize(sys.argv[1]),"last UTC",stamp)
+          with open(sys.argv[1], "rb") as raw:
+              raw.seek(max(0,os.path.getsize(sys.argv[1])-1400))
+              for line in raw.read().splitlines()[-4:]:
+                  if b"CTS-" in line or b"GRT-" in line or b"DRT-" in line:
+                      print("tail",ascii(line[:170]).replace("::",": "))
+          for entry in tail:
+              print("physical",ascii(entry).replace("::",": "))
+          for entry in recent:
+              print("stage",ascii(re.sub(r'─+', '-',entry[:200])).replace("::",": "))
+          PY
+            exit 0
+          fi
+          gh run download "$RUN" -R shiventaparia/EdgeWeave -n GDS_logs -D "$RUNNER_TEMP/metrics"
+          gh api "repos/shiventaparia/EdgeWeave/actions/runs/$RUN" --jq '[.id,.head_sha,.conclusion]'
+          if gh api "repos/shiventaparia/EdgeWeave/actions/runs/$RUN/artifacts" --jq '.artifacts[].name' | grep -Fxq tt_submission; then
+            gh run download "$RUN" -R shiventaparia/EdgeWeave -n tt_submission -D "$RUNNER_TEMP/package"
+            find "$RUNNER_TEMP/package" -type f -printf '%P\n' | head -60
+            find "$RUNNER_TEMP/package" -type f \( -name '*.v' -o -name '*.gds' -o -name '*.gds.gz' \) -exec sha256sum {} +
+          fi
+          if gh api "repos/shiventaparia/EdgeWeave/actions/runs/$RUN/artifacts" --jq '.artifacts[].name' | grep -Fxq precheck_reports; then
+            gh run download "$RUN" -R shiventaparia/EdgeWeave -n precheck_reports -D "$RUNNER_TEMP/precheck"
+            python3 - "$RUNNER_TEMP/precheck" <<'PY'
+          import sys
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          root = Path(sys.argv[1])
+          for report in root.rglob("results.xml"):
+              cases = list(ET.parse(report).iter("testcase"))
+              print("Precheck cases",len(cases))
+              for case in cases:
+                  print("Precheck case",ascii(case.get("name")), [tag.tag for tag in case if tag.tag in ("failure","error","skipped")])
+          for report in root.rglob("drc*.xml"):
+              print("KLayout report",report.name,"items",sum(1 for _ in ET.parse(report).iter("item")))
+          PY
+          fi
+          cd "$RUNNER_TEMP/metrics/runs/wokwi"
+          python3 - <<'PY'
+          import json, re
+          from pathlib import Path
+          import collections
+          steps = sorted(Path(".").glob("[0-9]*-*"))
+          print("Physical steps", [d.name for d in steps if int(d.name.split("-")[0]) >= 39])
+          post = [d for d in steps if "stapostpnr" in d.name]
+          if post:
+              for d in post:
+                  print("Extracted STA",d)
+                  import os
+                  pkg = Path(os.environ["RUNNER_TEMP"])/"package"/"tt_submission"
+                  if pkg.exists():
+                      cfg=json.loads((pkg/"resolved.json").read_text())
+                      for key in ("CLOCK_PERIOD","CLOCK_PORT","CLOCK_NET","STA_CORNERS","SIGNOFF_SDC_FILE","CLOCK_UNCERTAINTY_CONSTRAINT","MAX_FANOUT_CONSTRAINT","MAX_TRANSITION_CONSTRAINT"):
+                          print("Target",key,cfg.get(key))
+                      print("Source revision", (pkg/"commit_id.json").read_text()[:350])
+                      for netlist in pkg.glob("*.v"):
+                          print("Enable net", [l.strip()[:145] for l in netlist.read_text().splitlines() if re.search(r"\bena\b",l)][:10])
+                  for table in Path(".").glob("48-*/full_disconnected_pins_table.txt"):
+                      print("Pin table",table.read_text()[:1800])
+                  for f in Path(".").glob("48-*/**/*rpt"):
+                      print("Connectivity",f,ascii(f.read_text()[:500]))
+                  for f in Path(".").glob("48-*/**/*"):
+                      if f.is_file() and f.stat().st_size<500000 and f.suffix in (".log",".txt",".json",".rpt"):
+                          print("Pins",f,ascii([l[:140] for l in f.read_text(errors="replace").splitlines() if "ena" in l or "disconnected pin" in l.lower()][:4]))
+                  for f in d.rglob("resolved.sdc"):
+                      print("Clock",f,[x[:170] for x in f.read_text().splitlines() if x.startswith(("create_clock","set_clock_uncertainty"))][:4])
+                  for f in sorted(d.rglob("checks.rpt")):
+                      rows = collections.defaultdict(list)
+                      section = "unclassified"
+                      for line in f.read_text().splitlines():
+                          if re.match(r"^(max_|min_|report_|Max |Min )",line.strip()):
+                              section = line.strip()[:65]
+                          if line.strip().lower().startswith(("max slew","max capacitance","max fanout")):
+                              section=line.strip()
+                          if "(VIOLATED)" in line:
+                              rows[section].append(line.strip())
+                      print("Check headers",f.parent.name,[l.strip()[:110] for l in f.read_text().splitlines() if re.search(r"fanout|[Cc]apacitance|[Ss]lew",l,re.I) and "(VIOLATED)" not in l][:14])
+                      for key,violations in rows.items():
+                          names=collections.Counter(re.sub(r'\d+','#',x.split()[0]) for x in violations)
+                          print("Violation group",f.parent.name,key,len(violations),violations[0][:140],names.most_common(4))
+                  for f in d.rglob("sta.log"):
+                      print("Read parasitics",f,[line[:160] for line in f.read_text(errors="replace").splitlines() if "spef" in line.lower()][:2])
+                  for f in sorted(d.rglob("*")):
+                      if f.is_file() and "slow_" in str(f) and f.suffix in (".rpt",".log"):
+                          lines=f.read_text(errors="replace").splitlines()
+                          bad = [l.strip() for l in lines if "VIOLATED" in l]
+                          if bad:
+                              print("Electrical",f,len(bad),bad[:4])
+                          if f.name in ("max.rpt","min.rpt","checks.rpt","report_checks.rpt"):
+                              print("Timing sample",f,[x for x in lines[:190] if re.search("Startpoint|Endpoint|clock .*edge|slack|time borrowed",x)][:10])
+                  for f in d.rglob("summary.rpt"):
+                      print(f, f.read_text(errors="replace")[:4600])
+                  for f in d.glob("*.log"):
+                      print("Parasitics",[line[:150] for line in f.read_text(errors="replace").splitlines() if "spef" in line.lower()][:10])
+                  for f in d.glob("*.sdc"):
+                      print("Constraints",[s[:180] for s in f.read_text().splitlines() if s.startswith(("create_clock","set_clock_uncertainty"))][:8])
+              states = sorted(Path(".").glob("[0-9]*-*/state_out.json"))
+              if states:
+                  print("Last state",states[-1])
+                  metrics=json.loads(states[-1].read_text()).get("metrics",{})
+                  for k,v in sorted(metrics.items()):
+                      if re.search(r"timing__(setup|hold)__(ws|tns|vio__count)|unconstrained|antenna|lvs|drc|short__|slew__|cap__|fanout__|wirelength|disconnected|clock__period",k,re.I):
+                          print("final",k,v)
+              for f in (Path("warning.log"), Path("error.log")):
+                  if f.exists(): print("Warnings",ascii(f.read_text(errors="replace")[-1200:]))
+              for d in steps:
+                  if "detailedrouting" in d.name or "globalrouting" in d.name:
+                      for f in d.glob("*.log"):
+                          print(d.name,[l[:150] for l in f.read_text(errors="replace").splitlines() if "DRT-0199" in l or re.search(r"^Total +[0-9]+ +[0-9]+ +[0-9.]+%",l)][-4:])
+              raise SystemExit(0)
+          for d in sorted(Path(".").glob("*-openroad-cts")):
+              for report in d.glob("*.log"):
+                  t = report.read_text(errors="replace")
+                  print("CTS trees",t.count("CTS-0027"),"flat regions",t.count("Height: 0.0000"),"last events")
+                  for event in [line for line in t.splitlines() if "CTS-" in line][-5:]:
+                      print(ascii(event[:180]))
+          for file in (Path('error.log'), Path('warning.log')):
+              if file.exists():
+                  print(file,ascii(file.read_text(errors="replace")[-1000:]).replace("::",": "))
+          defs = sorted(Path(".").glob("*/*.def"))
+          print("last DEFs", defs[-3:])
+          for path in defs:
+              if not any(k in path.parent.name for k in ("globalplacement","repairdesignpostgpl","resizertimingpostcts")):
+                  continue
+              raw = path.read_text(errors="replace").replace(chr(92),"")
+              drivers = collections.Counter()
+              examples = []
+              for net in raw.split("\nNETS ")[-1].split("END NETS")[0].split("\n    - ")[1:]:
+                  pins = re.findall(r"\( (\S+) (\S+) \)",net.split("+")[0])
+                  sinks = sum(n.endswith(".bit_i") and p=="D" for n,p in pins)
+                  if not sinks:
+                      continue
+                  source = next((n for n,p in pins if p in ("Q","X","Y")), "?")
+                  drivers["register" if source.endswith(".data_i") else "other",sinks] += 1
+                  if len(examples)<3:
+                      examples.append((net.split()[0],source,sinks))
+              print("D drivers",path.parent,dict(drivers),examples)
+          if defs and 'COMPONENTS ' in defs[-1].read_text(errors='replace'):
+              data = defs[-1].read_text(errors="replace").replace(chr(92),"")
+              units = int(re.search(r"UNITS DISTANCE MICRONS (\d+)",data)[1])
+              pos = {}
+              groups = collections.defaultdict(list)
+              for name, cell, x,y in re.findall(r"- (\S+) (\S+)[^;]*?\+ (?:PLACED|FIXED) \( (\d+) (\d+) \)",data.split("COMPONENTS ")[1].split("END COMPONENTS")[0]):
+                  x,y = int(x)/units,int(y)/units
+                  pos[name]=(cell,x,y)
+                  if "dlhq" in cell: groups[name.split(".bits")[0]].append((x,y))
+              print("cells",len(pos),"latch groups",len(groups),list(groups)[:2])
+              def span(pts):
+                  return [max(p[k] for p in pts)-min(p[k] for p in pts) for k in (0,1)]
+              for k in (0,1):
+                  spans = sorted(round(span(v)[k]) for v in groups.values())
+                  if spans: print("word span xy",k,spans[::max(1,len(spans)//8)])
+              for path in Path(".").glob("*-openroad-globalrouting/**/*"):
+                  if path.is_file() and any(k in path.name.lower() for k in ("congest","overflow","drc")):
+                      print("regions",path,path.stat().st_size)
+                      if path.suffix in (".rpt",".txt"):
+                          print(ascii(path.read_text(errors="replace")[:450]))
+              ties = {}
+              endpoints = collections.defaultdict(list)
+              families = collections.defaultdict(lambda:[0,0,0,0])
+              cuts = [collections.Counter() for i in range(17)]
+              totals = collections.defaultdict(lambda:[0,0,0])
+              for net in data.split("\nNETS ")[-1].split("END NETS")[0].split("\n    - ")[1:]:
+                  pins = re.findall(r"\( (\S+) (\S+) \)",net.split("+")[0])
+                  pts = [pos[n][1:] for n,p in pins if n in pos]
+                  if len(pts)<2: continue
+                  cat = "logic"
+                  for n,p in pins:
+                      if n not in pos: continue
+                      cell=pos[n][0]
+                      if "dlhq" in cell: cat = "latch-"+p; break
+                      if "CLK" in p: cat = "clock"
+                  if cat == "logic":
+                      for name,pin in pins:
+                          tags = ("load_i","data_i","pick_i","read_i","gate_i")
+                          if name.endswith(tags):
+                              cat=name.split(".")[-1]+"/"+pin
+                              break
+                  if cat=="data_i/RESET_B":
+                      ff = next(n for n,p in pins if p=="RESET_B")
+                      other = [n for n,p in pins if n!=ff]
+                      ties[ff] = other
+                  if cat in ("pick_i/S0","read_i/X","gate_i/GATE"):
+                      endpoints[cat].append(pins[:4])
+                  x,y=span(pts)
+                  key=cat
+                  if cat=="logic":
+                      key=min([pos[n][0].replace("sg13cmos5l_","").rsplit("_",1)[0] for n,p in pins if n in pos and p in ("X","Q","Y","GCLK")],default="misc")
+                  row=families[key]
+                  row[0]+=1; row[1]+=round(x); row[2]+=round(y); row[3]+=int(x>400)
+                  for i,cut in enumerate(cuts):
+                      if min(q[0] for q in pts)<100*(i+1)<max(q[0] for q in pts):
+                          cut[key]+=1
+                  a=totals[cat]; x,y=span(pts); a[0]+=1; a[1]+=round(x); a[2]+=round(y)
+              expected = {ff: [f"{ff}_{i}"] for i,ff in enumerate(sorted(ties),1131)}
+              print("Tie mapping mismatches",sum(ties[ff]!=expected[ff] for ff in ties))
+              for path in defs:
+                  if "repairdesignpostgpl" in path.parent.name:
+                      raw = path.read_text(errors="replace").replace(chr(92),"")
+                      print("Confirmed pre-seed tie instances",sum(f"- {v[0]} sg13cmos5l_tiehi " in raw for v in expected.values()))
+              print("Tie sample",list(ties.items())[:3],list(ties.items())[-2:])
+              print("Ties",len(ties),collections.Counter(pos[n][0] for v in ties.values() for n in v if n in pos))
+              print("Other endpoints",{k:v[:2] for k,v in endpoints.items()})
+              print("top spans",sorted(families.items(),key=lambda v:-v[1][1])[:22])
+              print("cuts",[sum(c.values()) for c in cuts])
+              print("peak",max(cuts,key=lambda c:sum(c.values())).most_common(10))
+              # Estimate control placement on the archived netlist before paying the cost of DRT.
+              import bisect
+              def component_map(path):
+                  src = path.read_text(errors="replace").replace(chr(92),"")
+                  items = src.split("COMPONENTS ")[1].split("END COMPONENTS")[0]
+                  return {n:(c,int(x)/units,int(y)/units) for n,c,x,y in re.findall(
+                      r"- (\S+) (\S+)[^;]*?\+ (?:PLACED|FIXED) \( (\d+) (\d+) \)",items)}
+              before = component_map(next(p for p in defs if "repairdesignpostgpl" in p.parent.name))
+              seeded = component_map(next(p for p in defs if "manualglobalplacement" in p.parent.name))
+              near = collections.defaultdict(list)
+              nets = []
+              clocked = set()
+              for net in data.split("\nNETS ")[-1].split("END NETS")[0].split("\n    - ")[1:]:
+                  pins = re.findall(r"\( (\S+) (\S+) \)",net.split("+")[0])
+                  nodes = sorted({n for n,p in pins if n in pos})
+                  if any(p=="CLK" or p=="GCLK" or p=="GATE" and ".bit_i" in n or n=="PIN" for n,p in pins):
+                      clocked.update(nodes)
+                  if len(nodes)<2: continue
+                  nets.append(nodes)
+                  for n in nodes: near[n].append(nodes)
+              def measure(xy):
+                  lengths = [0,0]
+                  cross = [0]*17
+                  for nodes in nets:
+                      pts = [xy[n] for n in nodes]
+                      xs,ys = zip(*pts)
+                      a,b = min(xs),max(xs)
+                      lengths[0]+=b-a
+                      lengths[1]+=max(ys)-min(ys)
+                      for k in range(17):
+                          cross[k]+=int(a<(k+1)*100<b)
+                  return list(map(round,lengths)), max(cross),cross
+              base = {n:t[1:] for n,t in pos.items()}
+              print("Baseline span and cuts",measure(base))
+              # Use only unseeded gates present before manual placement. Exclude clocks, sequential cells and ties.
+              valid = {n for n,(c,x,y) in pos.items() if n in before and n in seeded and n not in clocked
+                       and not n.startswith("core.") and re.fullmatch("[A-Za-z0-9_]+",n)
+                       and re.search(r"_(buf|mux|and|or|nand|nor|a[0-9]|o[0-9]|inv|xor|xnor)",c)
+                       and not re.search("hold|clk|delay",n,re.I) and len(near[n])>=2}
+              root = {n for n in valid if any(any(".lanes[" in q or ".gate_i" in q for q in ns) for ns in near[n])}
+              expanded = root | {q for n in root for ns in near[n] for q in ns if q in valid}
+              print("Candidates",len(root),len(expanded),sorted(root)[:4],sorted(root)[-4:])
+              xs = [32+428*b+16*i for b in range(4) for i in range(24)]
+              ys = [round(14+174*b+i*3.78,3) for b in range(4) for i in (0,2,6,8,9,10,12,16,26,28,29,30,32,36,38,39,40,41,42,43)]
+              def search(allowed, limit=20):
+                  bins = collections.Counter()
+                  block = lambda x,y: (xs.index(x)//4, ys.index(y)//5)
+                  xy = dict(base)
+                  taken = set()
+                  plan = {}
+                  for pass_id in range(6):
+                      for n in sorted(allowed,reverse=bool(pass_id%2)):
+                          boxes=[list(zip(*(xy[q] for q in ns if q!=n))) for ns in near[n]]
+                          ranges=[[(min(pts[d]),max(pts[d])) for pts in boxes] for d in range(2)]
+                          def cost(d,t): return sum(max(lo-t,0,t-hi) for lo,hi in ranges[d])
+                          def best(d,grid):
+                              edges=sorted(k for pair in ranges[d] for k in pair)
+                              center=(edges[len(boxes)-1]+edges[len(boxes)])/2
+                              start=bisect.bisect_left(grid,center)
+                              return sorted((cost(d,t),abs(t-center),t) for t in grid[max(0,start-6):start+6])[:7]
+                          x,y=xy[n]
+                          orig=cost(0,x)+0.7*cost(1,y)
+                          options=[(cx+0.7*cy,dx+dy,u,v) for cx,dx,u in best(0,xs) for cy,dy,v in best(1,ys)
+                                   if (u,v) not in taken and bins[block(u,v)] < limit]
+                          if not options: continue
+                          score,_,u,v=min(options)
+                          if orig-score < (12 if n in plan else 55): continue
+                          if n in plan:
+                              taken.remove(plan[n])
+                              bins[block(*plan[n])]-=1
+                          bins[block(u,v)]+=1
+                          plan[n]=xy[n]=(u,v)
+                          taken.add((u,v))
+                  print("Placement estimate",len(plan),measure(xy))
+                  return plan
+              search(root)
+              search(expanded)
+              plan = search(expanded,8)
+              print("Pre-CTS check on the same graph")
+              xy = {n:seeded.get(n,pos[n])[1:] for n in pos}
+              print("Estimate before",measure(xy))
+              xy.update(plan)
+              print("Estimate after",measure(xy))
+              for n,(x,y) in sorted(plan.items()):
+                  print("seed",n,xs.index(x),ys.index(y))
+          for d in sorted(Path(".").glob("[0-9]*-*")):
+              if not re.search("globalrouting|resizertimingpostcts|stamidpnr-2|stapostpnr|detailedrouting|rcx|checkersetup|checkerhold|checkerslew",d.name):
+                  continue
+              print(d.name)
+              for f in d.glob("*.log"):
+                  lines=f.read_text(errors="replace").splitlines()
+                  for line in [x for x in lines if re.search(r"Metal\d +\w+|Metal\d +\d+|^Total +\d+|hold buffers|Global adjustment|Inserted .*buffers|wirelength:|\[ERROR|Utilization:|violating endpoints|Final congestion|Max H|clock nets",x)][-25:]:
+                      print("metric",line[:190])
+              for f in d.glob("state_out.json"):
+                  metrics=json.loads(f.read_text()).get("metrics",{})
+                  for k,v in metrics.items():
+                      if re.match(r"timing__(setup|hold)__(ws|wns|tns|vio__count)$|design__instance__area$|design__instance__utilization$",k):
+                          print(k,v)
+                      elif "stapostpnr" in d.name and re.match(r"timing__(setup|hold)__(ws|tns|vio__count)__corner:|design__(max_slew|max_cap|max_fanout)__|timing__unconstrained",k):
+                          print("signoff",k,v)
+              for f in d.rglob("summary.rpt"):
+                  print(f, f.read_text(errors="replace")[:1500])
+          PY

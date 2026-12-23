@@ -1,0 +1,26 @@
+{
+  "netlist_sha256": "d42b05ccc16c8562c8dcb369be96160479c53986098bc14663e585392501c432",
+  "def_sha256": "d62f9acf8e3992a653de9591c29f055cd0d68a36ececc2dd4eba9e11d2e192d8",
+  "timing_view_sha256": "52780c5d8a16a3019d410f715988b3314bdbf1077fba5d3dc24e6180838321fb",
+  "size_um": [
+    2000,
+    2000
+  ],
+  "pad_count": 20,
+  "inputs": [
+    "clk",
+    "diag_capture",
+    "diag_in",
+    "diag_shift",
+    "reset",
+    "rx"
+  ],
+  "outputs": [
+    "diag_out",
+    "halted",
+    "phase[0]",
+    "phase[1]",
+    "phase[2]",
+    "tx"
+  ]
+}

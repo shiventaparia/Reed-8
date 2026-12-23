@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "frame": "scl-c1d-2mm",
+  "profile_version": "0.1.0",
+  "pads": [
+    {
+      "slot": 1,
+      "kind": "signal",
+      "side": "bottom",
+      "offset_um": 350.95,
+      "port": "tx",
+      "direction": "output",
+      "cell": "OPAD04",
+      "driver": "INVR04"
+    },
+    {
+      "slot": 2,
+      "kind": "signal",
+      "side": "bottom",
+      "offset_um": 700.95,
+      "port": "rx",
+      "direction": "input",
+      "cell": "IPAD2D",
+      "driver": "none"
+    },
+    {
+      "slot": 3,
+      "kind": "signal",
+      "side": "bottom",
+      "offset_um": 1050.95,
+      "port": "phase[0]",
+      "direction": "output",
+      "cell": "OPAD04",
+      "driver": "INVR04"
+    },
+    {
+      "slot": 4,
+      "kind": "signal",
+      "side": "bottom",
+      "offset_um": 1400.95,
+      "port": "clk",
+      "direction": "input",
+      "cell": "IPAD30",
+      "driver": "none"
+    },
+    {
+      "slot": 5,
+      "kind": "signal",
+      "side": "right",
+      "offset_um": 350.95,
+      "port": "phase[1]",
+      "direction": "output",
+      "cell": "OPAD04",
+      "driver": "INVR04"
+    },
+    {
+      "slot": 6,
+      "kind": "signal",
+      "side": "right",
+      "offset_um": 1605.8,
+      "port": "reset",
+      "direction": "input",
+      "cell": "IPAD3D",
+      "driver": "none"
+    },
+    {
+      "slot": 7,
+      "kind": "signal",
+      "side": "top",
+      "offset_um": 1400.95,
+      "port": "phase[2]",
+      "direction": "output",
+      "cell": "OPAD04",
+      "driver": "INVR04"
+    },
+    {
+      "slot": 8,
+      "kind": "signal",
+      "side": "top",
+      "offset_um": 1050.95,
+      "port": "diag_capture",
+      "direction": "input",
+      "cell": "IPAD2D",
+      "driver": "none"
+    },
+    {
+      "slot": 9,
+      "kind": "signal",
+      "side": "top",
+      "offset_um": 700.95,
+      "port": "diag_out",
+      "direction": "output",
+      "cell": "OPAD04",
+      "driver": "INVR04"
+    },
+    {
+      "slot": 10,
+      "kind": "signal",
+      "side": "top",
+      "offset_um": 350.95,
+      "port": "diag_shift",
+      "direction": "input",
+      "cell": "IPAD2D",
+      "driver": "none"
+    },
+    {
+      "slot": 11,
+      "kind": "signal",
+      "side": "left",
+      "offset_um": 1605.8,
+      "port": "halted",
+      "direction": "output",
+      "cell": "OPAD04",
+      "driver": "INVR04"
+    },
+    {
+      "slot": 12,
+      "kind": "signal",
+      "side": "left",
+      "offset_um": 350.95,
+      "port": "diag_in",
+      "direction": "input",
+      "cell": "IPAD2D",
+      "driver": "none"
+    },
+    {
+      "slot": 13,
+      "kind": "power",
+      "side": "left",
+      "offset_um": null,
+      "x_um": 304.9,
+      "y_um": 851.2,
+      "rotation": 270,
+      "mirror": true,
+      "cell": "PVDD01",
+      "net": "VDD"
+    },
+    {
+      "slot": 14,
+      "kind": "power",
+      "side": "left",
+      "offset_um": null,
+      "x_um": 304.9,
+      "y_um": 1201.2,
+      "rotation": 270,
+      "mirror": true,
+      "cell": "PVSS01",
+      "net": "VSS"
+    },
+    {
+      "slot": 15,
+      "kind": "power",
+      "side": "right",
+      "offset_um": null,
+      "x_um": 1695.1,
+      "y_um": 1201.2,
+      "rotation": 270,
+      "mirror": false,
+      "cell": "PVDD01",
+      "net": "VDD"
+    },
+    {
+      "slot": 16,
+      "kind": "power",
+      "side": "right",
+      "offset_um": null,
+      "x_um": 1695.1,
+      "y_um": 851.2,
+      "rotation": 270,
+      "mirror": false,
+      "cell": "PVSS01",
+      "net": "VSS"
+    }
+  ]
+}

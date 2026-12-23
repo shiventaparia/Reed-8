@@ -1,0 +1,199 @@
+Warning 198: runs/die/51-openroad-fillinsertion/reed8_die.nl.v line 127167, module bondpad_70x70_novias not found. Creating black box for IO_BOND_capture_pad.
+Warning 198: runs/die/51-openroad-fillinsertion/reed8_die.nl.v line 127187, module sg13g2_Corner not found. Creating black box for IO_CORNER_NORTH_EAST_INST.
+Warning 198: runs/die/51-openroad-fillinsertion/reed8_die.nl.v line 127191, module sg13g2_Filler10000 not found. Creating black box for IO_FILL_IO_EAST_0_0.
+Warning 198: runs/die/51-openroad-fillinsertion/reed8_die.nl.v line 127193, module sg13g2_Filler2000 not found. Creating black box for IO_FILL_IO_EAST_0_150.
+LOAD_PF 0.1
+worst slack max 242.56651
+worst slack min 0.68944
+LOAD_PF 0.5
+worst slack max 242.47842
+worst slack min 0.68944
+LOAD_PF 1
+worst slack max 242.36835
+worst slack min 0.68944
+LOAD_PF 1.5
+worst slack max 242.25824
+worst slack min 0.68944
+LOAD_PF 2
+worst slack max 242.14813
+worst slack min 0.68944
+LOAD_PF 2.5
+worst slack max 242.03804
+worst slack min 0.68944
+max slew
+
+Pin                                       Limit       Slew      Slack
+---------------------------------------------------------------------
+tx_pad/pad                              1.20000    1.30618   -0.10618 (VIOLATED)
+p2_pad/pad                              1.20000    1.30552   -0.10552 (VIOLATED)
+out_pad/pad                             1.20000    1.30521   -0.10521 (VIOLATED)
+halt_pad/pad                            1.20000    1.30511   -0.10511 (VIOLATED)
+p1_pad/pad                              1.20000    1.30510   -0.10510 (VIOLATED)
+p0_pad/pad                              1.20000    1.30492   -0.10492 (VIOLATED)
+
+max capacitance
+
+Pin                                       Limit        Cap      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            2.09528    2.50000   -0.40472 (VIOLATED)
+
+out_pad/pad                             2.09528    2.50000   -0.40472 (VIOLATED)
+
+p0_pad/pad                              2.09528    2.50000   -0.40472 (VIOLATED)
+
+p1_pad/pad                              2.09528    2.50000   -0.40472 (VIOLATED)
+
+p2_pad/pad                              2.09528    2.50000   -0.40472 (VIOLATED)
+
+tx_pad/pad                              2.09528    2.50000   -0.40472 (VIOLATED)
+
+LOAD_PF 3
+worst slack max 241.92793
+worst slack min 0.68944
+max slew
+
+Pin                                       Limit       Slew      Slack
+---------------------------------------------------------------------
+tx_pad/pad                              1.20000    1.43636   -0.23636 (VIOLATED)
+p2_pad/pad                              1.20000    1.43577   -0.23577 (VIOLATED)
+out_pad/pad                             1.20000    1.43550   -0.23550 (VIOLATED)
+halt_pad/pad                            1.20000    1.43541   -0.23541 (VIOLATED)
+p1_pad/pad                              1.20000    1.43539   -0.23539 (VIOLATED)
+p0_pad/pad                              1.20000    1.43524   -0.23524 (VIOLATED)
+
+max capacitance
+
+Pin                                       Limit        Cap      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            2.09528    3.00000   -0.90472 (VIOLATED)
+
+out_pad/pad                             2.09528    3.00000   -0.90472 (VIOLATED)
+
+p0_pad/pad                              2.09528    3.00000   -0.90472 (VIOLATED)
+
+p1_pad/pad                              2.09528    3.00000   -0.90472 (VIOLATED)
+
+p2_pad/pad                              2.09528    3.00000   -0.90472 (VIOLATED)
+
+tx_pad/pad                              2.09528    3.00000   -0.90472 (VIOLATED)
+
+LOAD_PF 4
+worst slack max 241.74919
+worst slack min 0.68944
+max slew
+
+Pin                                       Limit       Slew      Slack
+---------------------------------------------------------------------
+p2_pad/pad                              1.20000    1.75606   -0.55606 (VIOLATED)
+tx_pad/pad                              1.20000    1.75606   -0.55606 (VIOLATED)
+out_pad/pad                             1.20000    1.75606   -0.55606 (VIOLATED)
+halt_pad/pad                            1.20000    1.75605   -0.55605 (VIOLATED)
+p1_pad/pad                              1.20000    1.75605   -0.55605 (VIOLATED)
+p0_pad/pad                              1.20000    1.75605   -0.55605 (VIOLATED)
+
+max capacitance
+
+Pin                                       Limit        Cap      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            2.09528    4.00000   -1.90472 (VIOLATED)
+
+out_pad/pad                             2.09528    4.00000   -1.90472 (VIOLATED)
+
+p0_pad/pad                              2.09528    4.00000   -1.90472 (VIOLATED)
+
+p1_pad/pad                              2.09528    4.00000   -1.90472 (VIOLATED)
+
+p2_pad/pad                              2.09528    4.00000   -1.90472 (VIOLATED)
+
+tx_pad/pad                              2.09528    4.00000   -1.90472 (VIOLATED)
+
+LOAD_PF 5
+worst slack max 241.57043
+worst slack min 0.68944
+max slew
+
+Pin                                       Limit       Slew      Slack
+---------------------------------------------------------------------
+p2_pad/pad                              1.20000    2.08431   -0.88431 (VIOLATED)
+tx_pad/pad                              1.20000    2.08431   -0.88431 (VIOLATED)
+out_pad/pad                             1.20000    2.08430   -0.88430 (VIOLATED)
+halt_pad/pad                            1.20000    2.08430   -0.88430 (VIOLATED)
+p1_pad/pad                              1.20000    2.08430   -0.88430 (VIOLATED)
+p0_pad/pad                              1.20000    2.08430   -0.88430 (VIOLATED)
+
+max capacitance
+
+Pin                                       Limit        Cap      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            2.09528    5.00000   -2.90472 (VIOLATED)
+
+out_pad/pad                             2.09528    5.00000   -2.90472 (VIOLATED)
+
+p0_pad/pad                              2.09528    5.00000   -2.90472 (VIOLATED)
+
+p1_pad/pad                              2.09528    5.00000   -2.90472 (VIOLATED)
+
+p2_pad/pad                              2.09528    5.00000   -2.90472 (VIOLATED)
+
+tx_pad/pad                              2.09528    5.00000   -2.90472 (VIOLATED)
+
+LOAD_PF 10
+worst slack max 240.70636
+worst slack min 0.68944
+max slew
+
+Pin                                       Limit       Slew      Slack
+---------------------------------------------------------------------
+p2_pad/pad                              1.20000    3.74870   -2.54870 (VIOLATED)
+tx_pad/pad                              1.20000    3.74870   -2.54870 (VIOLATED)
+halt_pad/pad                            1.20000    3.74869   -2.54869 (VIOLATED)
+out_pad/pad                             1.20000    3.74870   -2.54870 (VIOLATED)
+p1_pad/pad                              1.20000    3.74869   -2.54869 (VIOLATED)
+p0_pad/pad                              1.20000    3.74869   -2.54869 (VIOLATED)
+
+max capacitance
+
+Pin                                       Limit        Cap      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            2.09528   10.00000   -7.90472 (VIOLATED)
+
+out_pad/pad                             2.09528   10.00000   -7.90472 (VIOLATED)
+
+p0_pad/pad                              2.09528   10.00000   -7.90472 (VIOLATED)
+
+p1_pad/pad                              2.09528   10.00000   -7.90472 (VIOLATED)
+
+p2_pad/pad                              2.09528   10.00000   -7.90472 (VIOLATED)
+
+tx_pad/pad                              2.09528   10.00000   -7.90472 (VIOLATED)
+
+LOAD_PF 20
+worst slack max 239.03665
+worst slack min 0.68944
+max slew
+
+Pin                                       Limit       Slew      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            1.20000    7.15909   -5.95909 (VIOLATED)
+out_pad/pad                             1.20000    7.15909   -5.95909 (VIOLATED)
+p0_pad/pad                              1.20000    7.15909   -5.95908 (VIOLATED)
+p1_pad/pad                              1.20000    7.15909   -5.95909 (VIOLATED)
+p2_pad/pad                              1.20000    7.15909   -5.95909 (VIOLATED)
+tx_pad/pad                              1.20000    7.15909   -5.95909 (VIOLATED)
+
+max capacitance
+
+Pin                                       Limit        Cap      Slack
+---------------------------------------------------------------------
+halt_pad/pad                            2.09528   20.00000  -17.90472 (VIOLATED)
+
+out_pad/pad                             2.09528   20.00000  -17.90472 (VIOLATED)
+
+p0_pad/pad                              2.09528   20.00000  -17.90472 (VIOLATED)
+
+p1_pad/pad                              2.09528   20.00000  -17.90472 (VIOLATED)
+
+p2_pad/pad                              2.09528   20.00000  -17.90472 (VIOLATED)
+
+tx_pad/pad                              2.09528   20.00000  -17.90472 (VIOLATED)
+

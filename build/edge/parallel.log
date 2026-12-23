@@ -1,0 +1,16 @@
+edgeweave.v 4493a361d2b55aed0f58c1ad19cc7b7bcb78726bf745c9cfd0a1bdd12ccfd32a
+tt_um_edgeweave.v ef468cb1205ed0505c859e16628a18afea51b56f149e58c2f7467ec37151e8b5
+i2c_a4.ew: 64 words
+i2c_reg_read.ew: 202 words
+onewire_read.ew: 81 words
+ps2_rx.ew: 27 words
+spi_d6.ew: 55 words
+uart_a6.ew: 23 words
+uart_rx.ew: 12 words
+Concurrent UART and SPI: 222 words, 34 free
+Running tb_parallel (timeout 120s)
+VCD info: dumpfile ./build/edge/timing.vcd opened for output.
+PASS simultaneous UART TX and SPI mode 0, 6 replies, 32 prefix faults and clean restart
+./EdgeWeave/sim/tb_parallel.v:105: $finish called at 316532000 (1ps)
+Running tb_parallel (timeout 120s)
+PASS detected one-tick late UART start and SPI select at tick 104

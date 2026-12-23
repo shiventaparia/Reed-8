@@ -1,0 +1,23 @@
+python3 scripts/tile.py
+Template overlay only. Set the author and check the license and template before publishing.
+iverilog  -g2012 -s pins_tb -o build/tt_rtl build/ttihp27a/src/project.v tiny/pins_adapter.v build/tile_pins.v
+vvp build/tt_rtl
+PASS: reset, flags and initial store
+PASS: carry, ADC and borrow
+PASS: logic, JNZ and NOP
+PASS: external read, ADDM and store
+PASS: PC wrap and stable HALT
+PASS: abort and restart
+PASS: observation register, priorities and halt flag
+build/tile_pins.v:131: $finish called at 970000000 (1ps)
+yosys -p 'read_verilog build/ttihp27a/src/project.v; synth -flatten -top tt_um_reed8_2074172; check -assert; write_verilog -noattr build/tt_gates.v' > build/tt_synth.log
+iverilog  -g2012 -s pins_tb -o build/tt_generic build/tt_gates.v tiny/pins_adapter.v build/tile_pins.v
+vvp build/tt_generic
+PASS: reset, flags and initial store
+PASS: carry, ADC and borrow
+PASS: logic, JNZ and NOP
+PASS: external read, ADDM and store
+PASS: PC wrap and stable HALT
+PASS: abort and restart
+PASS: observation register, priorities and halt flag
+build/tile_pins.v:131: $finish called at 970000000 (1ps)

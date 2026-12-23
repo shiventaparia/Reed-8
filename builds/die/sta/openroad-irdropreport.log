@@ -1,0 +1,34 @@
+Reading timing models for corner nom_typ_1p20V_25C…
+Reading timing library for the 'nom_typ_1p20V_25C' corner at '/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_stdcell/lib/sg13g2_stdcell_typ_1p20V_25C.lib'…
+Reading timing library for the 'nom_typ_1p20V_25C' corner at '/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.ref/sg13g2_io/lib/sg13g2_io_typ_1p2V_3p3V_25C.lib'…
+Reading OpenROAD database at '/tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/die/52-odb-cellfrequencytables/reed8_die.odb'…
+Reading design constraints file at '/tmp/reed8-043c29a/dies/reed8.JOzv6fWe/die.sdc'…
+[INFO] Using voltage extracted from lib (1.2V) for power nets and 0V for ground nets…
+%OL_CREATE_REPORT irdrop.rpt
++ analyze_power_grid -net VDD -voltage_file /tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/die/55-openroad-irdropreport/net-VDD.csv
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : nom_typ_1p20V_25C
+Total power      : 1.07e-04 W
+Supply voltage   : 1.20e+00 V
+Worstcase voltage: 1.20e+00 V
+Average voltage  : 1.20e+00 V
+Average IR drop  : 1.75e-05 V
+Worstcase IR drop: 2.56e-05 V
+Percentage drop  : 0.00 %
+######################################
++ analyze_power_grid -net VSS -voltage_file /tmp/reed8-043c29a/dies/reed8.JOzv6fWe/runs/die/55-openroad-irdropreport/net-VSS.csv
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : nom_typ_1p20V_25C
+Total power      : 1.07e-04 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 2.47e-05 V
+Average voltage  : 1.81e-05 V
+Average IR drop  : 1.81e-05 V
+Worstcase IR drop: 2.47e-05 V
+Percentage drop  : 0.00 %
+######################################
+%OL_END_REPORT

@@ -1,2 +1,8 @@
 build/
 __pycache__/
+.tools/
+builds/
+local*.toml
+*.vcd
+*.zip
+.venv/

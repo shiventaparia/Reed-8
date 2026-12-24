@@ -1,0 +1,46 @@
+* NGSPICE file created from sg13g2_IOPadIn.ext - technology: ihp-sg13g2
+
+.global pwell $SUB 
+
+.subckt sg13g2_DCNDiode guard anode cathode cathode_uq0 sub
+D0 sub cathode_uq0 dantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+D1 sub cathode dantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+X0 anode sub ptap1 l=10.26u w=33.06u perim=0.22176m a=0.1413n r=0
+.ends
+
+.subckt sg13g2_DCPDiode guard cathode anode anode_uq0 sub
+X0 guard sub ptap1 l=13.58u w=36.38u perim=0.19712m a=33.5104p r=1
+D0 anode cathode dpantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+D1 anode_uq0 cathode dpantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+.ends
+
+.subckt sg13g2_SecondaryProtection iovdd iovss core pad sub
+R0 core pad 534k $[res_rppd] w=1u l=2u $SUB=sub
+D0 sub core dantenna p=7.48u a=1.984p l=3.1u w=0.64u
+D1 core iovdd dpantenna p=11.24u a=3.1872p l=0.64u w=4.98u
+X0 iovss sub ptap1 l=4.74u w=2.28u perim=25.36u a=4.3112p r=14
+X1 iovss sub ptap1 l=4.74u w=2.88u perim=27.76u a=4.7192p r=12
+.ends
+
+.subckt sg13g2_LevelDown vdd vss core pad sub iovss iovdd
+Xsg13g2_SecondaryProtection_0 iovdd iovss sg13g2_SecondaryProtection_0/core pad sub
++ sg13g2_SecondaryProtection
+M1000 vdd a_89_1790# core vdd sg13_lv_pmos w=4.75u l=0.13u
++  ad=1.615p pd=10.18u as=1.615p ps=10.18u
+M1001 a_89_1790# sg13g2_SecondaryProtection_0/core vss sub sg13_hv_nmos w=2.65u l=0.45u
++  ad=0.901p pd=5.98u as=0.901p ps=5.98u
+X0 vss sub ptap1 l=0.3u w=6.73u perim=14.06u a=2.019p r=26
+M1002 vss a_89_1790# core sub sg13_lv_nmos w=2.75u l=0.13u
++  ad=0.935p pd=6.18u as=0.935p ps=6.18u
+M1003 a_89_1790# sg13g2_SecondaryProtection_0/core vdd vdd sg13_hv_pmos w=4.65u l=0.45u
++  ad=1.581p pd=9.98u as=1.581p ps=9.98u
+.ends
+
+.subckt sg13g2_IOPadIn p2c pad iovss iovdd vss vdd
+Xsg13g2_DCNDiode_0 sg13g2_DCNDiode_0/guard iovss pad pad sub sg13g2_DCNDiode
+Xsg13g2_DCPDiode_0 iovss iovdd pad pad sub sg13g2_DCPDiode
+Xsg13g2_LevelDown_0 vdd vss p2c pad sub iovss iovdd sg13g2_LevelDown
+X0 vss sub ptap1 l=0.3u w=80u perim=0.1606m a=24p r=2
+X1 iovss sub ptap1 l=75.17u w=80u perim=0.67704m a=5.37905n r=0
+.ends
+

@@ -1,7 +1,7 @@
 # Where to run and submit Reed-8
 
-Checked 24 December 2026 in India. No account was created, message sent,
-license selected, repository published, project submitted or payment made.
+Checked 24 December 2026 in India. The [project is public](https://github.com/shiventaparia/Reed-8).
+No shuttle account was created, project submitted or payment made.
 Confirm current schedules, prices, eligibility and capacity with the operator.
 
 ## Run it now

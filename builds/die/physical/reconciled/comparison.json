@@ -1,0 +1,132 @@
+{
+  "gds_sha256": "7d8744e15be242cf7ff7ed76126ead254c5dc2a03df1417bef8045b5f30e1156",
+  "magic_spice_sha256": "f852075b7606e760be4c78666844f5bcad54c85d94bdf8980b7487e3a82705e1",
+  "pnl_sha256": "e3ab5315f413c350a32e256fc7dba82f26a3951199e4926b05746fc0b09fef99",
+  "reference_sha256": "a0786c879e78f6c1bee4cc0e82d91a1eab3505401fac1cf5da8c97d6a8ec141d",
+  "pdk_files": {
+    "sg13g2_stdcell.spice": "2b6d4e3cb169bdbb1350e01e213ffe7bb4bad261821a51a2fe38a5c92211975a",
+    "sg13g2_io.spi": "c2cfa122268050f770e91eeb0c70682775f9610cf4d5b066805b2d57c5980ce2",
+    "sg13g2_io.cdl": "33217c1d8efc201d7183c1179f58dca4217cf9ab4630f1ddff80d6c4a6e89752",
+    "ihp-sg13g2_setup.tcl": "29e6a3c2b40bc4c7d8f52153a6b14f2ff7e2e5016bfd9af70860830fce7c2cb6",
+    "ihp-sg13g2-extract.tech": "dd7fda10b81f82416bdad9671286350ebf76fb42b67006bd5c90d77fc6bd6ebb"
+  },
+  "diode_models": {
+    "sg13g2_Clamp_N43N43D4R": {
+      "spice": "dantenna l=0.64um w=0.48um",
+      "cdl": "dantenna l=0.48um w=0.48um"
+    },
+    "sg13g2_Clamp_N8N8D": {
+      "spice": "dantenna l=0.64um w=0.48um",
+      "cdl": "dantenna l=0.78um w=0.78um"
+    },
+    "sg13g2_Clamp_P8N8D": {
+      "spice": "dpantenna l=0.64um w=0.48um",
+      "cdl": "dpantenna l=0.48um w=0.48um"
+    }
+  },
+  "taps": {
+    "sg13g2_IOPadIOVdd": {
+      "magic": [
+        "vss",
+        "iovss"
+      ],
+      "cdl": [
+        "iovss",
+        "vss"
+      ],
+      "spice_sha256": "1422c335ae0566c993936acf6674befead0adc6844b94848dec0a749661d1eb5"
+    },
+    "sg13g2_IOPadIOVss": {
+      "magic": [
+        "vss",
+        "iovss"
+      ],
+      "cdl": [
+        "vss",
+        "iovss"
+      ],
+      "spice_sha256": "0a38289f9a7caaae43275b494dbfdab92b1b440ad7af473ca1929d65f4e32ea0"
+    },
+    "sg13g2_IOPadIn": {
+      "magic": [
+        "vss",
+        "iovss"
+      ],
+      "cdl": [
+        "vss",
+        "iovss"
+      ],
+      "spice_sha256": "3dd36a1aeb6f7dc5d5cdb980ff54b34630f60ddecc2444b7a8f793ea021725a1"
+    },
+    "sg13g2_IOPadOut16mA": {
+      "magic": [
+        "vss",
+        "iovss"
+      ],
+      "cdl": [
+        "vss",
+        "iovss"
+      ],
+      "spice_sha256": "6ba545bcdbc8f03c163b0d57c6419f592ce4ca995634ad526a49d13e8bfce1a4"
+    },
+    "sg13g2_IOPadVdd": {
+      "magic": [
+        "vss",
+        "iovss"
+      ],
+      "cdl": [
+        "iovss",
+        "vss"
+      ],
+      "spice_sha256": "9d533393d8defbb94e491a31e2411a1fd4e2f6f70482231d36eaec70796ee08d"
+    },
+    "sg13g2_IOPadVss": {
+      "magic": [
+        "vss",
+        "iovss"
+      ],
+      "cdl": [
+        "iovss",
+        "vss"
+      ],
+      "spice_sha256": "6c72d43d839359fd432af037bba30ac196ba9b9cbe489e240f6cc07753cac72d"
+    }
+  },
+  "comparison": {
+    "devices": [
+      575,
+      575
+    ],
+    "nets": [
+      450,
+      450
+    ],
+    "pins": [
+      "IOVDD",
+      "halted",
+      "diag_out",
+      "phase[1]",
+      "phase[0]",
+      "phase[2]",
+      "tx",
+      "diag_capture",
+      "diag_in",
+      "clk",
+      "reset",
+      "rx",
+      "diag_shift",
+      "VSS",
+      "VDD"
+    ],
+    "circuits": 30
+  },
+  "hard_metal_ports": 16,
+  "bond_checks": 20,
+  "controls": {
+    "clock_to_reset": "rejected",
+    "wrong_diode_length": "rejected"
+  },
+  "scope": "Magic ngspice() common substrate plus separate metal and pad checks",
+  "result": "unique match",
+  "signoff_ready": false
+}

@@ -1,0 +1,4 @@
+* Extracted by KLayout with SG13G2 LVS runset on : 24/12/2026 11:09
+
+.SUBCKT sg13g2_RCClampResistor
+.ENDS sg13g2_RCClampResistor

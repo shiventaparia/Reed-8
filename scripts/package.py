@@ -96,7 +96,12 @@ def check():
     require((die/'physical/feedback.txt').read_bytes().count(b'Illegal overlap')==14676,'feedback')
     direct = data(die/'physical/gds-lvs/state.json')['metrics']
     require(direct['design__lvs_error__count']==60 and direct['magic__illegal_overlap__count']==0,
-            'unresolved direct GDS comparison')
+            'original unmodified LibreLane comparison')
+    if __package__:
+        from .verify_physical import verify
+    else:
+        from verify_physical import verify
+    verify()
     require(b'equiv "iovss" "vss"' in
             (die/'physical/gds-lvs/isolated/sg13g2_IOPadIn.ext').read_bytes(),'ground reproducer')
     history = root/'build/edge'
@@ -133,7 +138,7 @@ def check():
 
 def selected():
     files = set()
-    for name in ('README.md SCL.md BUILD.md BRINGUP.md SUBMIT.md RESULTS.md .gitignore .gitattributes Makefile '
+    for name in ('README.md SCL.md BUILD.md BRINGUP.md SUBMIT.md RESULTS.md LVS.md .gitignore .gitattributes Makefile '
                  'synth.ys chip.toml ihp.toml pads.toml reed.py run_reed8.py Reed-8-TTIHP27a-overlay.zip '
                  'EdgeWeave-competition.zip EdgeWeave-parallel.patch build/tile-lint.log '
                  'build/sum.hex build/demo.vcd build/versions.txt build/regression.log build/formal.log '

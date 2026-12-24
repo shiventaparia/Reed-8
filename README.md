@@ -10,10 +10,11 @@ silicon. The primary 2 × 2 mm SCL C1D target has passed public profile checks.
 The actual routed layout uses a different process, IHP SG13G2. Never submit the
 IHP streams to SCL.
 
-**Fabrication hold.** The direct transistor-level comparison reports
-60 LVS errors, including unresolved ground warnings. See the
-[verification findings](RESULTS.md#checks-and-discrepancies) before using
-the physical files.
+**Fabrication hold.** A [second Netgen comparison](LVS.md) matches the
+unchanged die under an ideal common-substrate model. The original run
+reports 60 errors. Independent KLayout device LVS still fails, including
+missing pad resistors. [Review the remaining checks](RESULTS.md#checks-and-discrepancies)
+before using the physical files.
 
 [Download the development package](https://github.com/shiventaparia/Reed-8/raw/refs/heads/main/Reed-8-development.zip) ·
 [Archive checksums](https://github.com/shiventaparia/Reed-8/blob/main/ARCHIVES.sha256) ·

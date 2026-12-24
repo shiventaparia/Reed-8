@@ -32,6 +32,23 @@ report = dict(sha256=hashlib.sha256(gds.read_bytes()).hexdigest(),
               bounds_um=[box.left,box.bottom,box.right,box.top],
               direct_instances=counts, bond_centers_um=sorted(bonds),
               centers_match_def=sorted(bonds)==sorted(expected))
+full = os.environ.get('REED8_ALL_CELLS') == '1'
+if full:
+    if not os.environ.get('PDK_DIR') or dbu != 0.001:
+        raise RuntimeError('need PDK_DIR and 1 nm database units')
+    pad = layout.cell('bondpad_70x70_novias')
+    geometry = {}
+    for k in layout.layer_indexes():
+        region = pya.Region(pad.begin_shapes_rec(k))
+        if not region.is_empty():
+            geometry[str(layout.get_info(k))] = region.area()
+    report['bond_layer_area_nm2'] = geometry
+    if (set(geometry) != {f'{n}/0' for n in (9,10,29,30,41,49,50,66,67,125,126,133,134)}
+            or geometry['134/0'] != 70000**2 or geometry['9/0'] != 65800**2):
+        raise RuntimeError('unexpected bond geometry')
+    for name in counts:
+        if name.startswith('sg13g2_IOPad'):
+            layout.cell(name).write(str(root/(name+'.gds')))
 print('Geometry', report['bounds_um'], top.name, 'bonds', len(bonds),
       report['centers_match_def'], 'seal and fill', [c for c in counts
       if 'seal' in c.lower() or 'fill' in c.lower()][:25], flush=True)
@@ -65,5 +82,7 @@ if not (top.name=='reed8_die' and report['centers_match_def'] and report['pad_co
     raise RuntimeError('check GDS geometry or pad connectivity')
 if os.environ.get('PDK_DIR'):
     sys.path.insert(0,str(Path(__file__).resolve().parent))
-    from gds_pins import audit_pins
-    audit_pins(root,os.environ['PDK_DIR'],top,extractor,layers,clusters)
+    from gds_pins import audit_pins, trace_obstructions
+    nets = audit_pins(root,os.environ['PDK_DIR'],top,extractor,layers,clusters,full)
+    if full:
+        trace_obstructions(root,extractor,layers,nets)

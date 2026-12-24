@@ -12,7 +12,7 @@ fabrication, package test or measured silicon data is available.
 | [Original CPU](rtl/reed8.v) | 8-bit, one serial adder, 16 instructions | Original RTL preserved |
 | [SCL profile](build/profile/profile.json) | Public C1D 2 mm configuration | 24 passes, one warning, seven ideal pad tests |
 | [IHP standalone macro](builds/ihp/artifacts/chip.gds) | 150 × 150 µm without pads | 24 required automated checks passed, manual review open |
-| [IHP full-chip GDS](builds/die/reed8_die.gds) | 2,000 × 2,000 µm with pads, seal and fill | Routed and simulated, direct LVS failed |
+| [IHP full-chip GDS](builds/die/reed8_die.gds) | 2,000 × 2,000 µm with pads, seal and fill | [Conditional Netgen match](LVS.md), independent device LVS failed |
 | [Shared tile](Reed-8-TTIHP27a-overlay.zip) | Five files for the official Tiny Tapeout IHP template | Local RTL, generic gates and cocotb passed. Shuttle workflow pending |
 | [EdgeWeave update](EdgeWeave/PARALLEL.md) | Concurrent UART and SPI using existing Build 15 | RTL and archived functional gates passed |
 
@@ -58,17 +58,21 @@ The original failure is in the logs. The launcher now checks the submodules.
 | Detailed routing | 51, 6, 1 and finally 0 errors across four iterations. Zero disconnected pins in the [ODB report](builds/die/physical/odb-reportdisconnectedpins.log). |
 | Before seal and fill | [Magic vs KLayout XOR](builds/die/physical/klayout-xor.log) reported zero differences. The [antenna checker](builds/die/physical/antenna-state.json) reported zero markers. |
 | Filled GDS | [KLayout main DRC](builds/die/physical/drc.klayout.json) had zero reported violations with the configured deep deck, recommended rules excluded. [Density](builds/die/physical/klayout-density.log) passed. Metal1 through Metal5 ranged from 43.07% to 51.59%. |
-| Geometric connectivity | [KLayout metal audit](builds/die/io-audit/metal.json) matched 481 placed instances and 2,299 samples across 377 named nets. Zero missing metal, unexpected splits or joins. |
+| Geometric connectivity | [Extended KLayout audit](builds/die/physical/reconciled/metal.json) checked 127,264 placements and 255,865 pin samples across 377 named nets. Zero missing metal, unexpected splits or joins. |
+| Post-fill antenna | [KLayout report](builds/die/physical/reconciled/antenna.lyrdb) has 31 rule categories and zero markers on the delivered stream. |
 | Abstract extraction | [Netgen](builds/die/physical/lvs.netgen.rpt) uniquely matched the DEF/LEF-derived SPICE against the powered netlist, with library internals black-boxed. The [separate overlap gate](builds/die/physical/lvs-state.json) failed with 14,676 markers. |
-| Direct device extraction | **Failed** with [60 LVS errors](builds/die/physical/gds-lvs/state.json). This extraction had zero illegal overlap markers. See [raw comparison](builds/die/physical/gds-lvs/lvs.netgen.rpt). |
+| Original direct comparison | **Failed** with [60 LVS errors](builds/die/physical/gds-lvs/state.json). This extraction had zero illegal overlap markers. See [raw comparison](builds/die/physical/gds-lvs/lvs.netgen.rpt). |
+| Reconciled device comparison | [Unique Netgen match](builds/die/physical/reconciled/devices.log), 575 reduced devices and 450 nets. [Model assumptions and fault injections](LVS.md) apply. |
+| Independent KLayout device LVS | [Failed](builds/die/physical/reconciled/klayout/stock.log). The deck misses resistors in unmodified IHP pad cells. |
 | Full Magic GDS DRC | Still running after more than two hours at snapshot time. No passing result claimed. |
 | Power and packaging | OpenROAD recorded zero core VDD/VSS grid violations. Source locations and measured activity are unavailable. IR-drop and power estimates are diagnostic only. |
 
 The metal audit uses all seven drawn metal levels and six via levels,
 without joining by name. It checks all 20 bond centers and samples one
-available LEF location per connected functional and I/O terminal. It
-omits core filler/decap instances, substrate conduction, contacts below
-Metal1, transistor properties and detailed ESD operation. Its result
+available LEF location per connected terminal. The [first audit](builds/die/io-audit/metal.json)
+omitted core fillers and decaps. The extended audit includes them. Both
+omit substrate conduction, contacts below Metal1, transistor properties
+and detailed ESD operation. The metal result
 cannot clear a transistor-level discrepancy.
 
 The two independent checks used the same density checkpoint as the primary
@@ -89,11 +93,9 @@ device inventory. There are also RC clamp resistor diagnostics and warnings
 about core and I/O ground. **Review ground connectivity before powering or
 releasing any hardware.** [The isolated input-pad test](scripts/io_cell.tcl)
 reproduced the [same ground warning](builds/die/physical/gds-lvs/isolated/verify.log)
-on the untouched IHP library alone. This narrows the investigation.
-It does not establish whether the warning is physically benign. Obtain
-the provider's substrate, pad, clamp and bond extraction conventions,
-resolve differences and repeat the full comparisons. No nets were shorted
-in the reference, pads removed or discrepancies waived to obtain a pass.
+on the untouched IHP library alone. The [follow-up study](LVS.md) checks
+the two metal rails separately and models a shared substrate only for the
+new device reference. Provider acceptance and repeat verification remain open.
 
 ### Timing and load limits
 

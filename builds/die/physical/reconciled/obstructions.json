@@ -1,0 +1,64 @@
+{
+  "feedback_sha256": "e521cb3c2fae636a505dcf984acf72b3386993a74809c761d9e7e3fe72ab8bc1",
+  "marker_count": 14676,
+  "center_samples": {
+    "obsm7 and metal7": {
+      "tx": 121,
+      "rx": 121,
+      "VSS": 242,
+      "VDD": 242,
+      "clk": 121,
+      "halted": 121,
+      "phase[0]": 121,
+      "diag_shift": 121,
+      "IOVSS": 242,
+      "IOVDD": 242,
+      "phase[1]": 121,
+      "diag_in": 121,
+      "reset": 121,
+      "phase[2]": 121,
+      "diag_capture": 121,
+      "diag_out": 121
+    },
+    "obsm3 and metal3": {
+      "c_tx": 1,
+      "c_rx": 54,
+      "c_clk": 34,
+      "c_phase[2]": 108,
+      "c_out": 2
+    },
+    "obsm3 and via3": {
+      "c_rx": 1
+    },
+    "obsm6 and metal6": {
+      "VSS": 3348,
+      "VDD": 3307
+    },
+    "obsm6 and via6": {
+      "VSS": 2618,
+      "VDD": 2783
+    }
+  },
+  "distance_to_edge_nm": {
+    "obsm7 and metal7": [
+      70000,
+      139995
+    ],
+    "obsm3 and metal3": [
+      318640,
+      319995
+    ],
+    "obsm3 and via3": [
+      319940,
+      319940
+    ],
+    "obsm6 and metal6": [
+      280000,
+      317790
+    ],
+    "obsm6 and via6": [
+      280210,
+      315890
+    ]
+  }
+}

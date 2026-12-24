@@ -1,0 +1,14 @@
+{
+  "sg13g2_SecondaryProtection": {
+    "polygon_xor_differences": 0,
+    "polyres_layer_shapes": 0,
+    "expected_segments": 1,
+    "segment_area_nm2": 2000000
+  },
+  "sg13g2_RCClampResistor": {
+    "polygon_xor_differences": 0,
+    "polyres_layer_shapes": 0,
+    "expected_segments": 26,
+    "segment_area_nm2": 520000000
+  }
+}

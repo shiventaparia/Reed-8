@@ -129,6 +129,23 @@ in [SCL.md](SCL.md). Never promote the placeholder ID to a release.
 
 ## 6. Check the supplied development snapshot
 
+Use `python scripts/verify_physical.py` for the offline evidence checks
+that run in CI. For the [device comparison and fault tests](LVS.md), use the
+Linux tools and exported `PDK_DIR` from step 4. Run from the project root.
+
+```bash
+bash scripts/recheck_die.sh --stock
+```
+
+The script prints a fresh temporary directory. It reruns the metal and pad
+extractions, checks the archived full-chip Magic SPICE, builds both references,
+runs Netgen and both fault injections, probes the resistor cells and checks
+post-fill antenna. The final independent stock KLayout LVS is expected to
+exit the script with a failure at this revision. Inspect the new `stock.lvsdb`
+in KLayout. Omitting `--stock` runs just the preceding engineering checks.
+Neither command runs the long full-chip Magic DRC. Only the pinned stream
+and its corresponding archived extraction are accepted by these scripts.
+
 After unpacking, `sha256sum -c SHA256SUMS` checks every packaged file.
 `python scripts/package.py` verifies the source, macro run, principal die
 results, known discrepancies and shared-tile overlay as a snapshot.

@@ -1,0 +1,930 @@
+
+Circuit 1 cell sg13_lv_pmos and Circuit 2 cell sg13_lv_pmos are black boxes.
+Warning: Equate pins:  cell sg13_lv_pmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_lv_pmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_lv_pmos                    |Circuit 2: sg13_lv_pmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_lv_pmos and sg13_lv_pmos are equivalent.
+
+Circuit 1 cell sg13_lv_nmos and Circuit 2 cell sg13_lv_nmos are black boxes.
+Warning: Equate pins:  cell sg13_lv_nmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_lv_nmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_lv_nmos                    |Circuit 2: sg13_lv_nmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_lv_nmos and sg13_lv_nmos are equivalent.
+
+Class sg13g2_decap_8 (0):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: sg13g2_decap_8                  |Circuit 2: sg13g2_decap_8                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (2->1)                        |sg13_lv_pmos (1)                           
+sg13_lv_nmos (2->1)                        |sg13_lv_nmos (1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_decap_8                  |Circuit 2: sg13g2_decap_8                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_decap_8 and sg13g2_decap_8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_and2_1                   |Circuit 2: sg13g2_and2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_and2_1                   |Circuit 2: sg13g2_and2_1                   
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+X                                          |X                                          
+B                                          |B                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_and2_1 and sg13g2_and2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand2b_1                 |Circuit 2: sg13g2_nand2b_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand2b_1                 |Circuit 2: sg13g2_nand2b_1                 
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+A_N                                        |A_N                                        
+B                                          |B                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand2b_1 and sg13g2_nand2b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_buf_1                    |Circuit 2: sg13g2_buf_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_buf_1                    |Circuit 2: sg13g2_buf_1                    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+A                                          |A                                          
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_buf_1 and sg13g2_buf_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor3_1                   |Circuit 2: sg13g2_nor3_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor3_1                   |Circuit 2: sg13g2_nor3_1                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor3_1 and sg13g2_nor3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_inv_1                    |Circuit 2: sg13g2_inv_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_inv_1                    |Circuit 2: sg13g2_inv_1                    
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_inv_1 and sg13g2_inv_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_tiehi                    |Circuit 2: sg13g2_tiehi                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_tiehi                    |Circuit 2: sg13g2_tiehi                    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+L_HI                                       |L_HI                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_tiehi and sg13g2_tiehi are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_dlygate4sd3_1            |Circuit 2: sg13g2_dlygate4sd3_1            
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_dlygate4sd3_1            |Circuit 2: sg13g2_dlygate4sd3_1            
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+A                                          |A                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_dlygate4sd3_1 and sg13g2_dlygate4sd3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor2_1                   |Circuit 2: sg13g2_nor2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor2_1                   |Circuit 2: sg13g2_nor2_1                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+B                                          |B                                          
+A                                          |A                                          
+Y                                          |Y                                          
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor2_1 and sg13g2_nor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_decap_4                  |Circuit 2: sg13g2_decap_4                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (1)                           |sg13_lv_pmos (1)                           
+sg13_lv_nmos (1)                           |sg13_lv_nmos (1)                           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_decap_4                  |Circuit 2: sg13g2_decap_4                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_decap_4 and sg13g2_decap_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_dfrbpq_1                 |Circuit 2: sg13g2_dfrbpq_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (16)                          |sg13_lv_nmos (16)                          
+sg13_lv_pmos (16)                          |sg13_lv_pmos (16)                          
+Number of devices: 32                      |Number of devices: 32                      
+Number of nets: 21                         |Number of nets: 21                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_dfrbpq_1                 |Circuit 2: sg13g2_dfrbpq_1                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+D                                          |D                                          
+CLK                                        |CLK                                        
+Q                                          |Q                                          
+RESET_B                                    |RESET_B                                    
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_dfrbpq_1 and sg13g2_dfrbpq_1 are equivalent.
+
+Circuit 1 cell dantenna and Circuit 2 cell dantenna are black boxes.
+Warning: Equate pins:  cell dantenna is a placeholder, treated as a black box.
+Warning: Equate pins:  cell dantenna is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: dantenna                        |Circuit 2: dantenna                        
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dantenna and dantenna are equivalent.
+
+Circuit 1 cell dpantenna and Circuit 2 cell dpantenna are black boxes.
+Warning: Equate pins:  cell dpantenna is a placeholder, treated as a black box.
+Warning: Equate pins:  cell dpantenna is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: dpantenna                       |Circuit 2: dpantenna                       
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes dpantenna and dpantenna are equivalent.
+
+Circuit 1 cell rppd and Circuit 2 cell rppd are black boxes.
+Warning: Equate pins:  cell rppd is a placeholder, treated as a black box.
+Warning: Equate pins:  cell rppd is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: rppd                            |Circuit 2: rppd                            
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes rppd and rppd are equivalent.
+
+Circuit 1 cell sg13_hv_nmos and Circuit 2 cell sg13_hv_nmos are black boxes.
+Warning: Equate pins:  cell sg13_hv_nmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_hv_nmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_hv_nmos                    |Circuit 2: sg13_hv_nmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_hv_nmos and sg13_hv_nmos are equivalent.
+
+Circuit 1 cell sg13_hv_pmos and Circuit 2 cell sg13_hv_pmos are black boxes.
+Warning: Equate pins:  cell sg13_hv_pmos is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sg13_hv_pmos is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sg13_hv_pmos                    |Circuit 2: sg13_hv_pmos                    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13_hv_pmos and sg13_hv_pmos are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand4_1                  |Circuit 2: sg13g2_nand4_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand4_1                  |Circuit 2: sg13g2_nand4_1                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+A                                          |A                                          
+D                                          |D                                          
+B                                          |B                                          
+C                                          |C                                          
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand4_1 and sg13g2_nand4_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_xnor2_1                  |Circuit 2: sg13g2_xnor2_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (5)                           |sg13_lv_pmos (5)                           
+sg13_lv_nmos (5)                           |sg13_lv_nmos (5)                           
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_xnor2_1                  |Circuit 2: sg13g2_xnor2_1                  
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+B                                          |B                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_xnor2_1 and sg13g2_xnor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a221oi_1                 |Circuit 2: sg13g2_a221oi_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (5)                           |sg13_lv_nmos (5)                           
+sg13_lv_pmos (5)                           |sg13_lv_pmos (5)                           
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a221oi_1                 |Circuit 2: sg13g2_a221oi_1                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+Y                                          |Y                                          
+C1                                         |C1                                         
+B2                                         |B2                                         
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a221oi_1 and sg13g2_a221oi_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a21o_1                   |Circuit 2: sg13g2_a21o_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a21o_1                   |Circuit 2: sg13g2_a21o_1                   
+-------------------------------------------|-------------------------------------------
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+X                                          |X                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a21o_1 and sg13g2_a21o_1 are equivalent.
+
+Class sg13g2_buf_16 (0):  Merged 40 parallel devices.
+Subcircuit summary:
+Circuit 1: sg13g2_buf_16                   |Circuit 2: sg13g2_buf_16                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (22->2)                       |sg13_lv_nmos (2)                           
+sg13_lv_pmos (22->2)                       |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 5                          |Number of nets: 5                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_buf_16                   |Circuit 2: sg13g2_buf_16                   
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_buf_16 and sg13g2_buf_16 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_or3_1                    |Circuit 2: sg13g2_or3_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_or3_1                    |Circuit 2: sg13g2_or3_1                    
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+X                                          |X                                          
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_or3_1 and sg13g2_or3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a21oi_1                  |Circuit 2: sg13g2_a21oi_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a21oi_1                  |Circuit 2: sg13g2_a21oi_1                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+B1                                         |B1                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a21oi_1 and sg13g2_a21oi_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_o21ai_1                  |Circuit 2: sg13g2_o21ai_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_o21ai_1                  |Circuit 2: sg13g2_o21ai_1                  
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A1                                         |A1                                         
+A2                                         |A2                                         
+B1                                         |B1                                         
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_o21ai_1 and sg13g2_o21ai_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor4_1                   |Circuit 2: sg13g2_nor4_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor4_1                   |Circuit 2: sg13g2_nor4_1                   
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+Y                                          |Y                                          
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+D                                          |D                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor4_1 and sg13g2_nor4_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand3_1                  |Circuit 2: sg13g2_nand3_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand3_1                  |Circuit 2: sg13g2_nand3_1                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+B                                          |B                                          
+A                                          |A                                          
+C                                          |C                                          
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand3_1 and sg13g2_nand3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_or2_1                    |Circuit 2: sg13g2_or2_1                    
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_or2_1                    |Circuit 2: sg13g2_or2_1                    
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+A                                          |A                                          
+B                                          |B                                          
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_or2_1 and sg13g2_or2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_a22oi_1                  |Circuit 2: sg13g2_a22oi_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_a22oi_1                  |Circuit 2: sg13g2_a22oi_1                  
+-------------------------------------------|-------------------------------------------
+VSS                                        |VSS                                        
+VDD                                        |VDD                                        
+B1                                         |B1                                         
+B2                                         |B2                                         
+A2                                         |A2                                         
+A1                                         |A1                                         
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_a22oi_1 and sg13g2_a22oi_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand2_1                  |Circuit 2: sg13g2_nand2_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (2)                           |sg13_lv_nmos (2)                           
+sg13_lv_pmos (2)                           |sg13_lv_pmos (2)                           
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand2_1                  |Circuit 2: sg13g2_nand2_1                  
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+A                                          |A                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand2_1 and sg13g2_nand2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_and3_1                   |Circuit 2: sg13g2_and3_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_and3_1                   |Circuit 2: sg13g2_and3_1                   
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+X                                          |X                                          
+C                                          |C                                          
+A                                          |A                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_and3_1 and sg13g2_and3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_mux2_1                   |Circuit 2: sg13g2_mux2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (6)                           |sg13_lv_pmos (6)                           
+sg13_lv_nmos (6)                           |sg13_lv_nmos (6)                           
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_mux2_1                   |Circuit 2: sg13g2_mux2_1                   
+-------------------------------------------|-------------------------------------------
+S                                          |S                                          
+VDD                                        |VDD                                        
+VSS                                        |VSS                                        
+X                                          |X                                          
+A1                                         |A1                                         
+A0                                         |A0                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_mux2_1 and sg13g2_mux2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_xor2_1                   |Circuit 2: sg13g2_xor2_1                   
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (5)                           |sg13_lv_nmos (5)                           
+sg13_lv_pmos (5)                           |sg13_lv_pmos (5)                           
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_xor2_1                   |Circuit 2: sg13g2_xor2_1                   
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+B                                          |B                                          
+VDD                                        |VDD                                        
+X                                          |X                                          
+VSS                                        |VSS                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_xor2_1 and sg13g2_xor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nor2b_1                  |Circuit 2: sg13g2_nor2b_1                  
+-------------------------------------------|-------------------------------------------
+sg13_lv_pmos (3)                           |sg13_lv_pmos (3)                           
+sg13_lv_nmos (3)                           |sg13_lv_nmos (3)                           
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nor2b_1                  |Circuit 2: sg13g2_nor2b_1                  
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+B_N                                        |B_N                                        
+A                                          |A                                          
+VDD                                        |VDD                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nor2b_1 and sg13g2_nor2b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sg13g2_nand3b_1                 |Circuit 2: sg13g2_nand3b_1                 
+-------------------------------------------|-------------------------------------------
+sg13_lv_nmos (4)                           |sg13_lv_nmos (4)                           
+sg13_lv_pmos (4)                           |sg13_lv_pmos (4)                           
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sg13g2_nand3b_1                 |Circuit 2: sg13g2_nand3b_1                 
+-------------------------------------------|-------------------------------------------
+VDD                                        |VDD                                        
+Y                                          |Y                                          
+VSS                                        |VSS                                        
+A_N                                        |A_N                                        
+B                                          |B                                          
+C                                          |C                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sg13g2_nand3b_1 and sg13g2_nand3b_1 are equivalent.
+Flattening unmatched subcell sg13g2_fill_2 in circuit reed8_die (1)(438 instances)
+Flattening unmatched subcell sg13g2_fill_1 in circuit reed8_die (1)(159 instances)
+Flattening unmatched subcell sg13g2_Corner in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_Filler10000 in circuit reed8_die (1)(72 instances)
+Flattening unmatched subcell sg13g2_Filler2000 in circuit reed8_die (1)(24 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N7276W2716HFF in circuit reed8_die (1)(16 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P7276W2716HFF in circuit reed8_die (1)(16 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P576W948HFF in circuit reed8_die (1)(6 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P456W948HFF in circuit reed8_die (1)(6 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N1324W456HTF in circuit reed8_die (1)(6 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N16000W4884HFF in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P15280W4164HFF in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P16000W4466HFT in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N9472W2216HTT in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N16000W6624HFF in circuit reed8_die (1)(4 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N16000W1980HFF in circuit reed8_die (1)(6 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P15280W1260HFF in circuit reed8_die (1)(6 instances)
+Flattening unmatched subcell sg13g2_GuardRing_P16000W3852HFF in circuit reed8_die (1)(6 instances)
+Flattening unmatched subcell sg13g2_GuardRing_N15280W3132HTF in circuit reed8_die (1)(6 instances)
+
+Cell reed8_die (1) disconnected node: clk
+Class reed8_die (0):  Merged 127330 parallel devices.
+Class reed8_die (0):  Merged 100 series devices.
+Class reed8_die (1):  Merged 127332 parallel devices.
+Class reed8_die (1):  Merged 100 series devices.
+Cell reed8_die (1) disconnected node: clk
+Subcircuit summary:
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+-------------------------------------------|-------------------------------------------
+sg13g2_decap_8 (125760->1)                 |sg13g2_decap_8 (125760->1)                 
+sg13g2_and2_1 (7)                          |sg13g2_and2_1 (7)                          
+sg13g2_nand2b_1 (1)                        |sg13g2_nand2b_1 (1)                        
+sg13g2_buf_1 (18)                          |sg13g2_buf_1 (18)                          
+sg13g2_nor3_1 (16)                         |sg13g2_nor3_1 (16)                         
+sg13g2_inv_1 (29)                          |sg13g2_inv_1 (29)                          
+sg13g2_tiehi (42)                          |sg13g2_tiehi (42)                          
+sg13g2_dlygate4sd3_1 (48)                  |sg13g2_dlygate4sd3_1 (48)                  
+sg13g2_nor2_1 (10)                         |sg13g2_nor2_1 (10)                         
+sg13g2_decap_4 (426->1)                    |sg13g2_decap_4 (426->1)                    
+sg13g2_dfrbpq_1 (42)                       |sg13g2_dfrbpq_1 (42)                       
+dantenna (48->29)                          |dantenna (48->28) **Mismatch**             
+dpantenna (44->25)                         |dpantenna (44->24) **Mismatch**            
+rppd (110->10)                             |rppd (110->10)                             
+sg13_lv_pmos (18)                          |sg13_lv_pmos (18)                          
+sg13_hv_nmos (882->60)                     |sg13_hv_nmos (882->60)                     
+sg13_lv_nmos (18)                          |sg13_lv_nmos (18)                          
+sg13_hv_pmos (338->52)                     |sg13_hv_pmos (338->52)                     
+sg13g2_nand4_1 (2)                         |sg13g2_nand4_1 (2)                         
+sg13g2_xnor2_1 (1)                         |sg13g2_xnor2_1 (1)                         
+sg13g2_a221oi_1 (1)                        |sg13g2_a221oi_1 (1)                        
+sg13g2_a21o_1 (5)                          |sg13g2_a21o_1 (5)                          
+sg13g2_buf_16 (9)                          |sg13g2_buf_16 (9)                          
+sg13g2_or3_1 (1)                           |sg13g2_or3_1 (1)                           
+sg13g2_a21oi_1 (42)                        |sg13g2_a21oi_1 (42)                        
+sg13g2_o21ai_1 (36)                        |sg13g2_o21ai_1 (36)                        
+sg13g2_nor4_1 (4)                          |sg13g2_nor4_1 (4)                          
+sg13g2_nand3_1 (6)                         |sg13g2_nand3_1 (6)                         
+sg13g2_or2_1 (1)                           |sg13g2_or2_1 (1)                           
+sg13g2_a22oi_1 (7)                         |sg13g2_a22oi_1 (7)                         
+sg13g2_nand2_1 (14)                        |sg13g2_nand2_1 (14)                        
+sg13g2_and3_1 (2)                          |sg13g2_and3_1 (2)                          
+sg13g2_mux2_1 (2)                          |sg13g2_mux2_1 (2)                          
+sg13g2_xor2_1 (2)                          |sg13g2_xor2_1 (2)                          
+sg13g2_nor2b_1 (10)                        |sg13g2_nor2b_1 (10)                        
+sg13g2_nand3b_1 (3)                        |sg13g2_nand3b_1 (3)                        
+Number of devices: 575 **Mismatch**        |Number of devices: 573 **Mismatch**        
+Number of nets: 450 **Mismatch**           |Number of nets: 449 **Mismatch**           
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+
+---------------------------------------------------------------------------------------
+Net: reset                                 |Net: reset                                 
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+  rppd/(1|2) = 1                           |  rppd/(1|2) = 2                           
+                                           |                                           
+Net: VSS                                   |Net: VSS                                   
+  sg13g2_decap_8/VSS = 1                   |  sg13g2_decap_8/VSS = 1                   
+  sg13g2_and2_1/VSS = 7                    |  sg13g2_and2_1/VSS = 7                    
+  sg13g2_nand2b_1/VSS = 1                  |  sg13g2_nand2b_1/VSS = 1                  
+  sg13g2_buf_1/VSS = 18                    |  sg13g2_buf_1/VSS = 18                    
+  sg13g2_nor3_1/VSS = 16                   |  sg13g2_nor3_1/VSS = 16                   
+  sg13g2_inv_1/VSS = 29                    |  sg13g2_inv_1/VSS = 29                    
+  sg13g2_tiehi/VSS = 42                    |  sg13g2_tiehi/VSS = 42                    
+  sg13g2_dlygate4sd3_1/VSS = 48            |  sg13g2_dlygate4sd3_1/VSS = 48            
+  sg13g2_nor2_1/VSS = 10                   |  sg13g2_nor2_1/VSS = 10                   
+  sg13g2_decap_4/VSS = 1                   |  sg13g2_decap_4/VSS = 1                   
+  sg13g2_dfrbpq_1/VSS = 42                 |  sg13g2_dfrbpq_1/VSS = 42                 
+  dantenna/1 = 29                          |  dantenna/1 = 28                          
+  rppd/3 = 10                              |  rppd/3 = 10                              
+  sg13_hv_nmos/(1|3) = 64                  |  sg13_hv_nmos/(1|3) = 64                  
+  sg13_hv_nmos/4 = 60                      |  sg13_hv_nmos/4 = 60                      
+  sg13_lv_nmos/(1|3) = 18                  |  sg13_lv_nmos/(1|3) = 18                  
+  sg13_lv_nmos/4 = 18                      |  sg13_lv_nmos/4 = 18                      
+  sg13g2_nand4_1/VSS = 2                   |  sg13g2_nand4_1/VSS = 2                   
+  sg13g2_xnor2_1/VSS = 1                   |  sg13g2_xnor2_1/VSS = 1                   
+  sg13g2_a221oi_1/VSS = 1                  |  sg13g2_a221oi_1/VSS = 1                  
+  sg13g2_a21o_1/VSS = 5                    |  sg13g2_a21o_1/VSS = 5                    
+  sg13g2_buf_16/VSS = 9                    |  sg13g2_buf_16/VSS = 9                    
+  sg13g2_or3_1/VSS = 1                     |  sg13g2_or3_1/VSS = 1                     
+  sg13g2_a21oi_1/VSS = 42                  |  sg13g2_a21oi_1/VSS = 42                  
+  dantenna/2 = 1                           |  dantenna/2 = 1                           
+  dpantenna/1 = 1                          |  dpantenna/1 = 1                          
+  sg13g2_o21ai_1/VSS = 36                  |  sg13g2_o21ai_1/VSS = 36                  
+  sg13g2_nor4_1/VSS = 4                    |  sg13g2_nor4_1/VSS = 4                    
+  sg13g2_nand3_1/VSS = 6                   |  sg13g2_nand3_1/VSS = 6                   
+  sg13g2_or2_1/VSS = 1                     |  sg13g2_or2_1/VSS = 1                     
+  sg13g2_a22oi_1/VSS = 7                   |  sg13g2_a22oi_1/VSS = 7                   
+  sg13g2_nand2_1/VSS = 14                  |  sg13g2_nand2_1/VSS = 14                  
+  sg13g2_and3_1/VSS = 2                    |  sg13g2_and3_1/VSS = 2                    
+  sg13g2_mux2_1/VSS = 2                    |  sg13g2_mux2_1/VSS = 2                    
+  sg13g2_xor2_1/VSS = 2                    |  sg13g2_xor2_1/VSS = 2                    
+  sg13g2_nor2b_1/VSS = 10                  |  sg13g2_nor2b_1/VSS = 10                  
+  sg13g2_nand3b_1/VSS = 3                  |  sg13g2_nand3b_1/VSS = 3                  
+                                           |                                           
+Net: IOVDD                                 |Net: IOVDD                                 
+  dpantenna/2 = 25                         |  dpantenna/2 = 24                         
+  sg13_hv_pmos/(1|3) = 44                  |  sg13_hv_pmos/(1|3) = 44                  
+  sg13_hv_pmos/4 = 44                      |  sg13_hv_pmos/4 = 44                      
+  sg13_hv_nmos/(1|3) = 2                   |  sg13_hv_nmos/(1|3) = 2                   
+  rppd/(1|2) = 2                           |  rppd/(1|2) = 2                           
+                                           |                                           
+Net: clk                                   |(no matching net)                          
+  dantenna/2 = 1                           |                                           
+  dpantenna/1 = 1                          |                                           
+  rppd/(1|2) = 1                           |                                           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+
+---------------------------------------------------------------------------------------
+Instance: sg13g2_IOPadIn_5//sg13g2_DCNDiod |Instance: sg13g2_IOPadIn:127184/sg13g2_DCN 
+  1 = 564                                  |  1 = 563                                  
+  2 = 3                                    |  2 = 4                                    
+                                           |                                           
+Instance: sg13g2_IOPadIOVss_0//sg13g2_DCND |Instance: sg13g2_IOPadIOVss:127201/sg13g2_ 
+  1 = 564                                  |  1 = 563                                  
+  2 = 564                                  |  2 = 563                                  
+                                           |                                           
+Instance: sg13g2_IOPadIn_0//sg13g2_DCNDiod |Instance: sg13g2_IOPadIn:127184/sg13g2_DCP 
+  1 = 564                                  |  1 = 4                                    
+  2 = 3                                    |  2 = 116                                  
+                                           |                                           
+Instance: sg13g2_IOPadIn_5//sg13g2_DCPDiod |Instance: sg13g2_IOPadIOVss:127201/sg13g2_ 
+  1 = 3                                    |  1 = 563                                  
+  2 = 117                                  |  2 = 116                                  
+                                           |                                           
+Instance: sg13g2_IOPadIOVss_0//sg13g2_DCPD |(no matching instance)                     
+  1 = 564                                  |                                           
+  2 = 117                                  |                                           
+                                           |                                           
+Instance: sg13g2_IOPadIn_0//sg13g2_DCPDiod |(no matching instance)                     
+  1 = 3                                    |                                           
+  2 = 117                                  |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: reed8_die                       |Circuit 2: reed8_die                       
+-------------------------------------------|-------------------------------------------
+VSS                                        |reset **Mismatch**                         
+reset                                      |VSS **Mismatch**                           
+clk                                        |IOVDD **Mismatch**                         
+IOVDD                                      |(no matching pin)                          
+diag_in                                    |diag_in                                    
+diag_capture                               |diag_capture                               
+diag_shift                                 |diag_shift                                 
+rx                                         |rx                                         
+halted                                     |halted                                     
+diag_out                                   |diag_out                                   
+phase[1]                                   |phase[1]                                   
+phase[0]                                   |phase[0]                                   
+phase[2]                                   |phase[2]                                   
+tx                                         |tx                                         
+VDD                                        |VDD                                        
+(no matching pin)                          |clk                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for reed8_die and reed8_die altered to match.
+
+Final result: Netlists do not match.
+Port matching may fail to disambiguate symmetries.

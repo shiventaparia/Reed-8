@@ -1,0 +1,40 @@
+
+Magic 8.3 revision 711 - Compiled on Tue Jan  1 00:00:00 UTC 1980.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+WARNING: RLIMIT_NOFILE is above 1024 and Tcl_Version<9 this may cause runtime issues [rlim_cur=10240]
+Using NULL graphics device.
+Processing system .magicrc file
+Switching to WIRING tool.
+Switching to NETLIST tool.
+Switching to PICK tool.
+Switching to BOX tool.
+Sourcing design .magicrc for technology ihp-sg13g2 ...
+2 Magic internal units = 1 Lambda
+Input style sg13g2(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    pblock sealcont difffill nemitter hvnemitter hvisodiffres sealvia1 sealvia2 sealvia3 sealvia4 sealvia5 sealvia6 pillar solder seal glass thruvia inductor 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading ihp-sg13g2 Device Generator Menu ...
+Loading "../taps.tcl" from command line.
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 6.0
+Library name: LIB
+Reading "sg13g2_DCNDiode".
+Reading "sg13g2_DCPDiode".
+Reading "sg13g2_IOPadVss".
+/tmp/reed8-043c29a/open/pdks/ihp-sg13g2-c4b8b4e5e7a0/ihp-sg13g2/libs.tech/magic/ihp-sg13g2-extract.tech: line 618: section extract:
+	Unrecognized layer (type) name "c=c"
+The following types are not handled by extraction and will be treated as non-electrical types:
+    pblock sealcont difffill nemitter hvnemitter hvisodiffres sealvia1 sealvia2 sealvia3 sealvia4 sealvia5 sealvia6 pillar solder seal glass thruvia inductor 
+Extraction style is now "ngspice(lvs)"
+Warning:  Extract option "do unique" disabled because "extract unique" was run.
+Processing sg13g2_DCPDiode
+Processing sg13g2_DCNDiode
+Processing sg13g2_IOPadVss
+Extracting sg13g2_DCPDiode into sg13g2_DCPDiode.ext:
+Extracting sg13g2_DCNDiode into sg13g2_DCNDiode.ext:
+Extracting sg13g2_IOPadVss into sg13g2_IOPadVss.ext:
+sg13g2_IOPadVss: 15 warnings
+Total of 15 warnings.
+exttospice finished.

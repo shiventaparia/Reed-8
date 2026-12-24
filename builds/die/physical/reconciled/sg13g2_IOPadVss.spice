@@ -1,0 +1,23 @@
+* NGSPICE file created from sg13g2_IOPadVss.ext - technology: ihp-sg13g2
+
+.global pwell $SUB 
+
+.subckt sg13g2_DCNDiode guard anode cathode cathode_uq0 sub
+D0 sub cathode_uq0 dantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+D1 sub cathode dantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+X0 anode sub ptap1 l=10.26u w=33.06u perim=0.22176m a=0.1413n r=0
+.ends
+
+.subckt sg13g2_DCPDiode guard cathode anode anode_uq0 sub
+X0 guard sub ptap1 l=13.58u w=36.38u perim=0.19712m a=33.5104p r=1
+D0 anode cathode dpantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+D1 anode_uq0 cathode dpantenna p=58.08u a=35.0028p l=1.26u w=27.78u
+.ends
+
+.subckt sg13g2_IOPadVss vss vdd iovdd iovss
+Xsg13g2_DCNDiode_0 sg13g2_DCNDiode_0/guard iovss vss vss sub sg13g2_DCNDiode
+Xsg13g2_DCPDiode_0 iovss iovdd vss vss sub sg13g2_DCPDiode
+X0 vss sub ptap1 l=0.3u w=80u perim=0.1606m a=24p r=2
+X1 iovss sub ptap1 l=75.17u w=80u perim=0.67704m a=5.37905n r=0
+.ends
+
